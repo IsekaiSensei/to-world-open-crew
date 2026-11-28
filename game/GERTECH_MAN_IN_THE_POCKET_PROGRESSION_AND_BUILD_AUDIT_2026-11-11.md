@@ -97,7 +97,7 @@ The real workshop should sound as purposeful as its machinery, not like an arcad
 - **No replacement core, no new untested merge**, no private art in public GitHub, no new film instructions.
 - **Next actual runtime acceptance:** fresh import of newest complete ZIP into Godot 4.7, report debugger paths/lines; navigate workshop; run Tetris with ledger before/after; close and reload; verify F9 reset and saved backup; inspect imported meshes and Steam Deck FPS; inspect sound only after assets/audio logic are authored.
 
-**Related:** [Grokbots Breakout #13](https://github.com/IsekaiSensei/chat.work.open.ai/issues/13), [Bejeweled #14](https://github.com/IsekaiSensei/chat.work.open.ai/issues/14), [single shared brainstorm](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md). Document prepared as source-status clarification, not a claim of implemented features.
+**Related:** [Grokbots Breakout #13](https://github.com/IsekaiSensei/chat.work.open.ai/issues/13), [Bejeweled #14](https://github.com/IsekaiSensei/chat.work.open.ai/issues/14), [single shared brainstorm](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md). 
 
 
 ---
