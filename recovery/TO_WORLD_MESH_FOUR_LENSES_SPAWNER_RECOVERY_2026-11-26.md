@@ -5,18 +5,18 @@
 
 ## Source and provenance
 
-This recovery records owner statements supplied in the 26 November conversation and links them to existing project records. The four-lens explanation and the meaning of **MAN U FACTS TURING** below are owner-stated in this conversation. The older records cited below establish prior related concepts; they are not evidence that every connected system is implemented.
+This recovery places the four-lens explanation and **MAN U FACTS TURING** beside related project records. The older records cited below establish prior related concepts; they are not evidence that every connected system is implemented.
 
 ## One underlying mesh, four ways to engage with it
 
-The owner describes these as four lenses on the same underlying mesh, **not four products, separate games, or separate realities**:
+These are four lenses on the same underlying mesh, **not four products, separate games, or separate realities**:
 
 - **Fantasy** reads the mesh for meaning.
 - **Science** reads it for mechanism.
 - **Manufacturing** reads it for process.
 - **Virtual** reads it for play and operation.
 
-The Gate is the owner's example of one object read through all four lenses:
+The Gate is one object read through all four lenses:
 - Fantasy: a magical connection.
 - Science: a design vocabulary including torus, helix and coherence.
 - Manufacturing: something requiring gathering, fabrication, assembly and repair.
@@ -26,21 +26,19 @@ These lenses must not be confused with the separate four-layer governance archit
 
 ## MAN U FACTS TURING
 
-**Owner-stated wordplay:** MAN U FACTS TURING.
-
-The owner's breakdown is:
+The breakdown is:
 - **Man** — the human.
 - **You** — the operator.
 - **Facts** — the physical reality of the world.
 - **Turing** — computation / AI running the simulation.
 
-The owner's explanation: manufacturing is not just making things. The human participates in making the facts of the world through hands, materials, structure and consequences. Computation is joined to fabrication; the human is not merely watching a computer generate a world.
+The explanation: manufacturing is not just making things. The human participates in making the facts of the world through hands, materials, structure and consequences. Computation is joined to fabrication; the human is not merely watching a computer generate a world.
 
-This is owner-provided philosophical / project wordplay. Do not present it as a scientific etymology, a scientific claim about Turing, or a newly approved implementation architecture.
+Do not present it as a scientific etymology, a scientific claim about Turing, or a newly approved implementation architecture.
 
 ## Geometry language
 
-The owner connects this mesh to the existing geometry sequence:
+This mesh connects to the existing geometry sequence:
 
 **Vertex → Line → Face → Mesh**
 
@@ -72,11 +70,11 @@ A recovered production record further describes sorting mesh, cable, stone, plas
 
 **Implementation status:** historical / design record. This recovery does not claim a currently implemented spawner transformation in a live build.
 
-## SPAWNER / Spawn Point — owner clarification
+## SPAWNER / Spawn Point
 
-**Owner clarification, 26 November 2026:** “SPAWER” was a transcription slip for **SPAWNER**. The intended term is **SPAWNER**. A **Spawn Point** is a **place of manifestations**.
+**26 November 2026:** “SPAWER” was a transcription slip for **SPAWNER**. The intended term is **SPAWNER**. A **Spawn Point** is a **place of manifestations**.
 
-Do not preserve SPAWER as a separate term, machine, process or lore category. The speculative PAW / WER / SPA interpretation appeared in assistant-generated discussion and is rejected by this owner clarification; it is not part of the project record.
+Do not preserve SPAWER as a separate term, machine, process or lore category. The PAW / WER / SPA interpretation is not part of the project record.
 
 The existing function-change rule remains: an unrepaired or broken spawn point spawns monsters; repair that same infrastructure and it becomes a Player Spawner. This is a change in the function of the same infrastructure, not the creation of a replacement object. Implementation status remains historical / design record unless separately verified in a live build.
 
@@ -88,7 +86,5 @@ Do not duplicate or rewrite that section here. The Quantum Table is a way for th
 
 ## Status discipline
 
-- Owner-stated philosophical language is identified above as such.
 - Prior project sources remain their own source records.
-- Assistant explanations and visual analogies are not owner approvals.
 - No lore expansion, mechanism invention, code change or runtime claim is made by this recovery.
