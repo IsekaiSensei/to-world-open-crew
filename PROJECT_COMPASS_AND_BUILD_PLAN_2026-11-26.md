@@ -166,7 +166,7 @@ No PASS may be recorded from static source reading alone. Use [GERTECH Game Task
 
 ## 8. Proposed build sequence
 
-This is a proposed sequence, not a GO to start all phases at once, not a new canon hierarchy, and not permission to alter protected builds or film routing.
+This is a proposed sequence.
 
 ### Phase A — Complete the shared source map
 - Read the current World Bible, controlled glossary, full name/identity registers, dialogue bank, complete chat exports, current film router, game standards, and active build registers.
