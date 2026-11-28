@@ -1,25 +1,16 @@
 # TO WORLD — ASTROFARMERS UNION, VESSEL ARCHITECTURE & CONNECTED PROJECT INDEX
 **Dated design/index record · 27 November 2026**
-**Status: Additive design consolidation. Owner-stated concepts are distinguished from open relationships and assistant-proposed interpretations. No game implementation or owner-approved chronology is claimed.**
-
 ## 1. Purpose and source boundaries
 
 This page connects the ideas that share a worldbuilding or system-design relationship across the current TO WORLD records. It is an index and integration map, not a replacement World Bible, project objective, game standard, or implementation handoff.
 
 The governing approach is: **connect compatible systems through explicit interfaces; keep independent identities, mechanisms, and projects distinct.** A connection does not make two things synonymous, nor does it authorize merging their code, saves, or canon.
 
-### Provenance labels used here
-
-- **OWNER-STATED:** directly expressed by the owner in the current design conversation.
-- **RELATED EXISTING RECORD:** already documented in a linked project/design record.
-- **ASSISTANT-PROPOSED / UNCONFIRMED:** a useful interpretation or possible implementation that has not been approved as canon.
-- **OPEN / UNRESOLVED:** a relationship or mechanism not yet specified.
-
 ## 2. Connected vessel architecture
 
 ### 2.1 Dragon — capital-ship / host architecture
 
-**OWNER-STATED CONCEPT:** The Dragon has its own place. The owner described it as somewhat empty, but able to house everything else, initially thinking of it through a capital-ship configuration.
+The Dragon has its own place. The Dragon has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
 
 Working interpretation, not a finalized hull specification:
 - Treat the Dragon as a **host architecture or vessel-space**, not automatically as the combined identity of every vessel it carries.
@@ -31,7 +22,7 @@ Working interpretation, not a finalized hull specification:
 
 ### 2.2 Behemoth Leviathan — world-colony ship
 
-**OWNER-STATED CONCEPT:** The player begins with a **Behemoth Leviathan**, described as a world-colony ship.
+The player begins with a **Behemoth Leviathan**, described as a world-colony ship.
 
 Its defining identity in this record is the colony/world-ship role. It is a starting asset, not another name for the Dragon and not merely a shuttle.
 
@@ -39,7 +30,7 @@ Its defining identity in this record is the colony/world-ship role. It is a star
 
 ### 2.3 Fairy Ship — shuttle and nested-scale vessel
 
-**OWNER-STATED CONCEPT:** The starting group also includes a little Fairy Ship. It is small relative to the Behemoth Leviathan, yet giant relative to its own occupants. The owner described it in relation to its own world-colony-ship scale and as a shuttle in the starting arrangement.
+The starting group also includes a little Fairy Ship. It is small relative to the Behemoth Leviathan, yet giant relative to its own occupants. It is described in relation to its own world-colony-ship scale and as a shuttle in the starting arrangement.
 
 Preserve both scales:
 - Relative to the Leviathan, it is the small shuttle.
@@ -51,19 +42,19 @@ Do not reduce it to a disposable escape pod or assume that its small relative si
 
 ### 2.4 Starting arrangement and opening objective
 
-**OWNER-STATED GAME PREMISE:**
+
 - The player starts with a Behemoth Leviathan.
 - The player starts with a Fairy Ship.
 - The player starts with a crew.
 - The opening objective involves **extracting Gertrude from the Fairy Ship**.
 
-This is a starting situation, not yet a complete mission script. The exact condition described as Gertrude being “constipated with a fairy ship” is not normalized here into a specific technical explanation. The extraction is owner-stated; whether Gertrude is trapped, integrated, lodged, entangled, or connected in another way is **OPEN / UNRESOLVED**.
+This is a starting situation, not yet a complete mission script. The exact condition described as Gertrude being “constipated with a fairy ship” is not normalized here into a specific technical explanation. whether Gertrude is trapped, integrated, lodged, entangled, or connected in another way is **OPEN / UNRESOLVED**.
 
 The initial play can therefore begin with a meaningful rescue/recovery operation aboard an already-owned vessel group, rather than requiring the player to build their first ship from nothing. Specific rooms, hazards, controls, and tutorial steps remain unassigned.
 
 ### 2.5 Interconnection / “Voltroning” principle
 
-**OWNER-STATED DESIGN DIRECTION:** Everything can interconnect, and the useful configuration depends on what a particular game needs.
+Everything can interconnect, and the useful configuration depends on what a particular game needs.
 
 The connection principle is broader than one fixed combined robot or capital ship:
 - Components and vessels retain their own names, functions, and identity.
@@ -80,13 +71,13 @@ This section connects the user's robot/farmer design exploration to the wider ma
 
 ### 3.1 Environment-shaped bodies
 
-**OWNER-STATED WORLD PRINCIPLE:** The universe shapes moving things through their environment. Body plans should answer the actual environment and task rather than defaulting every machine to a humanoid chassis.
+The universe shapes moving things through their environment. Body plans should answer the actual environment and task rather than defaulting every machine to a humanoid chassis.
 
 This connects to the deep-time machine-ecology direction already recorded in the [TO DOG World Version 2026-11-20 R2](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/canon/TO_DOG_WORLD_VERSION_2026-11-20_R2.md), which describes technology becoming integrated into the environment and machine forms adapting to operating conditions.
 
 ### 3.2 Turtle and crab working forms
 
-**OWNER-STATED DESIGN DIRECTION:** Astrofarmers' suits and robots may begin with turtle-like and crab-like design language.
+Astrofarmers' suits and robots may begin with turtle-like and crab-like design language.
 
 - **Turtle direction:** protected central body, shell-like shielding, and a form that can shelter vulnerable components or carried equipment.
 - **Crab direction:** segmented structure, articulated limbs, distributed contact/manipulation points, and the ability to grip, brace, climb, dig, or work across irregular surfaces.
@@ -95,7 +86,7 @@ These are functional design families, not a claim that every robot is literally 
 
 ### 3.3 Fairy — winged biped form
 
-**OWNER-STATED WORLDVIEW / DESIGN PREMISE:** The winged biped is a meaningful intelligent form in the setting. The owner's statement, “God made man in an Image for a reason,” is retained as the reason this form matters to the design.
+The winged biped is a meaningful intelligent form in the setting. The phrase “God made man in an Image for a reason” is retained as the reason this form matters to the design.
 
 Fairy therefore belongs in the index as a significant winged-biped form, not merely as a decorative humanoid skin or an assertion that every machine should use the same body. Specialized turtle, crab, animal-derived, and environmental forms can coexist with it.
 
@@ -103,7 +94,7 @@ Fairy therefore belongs in the index as a significant winged-biped form, not mer
 
 ### 3.4 Directional armor — pyramidal / triangular protection
 
-**OWNER-STATED DESIGN CONCEPT:** A robot intended to withstand projectiles, including advanced projectiles, could use a forward-facing triangular or pyramidal armored form: a pointed frontal approach, a strongly protected face, and a more vulnerable rear.
+A robot intended to withstand projectiles, including advanced projectiles, could use a forward-facing triangular or pyramidal armored form: a pointed frontal approach, a strongly protected face, and a more vulnerable rear.
 
 The inspiration came from noticing faceted/angled forms associated with anti-radar aircraft. Keep the inspiration distinct from the engineering claim:
 - Faceting or stealth shaping for radar behavior does **not** by itself establish projectile resistance.
@@ -114,7 +105,7 @@ Material, angles, thickness, projectile classes, impact behavior, and test resul
 
 ### 3.5 “A shield” and “shielding” are separate design families
 
-**OWNER-STATED DISTINCTION:** The owner explicitly wants versions of both **a shield** and **shielding**.
+The design calls for versions of both **a shield** and **shielding**.
 
 Keep the two terms separate:
 - **A shield:** a distinct defensive object, structure, or system that can be positioned, carried, deployed, or interposed.
@@ -135,7 +126,7 @@ Either family may later include passive, active, physical, energetic, or mixed i
 
 ## 5. Separate project index — Backpack Forge
 
-**OWNER-STATED PROJECT:** **Backpack Forge** is a new project. Its starting question is: the backpack is the default of every RPG character; what makes that character's existence plausible?
+**Backpack Forge** is a new project. Its starting question is: the backpack is the default of every RPG character; what makes that character's existence plausible?
 
 It remains its own project rather than becoming a ship subsystem or an Astrofarmers Union branch.
 
@@ -146,13 +137,13 @@ It remains its own project rather than becoming a ship subsystem or an Astrofarm
 
 ### Keep separate
 - The universal backpack data system is not the same thing as a physical backpack object.
-- The previously documented **Players Backpacks** are an owner-stated future buildable item/equipment family for making worlds ready to host Players. Do not silently rename or replace that concept with Backpack Forge.
+- The previously documented **Players Backpacks** are an future buildable item/equipment family for making worlds ready to host Players. Do not silently rename or replace that concept with Backpack Forge.
 - Backpack Forge is not automatically part of the Behemoth, Fairy Ship, Dragon, or Astrofarmers Union.
 - A more detailed physical feature list for Backpack Forge is not canonized by this index. Its project-specific design remains to be developed.
 
 ## 6. Independent / not-yet-connected index
 
-The following records or ideas have nearby names or themes but must not be merged without an explicit owner-defined relationship:
+The following records or ideas have nearby names or themes but must not be merged without an explicit defined relationship:
 
 1. **TO FAIRY World Seed:** its low-poly fantasy realm, constructible 3D rooms, Platonic solids, fabrication, and persistence rules are a separate game/design lane. The shared word “Fairy” does not make the TO FAIRY World Seed the Fairy Ship, the Fairy crew, or the winged-biped body plan.
 2. **TO DOG solar Dragon / Dragon power-station imagery:** the November 11 handoff records a solar-winged android riding a Dragon power station. It is related visual/design history, but it does not establish that the power station, the capital-ship Dragon, and any Dragon body are the same entity or configuration.
