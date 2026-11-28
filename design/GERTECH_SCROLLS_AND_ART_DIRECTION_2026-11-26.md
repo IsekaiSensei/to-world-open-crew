@@ -1,5 +1,5 @@
 # GERTECH ART DIRECTION — SCROLLS, LATTICE & RENDERER LANGUAGE
-**Owner-supplied art-direction addendum · 26 November 2026**
+**Art-direction addendum · 26 November 2026**
 **Status:** Directional reference. This page does not approve a new character, asset, render, or game feature.
 
 ## 1. Scrolls are JPEG reference systems, not LoRAs
@@ -28,7 +28,7 @@ In design documentation, use the owner's structural term **lattice** when it des
 
 Use exact supplied character and object references. Do not redraw, rename, reassign, or merge identities without owner direction. Adapt subject geometry to the chosen asset while preserving the approved camera-view stations/angles when applying a common Lattice Master. New derivations are additional pages; do not replace source masters or existing character sheets.
 
-The source pixels and owner-approved correction outrank AI captions, filenames, generated labels, and an agent's invented interpretation. Mark missing source assets as unavailable rather than substitute a guess.
+The source pixels and direct correction outrank AI captions, filenames, generated labels, and an agent's invented interpretation. Mark missing source assets as unavailable rather than substitute a guess.
 
 ## 5. Visual communication
 
@@ -43,7 +43,7 @@ Use separate states for SOURCE FOUND, PIXELS INSPECTED, SCROLL ASSEMBLED, MODEL/
 
 
 ## 7. Shared voxel world — cross-platform spatial language
-**Owner-stated direction · 27 November 2026.** Voxels are the shared spatial language for the cross-platform WorldSeed. TO FAIRY Spawners and Leylines belong to that shared voxel world and are encountered, seen and interacted with through the POV / third-person presentation system.
+Voxels are the shared spatial language for the cross-platform WorldSeed. TO FAIRY Spawners and Leylines belong to that shared voxel world and are encountered, seen and interacted with through the POV / third-person presentation system.
 
 The distinction for every art, design and engineering team:
 - **Shared seed:** the persistent world and its spatial facts. It must not fork into separate platform-specific worlds.
@@ -56,4 +56,4 @@ The distinction for every art, design and engineering team:
 
 **Art-direction consequence:** when depicting a Spawner, Leyline, room, structure or machine, show its relationship to the surrounding voxel world and preserve its recognizable identity across viewpoints and platform renderers. A change of camera or level of detail must not imply that the underlying object, its connections or its state has changed. Do not use voxel appearance alone as proof of collision, ports, physical connectivity, gameplay behavior or implementation.
 
-**Status discipline:** the shared voxel spatial language is OWNER-STATED direction. The SVO connection is a technical design proposal. Exact voxel scale, world partitioning, entity-to-voxel mapping, streaming, synchronization, renderer adapters and Godot implementation remain UNRESOLVED / engineering decisions. No SVO implementation or cross-platform runtime behavior is claimed by this art-direction entry.
+The shared voxel spatial language is established direction. The SVO connection remains a technical design proposal. Exact voxel scale, world partitioning, entity-to-voxel mapping, streaming, synchronization, renderer adapters and Godot implementation remain UNRESOLVED / engineering decisions. No SVO implementation or cross-platform runtime behavior is claimed by this art-direction entry.
