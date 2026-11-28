@@ -16,7 +16,7 @@ Source links: [current build handoff](GODOT_CURRENT_BUILD_HANDOFF.md) · [TO FAI
 
 ## B. Active verification lane — existing build only
 
-These are verification targets for the existing source, not authorization for feature expansion:
+These are verification targets for the existing source:
 1. Import the complete current source into the intended Godot 4.7 environment and record exact version, renderer and import results.
 2. Launch the main scene and walk/fly the workshop; record debugger output and any parser/runtime faults.
 3. Play a complete TETRAFORGE round and inspect material debits, outputs and receipts.
