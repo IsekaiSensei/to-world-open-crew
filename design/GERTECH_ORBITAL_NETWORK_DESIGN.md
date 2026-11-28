@@ -1,6 +1,6 @@
 # GERTECH ORBITAL NETWORK DESIGN
 **Canonical design page · 26 November 2026**
-**Status: DESIGN ONLY.** No orbital infrastructure, Near-Dyson network, manifold navigation, or orbital aggregation system is claimed as implemented. This is the single active title for this design lane. Other summaries should link here rather than create parallel master documents.
+**Status: DESIGN ONLY.** This is the active design reference for the orbital network.
 
 ## 1. Purpose and layer boundaries
 
@@ -21,7 +21,7 @@ TO WORLD uses distinct layers that can connect through defined interfaces withou
 
 **B. Gate transportation — GERTECH pocket connection.** This uses the established Gate vocabulary and mechanism: superconducting GOLD-line torus support, aligned entangled double-helix connection, and stable aperture only when the required conditions cohere. Misalignment produces chaotic non-connection. A Gate jump is not a low-energy orbital transfer.
 
-The Gate description above is established project design vocabulary, not a claim of demonstrated real-world wormhole engineering or a working current-game portal.
+
 
 ## 2. Orbital mechanics reference
 
@@ -30,7 +30,7 @@ The Gate description above is established project design vocabulary, not a claim
 - Spacecraft do not simply park at unstable points. They may fly halo or Lissajous orbits around them and require mission-specific station-keeping.
 - Trojan asteroids orbit the Sun in a planet-sharing orbit near L4 or L5. They do not orbit the planet. Their libration paths may be tadpole or horseshoe-shaped.
 - Stable and unstable invariant manifolds associated with suitable periodic orbits form transport structures in phase space. They can provide low-energy pathways between orbital regions, but are not free transport and do not remove insertion, targeting or correction requirements.
-- A manifold transfer is an actual trajectory design problem; it is not a teleportation mechanic.
+- A manifold transfer requires an actual trajectory design.
 
 This page is a design reference. Mission-specific numerical claims, trajectory solutions and operational costs require source-specific research and validation before use.
 
@@ -106,7 +106,7 @@ Every addition must identify its source and state. Use:
 - **HISTORICAL PROTOTYPE** for prior builds that are not the current baseline.
 - **UNRESOLVED** for missing mappings, implementation facts, parameters or approvals.
 
-A design document does not prove code exists. Source code does not prove runtime behavior. A static test does not prove an engine launch. An issue or order posted does not prove another agent read or accepted it.
+
 
 ## 9. Current game baseline reference
 
@@ -121,7 +121,7 @@ This is the sole active title for the orbital/network design lane: `design/GERTE
 
 ## 11. Vessel / colony-ship architecture interface
 
-The orbital and Near-Dyson network design can support the vessel concepts indexed in [Astrofarmers Union & Vessel Interconnection](ASTROFARMERS_UNION_AND_VESSEL_INTERCONNECTION_INDEX_2026-11-27.md). This is a cross-reference, not a claim that these vessels or their mechanics are implemented.
+The orbital and Near-Dyson network design can support the vessel concepts indexed in [Astrofarmers Union & Vessel Interconnection](ASTROFARMERS_UNION_AND_VESSEL_INTERCONNECTION_INDEX_2026-11-27.md).
 
 The connected design vocabulary currently distinguishes:
 - **Dragon:** capital-ship / host architecture, described as able to house other vessels or systems. Its exact relationship to the Leviathan remains open.
