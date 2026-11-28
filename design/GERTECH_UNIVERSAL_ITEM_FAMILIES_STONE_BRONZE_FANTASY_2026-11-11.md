@@ -39,7 +39,7 @@ The first **four named families** (dagger, pike, spear, staff) are direct owner 
 
 **Job receipt principle:** same source item is debited/modified once, output instance references are unique, salvaged offcuts/failed attempts are explicit, abort/rollback does not double charge, no weapon/equipment dupes on travel, no auto-recipe unlock and no silent destruction of items a game cannot use. When a tool transforms an existing item, preserve item identity/parentage in provenance where possible. Transporting an item does not mean crafting a new copy.
 
-**The project's currently implemented Tetris Foundry** consumes ore/salvage/pure_component and produces packed_block, stabilized_frame, forged_blank and scrap. It does **not** currently create finished daggers, spears, pikes, staffs, bronze ingots or fantasy weapons; this catalog is future progression, not a claim about the existing 82-file build. Current engine runtime was not verified in this design pass.
+**The project's currently implemented Tetris Foundry** consumes ore/salvage/pure_component and produces packed_block, stabilized_frame, forged_blank and scrap. It does **not** currently create finished daggers, spears, pikes, staffs, bronze ingots or fantasy weapons; this catalog is future progression, not a claim about the existing 82-file build. 
 
 ## 5. Delivery and ownership boundary
 **Core ChatGPT:** owns shared backpack / WorldSeed adapter, authoritative item IDs and inventory-saving transactions, and eventual player/robot tooling integration. **Grok/Grokbots:** can document or make isolated tested minigame tools only with explicit scoped assignment; each minigame is a tool, not an alternate stock authority. Do not overwrite core source, add stubs, auto-merge drafts or write private owner art to public GitHub. Existing future-only rule for Sword Builder MK 1 / Shield Maker MK2 / INDENTURED / evolving player defaults remains **DO NOT IMPLEMENT YET**.
@@ -50,7 +50,7 @@ Read next: [universal item standards](../GAME_STANDARDS.md); [universal schema](
 
 **Owner exact words (2026-11-11):** "thats one thing the player need to build so their would can have Players. and we'll call them Players Backpacks. and have fantasy and call of duty types being made and traded with the rats and mice the battle filed cleaner and clearing team who goes out when you hit reset"
 
-**STATUS: FUTURE-PROGRESSION OWNER CONCEPT — NOT YET IMPLEMENTED; NO CHANGES TO THE LIVE GODOT GAME.**
+**STATUS: FUTURE PROGRESSION — NOT YET IMPLEMENTED.**
 
 ### Core distinctions
 1. **Players Backpacks is the owner's exact name of a buildable item/equipment family.** Players fabricate these so their worlds can **have Players**. This is a progression/build requirement for making a world ready to receive/host Players. It is not merely a cosmetic illustration and should not be silently equated to a loose item-stack UI.
@@ -73,7 +73,7 @@ Its relationship to this item-family catalog is through portable item definition
 
 Keep three concepts distinct:
 1. **Universal backpack:** the persistent software/data authority defined by [GAME_STANDARDS.md](../GAME_STANDARDS.md).
-2. **Players Backpacks:** the previously owner-stated future buildable item/equipment family described in Section 6, associated with making worlds ready to host Players.
+2. **Players Backpacks:** the previously documented future buildable item/equipment family described in Section 6, associated with making worlds ready to host Players.
 3. **Backpack Forge:** the separately named project for developing the backpack's role in making an RPG character's existence plausible.
 
 These may connect through compatible item definitions and manufacturing records, but they are not synonyms, duplicate inventories, or a reason to introduce a second stock ledger. Backpack Forge's exact physical systems, contents, crafting loops, and relationship to individual games remain open for its own project record.
