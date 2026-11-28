@@ -22,11 +22,11 @@ Do not rename Matrix as a Constraint Graph. Do not imply a reference image alone
 
 A visible lattice, gold rail, edge filament or glow is not proof of a working port, load path, electrical channel, connection or mount. Gold lattice edges remain decorative until the relevant ports, channels, mounts and physical relationships are verified in the source/model.
 
-In design documentation, use the owner's structural term **lattice** when it describes the actual geometry. In renderer prompts or spoken dialogue where the renderer blocks the term, use visually legible, renderer-compatible descriptions such as **armature**, **model mesh**, or **wire mesh**. Do not let a workaround alter the design meaning.
+In design documentation, use the structural term **lattice** when it describes the actual geometry. In renderer prompts or spoken dialogue where the renderer blocks the term, use visually legible, renderer-compatible descriptions such as **armature**, **model mesh**, or **wire mesh**. Do not let a workaround alter the design meaning.
 
 ## 4. Preserve identity and source geometry
 
-Use exact supplied character and object references. Do not redraw, rename, reassign, or merge identities without owner direction. Adapt subject geometry to the chosen asset while preserving the approved camera-view stations/angles when applying a common Lattice Master. New derivations are additional pages; do not replace source masters or existing character sheets.
+Use exact supplied character and object references. Do not redraw, rename, reassign, or merge identities without direction. Adapt subject geometry to the chosen asset while preserving the approved camera-view stations/angles when applying a common Lattice Master. New derivations are additional pages; do not replace source masters or existing character sheets.
 
 The source pixels and direct correction outrank AI captions, filenames, generated labels, and an agent's invented interpretation. Mark missing source assets as unavailable rather than substitute a guess.
 
