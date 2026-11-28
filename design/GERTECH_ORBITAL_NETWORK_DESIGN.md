@@ -1,5 +1,5 @@
 # GERTECH ORBITAL NETWORK DESIGN
-**Canonical design page · Owner-supplied architecture consolidated 26 November 2026**
+**Canonical design page · 26 November 2026**
 **Status: DESIGN ONLY.** No orbital infrastructure, Near-Dyson network, manifold navigation, or orbital aggregation system is claimed as implemented. This is the single active title for this design lane. Other summaries should link here rather than create parallel master documents.
 
 ## 1. Purpose and layer boundaries
@@ -52,7 +52,7 @@ Energy transport and mass transport remain separate jobs:
 
 ## 4. Directed orbital aggregation concept
 
-Owner-supplied design concept: survey small bodies, model long-horizon orbital flows, and use carefully timed small delta-v inputs, sails or other specified perturbation techniques to guide relative motion and reduce encounter velocities. Candidate outcomes include controlled rendezvous, shepherding, capture and eventual aggregation where the physical conditions permit.
+survey small bodies, model long-horizon orbital flows, and use carefully timed small delta-v inputs, sails or other specified perturbation techniques to guide relative motion and reduce encounter velocities. Candidate outcomes include controlled rendezvous, shepherding, capture and eventual aggregation where the physical conditions permit.
 
 Keep feasibility explicitly unresolved. Chaos can amplify errors; it is not automatically a capture aid. Horseshoe motion does not become a tadpole orbit merely because a generic push is applied. Each maneuver requires an explicit target orbit, perturbation and stability analysis. Gravitational reaccumulation, rubble-pile behavior, contact dynamics and active shepherding are separate design questions.
 
@@ -101,7 +101,6 @@ The same player can zoom from maker to pilot to captain. The arcade reference su
 ## 8. Required source and status discipline
 
 Every addition must identify its source and state. Use:
-- **OWNER-STATED / OWNER-SUPPLIED / OWNER-APPROVED** for provenance.
 - **DESIGN ONLY** for concepts, architectures and visual/system proposals not implemented.
 - **ACTIVE BUILD** only for source-backed current work, with runtime evidence stated separately.
 - **HISTORICAL PROTOTYPE** for prior builds that are not the current baseline.
