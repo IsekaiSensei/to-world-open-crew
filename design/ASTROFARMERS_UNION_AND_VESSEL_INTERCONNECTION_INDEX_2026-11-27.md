@@ -2,9 +2,9 @@
 **Dated design/index record · 27 November 2026**
 ## 1. Purpose and source boundaries
 
-This page connects the ideas that share a worldbuilding or system-design relationship across the current TO WORLD records. It is an index and integration map, not a replacement World Bible, project objective, game standard, or implementation handoff.
+This page connects ideas that share a worldbuilding or system-design relationship across the current TO WORLD records.
 
-The governing approach is: **connect compatible systems through explicit interfaces; keep independent identities, mechanisms, and projects distinct.** A connection does not make two things synonymous, nor does it authorize merging their code, saves, or canon.
+The governing approach is: **connect compatible systems through explicit interfaces; keep independent identities, mechanisms, and projects distinct.**
 
 ## 2. Connected vessel architecture
 
@@ -12,13 +12,13 @@ The governing approach is: **connect compatible systems through explicit interfa
 
 The Dragon has its own place. The Dragon has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
 
-Working interpretation, not a finalized hull specification:
+Working interpretation:
 - Treat the Dragon as a **host architecture or vessel-space**, not automatically as the combined identity of every vessel it carries.
 - Its interior or modular capacity can house, connect, shelter, transport, or support other systems and vessels.
 - The Dragon may assume different configurations according to the needs of a particular game.
 - Combining components should add capabilities while preserving their separate identities and usefulness.
 
-**OPEN:** Whether the Dragon physically carries the Behemoth Leviathan, docks it, surrounds it, or represents a separate capital-scale configuration has not been specified. Do not silently decide that relationship.
+**OPEN:** Whether the Dragon physically carries the Behemoth Leviathan, docks it, surrounds it, or represents a separate capital-scale configuration remains open.
 
 ### 2.2 Behemoth Leviathan — world-colony ship
 
@@ -48,7 +48,7 @@ Do not reduce it to a disposable escape pod or assume that its small relative si
 - The player starts with a crew.
 - The opening objective involves **extracting Gertrude from the Fairy Ship**.
 
-This is a starting situation, not yet a complete mission script. The exact condition described as Gertrude being “constipated with a fairy ship” is not normalized here into a specific technical explanation. whether Gertrude is trapped, integrated, lodged, entangled, or connected in another way is **OPEN / UNRESOLVED**.
+The exact condition described as Gertrude being “constipated with a fairy ship” remains **OPEN / UNRESOLVED**: whether Gertrude is trapped, integrated, lodged, entangled, or connected in another way has not yet been specified.
 
 The initial play can therefore begin with a meaningful rescue/recovery operation aboard an already-owned vessel group, rather than requiring the player to build their first ship from nothing. Specific rooms, hazards, controls, and tutorial steps remain unassigned.
 
@@ -63,11 +63,11 @@ The connection principle is broader than one fixed combined robot or capital shi
 - A component must remain useful independently when its role requires independent operation.
 - A game's needs determine which configuration is used; no single configuration defines every game.
 
-**DESIGN GUARDRAIL:** “Voltroning” is a combination pattern, not a command to collapse every vessel into the Dragon or to make every component permanently dependent on a larger host.
+“Voltroning” is a combination pattern. Components retain their own identities and can remain independently useful.
 
 ## 3. Astrofarmers Union — body plans and protection
 
-This section connects the user's robot/farmer design exploration to the wider machine-ecology and vessel setting. It does not claim a finalized species taxonomy or a linear evolutionary timeline.
+This section connects the robot/farmer design exploration to the wider machine-ecology and vessel setting.
 
 ### 3.1 Environment-shaped bodies
 
@@ -82,7 +82,7 @@ Astrofarmers' suits and robots may begin with turtle-like and crab-like design l
 - **Turtle direction:** protected central body, shell-like shielding, and a form that can shelter vulnerable components or carried equipment.
 - **Crab direction:** segmented structure, articulated limbs, distributed contact/manipulation points, and the ability to grip, brace, climb, dig, or work across irregular surfaces.
 
-These are functional design families, not a claim that every robot is literally one animal or that one must historically evolve into the other. Their exact anatomy, mobility, and task assignments remain open.
+These are functional design families. Their exact anatomy, mobility, and task assignments remain open.
 
 ### 3.3 Fairy — winged biped form
 
@@ -98,10 +98,10 @@ A robot intended to withstand projectiles, including advanced projectiles, could
 
 The inspiration came from noticing faceted/angled forms associated with anti-radar aircraft. Keep the inspiration distinct from the engineering claim:
 - Faceting or stealth shaping for radar behavior does **not** by itself establish projectile resistance.
-- The triangular/pyramidal frontal geometry is a proposed armor concept, not a verified impenetrable design.
+- The triangular/pyramidal frontal geometry is a proposed armor concept.
 - The deliberately vulnerable rear creates a directional protection problem: orientation, maneuvering, formation, maintenance access, and rear coverage may matter.
 
-Material, angles, thickness, projectile classes, impact behavior, and test results are **OPEN**. Do not claim literal invulnerability.
+Material, angles, thickness, projectile classes, impact behavior, and test results are **OPEN**.
 
 ### 3.5 “A shield” and “shielding” are separate design families
 
@@ -119,7 +119,7 @@ Either family may later include passive, active, physical, energetic, or mixed i
 |---|---|---|
 | [GERTECH Orbital Network Design](../design/GERTECH_ORBITAL_NETWORK_DESIGN.md) | Ships, colony vessels, carriers, orbital logistics, maintenance, and the MICRO / MESO / MACRO operating scales can use orbital infrastructure. | Orbital trajectories and rendezvous remain orbital mechanics; a ship's docking or combination logic is not itself a Gate mechanism. |
 | GERTECH Gate layer, described in the Orbital Network Design and [World Layers Addendum](../canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md) | A vessel or colony system may use a Gate interface where designed. | Gate pocket connections remain distinct from orbital transfers, vessel propulsion, and docking. |
-| Workshop / fabrication layer | Ship components, protective shells, tools, repairs, and modular interfaces can be manufactured and maintained through workshop processes. | A design concept does not establish a recipe, material, or current build feature. |
+| Workshop / fabrication layer | Ship components, protective shells, tools, repairs, and modular interfaces can be manufactured and maintained through workshop processes. | Specific recipes, materials, and build features remain to be defined. |
 | WorldSeed layer | Vessels, rooms, crew, parts, docking relationships, and world state could be represented as persistent entities with stable IDs if a future game defines that schema. | Do not alter or merge current WorldSeed saves or schemas to imply this design is implemented. |
 | Deep-time integrated machine ecology | Turtle/crab forms, Fairy androids, and vessel/environment interfaces can be different expressions of one long-lived technological ecology. | Do not force all forms into one species, body plan, or chronological progression. |
 | Universal game standards and shared inventory | Portable equipment, supplies, and player state can travel between compatible games through the existing standards. | The standard is a data contract; cross-game runtime integration remains separately verified and must not be presumed. |
@@ -137,7 +137,7 @@ It remains its own project rather than becoming a ship subsystem or an Astrofarm
 
 ### Keep separate
 - The universal backpack data system is not the same thing as a physical backpack object.
-- The previously documented **Players Backpacks** are an future buildable item/equipment family for making worlds ready to host Players. Do not silently rename or replace that concept with Backpack Forge.
+- The previously documented **Players Backpacks** are a future buildable item/equipment family for making worlds ready to host Players. Keep that concept distinct from Backpack Forge.
 - Backpack Forge is not automatically part of the Behemoth, Fairy Ship, Dragon, or Astrofarmers Union.
 - A more detailed physical feature list for Backpack Forge is not canonized by this index. Its project-specific design remains to be developed.
 
@@ -175,4 +175,3 @@ The following records or ideas have nearby names or themes but must not be merge
 - [TO DOG solar Dragon handoff](../game/handoffs/TO_DOG_SOLAR_DRAGON_SHARED_MAP_WINDOW_2026-11-11.md)
 - [TO DOG World Version 2026-11-20 R2](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/canon/TO_DOG_WORLD_VERSION_2026-11-20_R2.md)
 
-**Status:** Design/index only. No game code, save data, schemas, World Bible passages, private media, or existing project records were rewritten by this document.
