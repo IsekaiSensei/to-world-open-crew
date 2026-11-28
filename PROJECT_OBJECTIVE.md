@@ -1,5 +1,5 @@
 # PRIORITY ZERO — READY MAKER ONE: THE LIVING WORLD BECOMES CINEMA
-**Owner canon, 2026-11-17. Highest-level objective for new TO WORLD / GERTECH / Ready Maker One projects and cross-engine handoffs.**
+**17 November 2026. Highest-level objective for new TO WORLD / GERTECH / Ready Maker One projects and cross-engine handoffs.**
 
 > The game determines who wins. The history reveals how. The studio discovers and makes the movie inside it.
 >
@@ -9,7 +9,7 @@
 
 Build an open-contribution, modular, persistent, multi-level, holographic MMORPG that the owner actually creates, governs, inhabits, plays and stars in, and that doubles as a cinematic production studio. Community play becomes real in-world history. The most compelling results can become professionally directed motion pictures or an episodic cinematic series—not raw gameplay footage and not a Twitch highlight compilation. The audience can enjoy the movie without even knowing it came from a game. Never sacrifice this long-term purpose for short-term feature simplification.
 
-**Identity:** **READY MAKER ONE** is the owner's established fan-fiction sequel concept to *Ready Player One*: *The LEGO Movie* meets *Wreck-It Ralph* for real, with holograms and levels. The owner is an in-world player and difficult-to-find boss. Finding him may yield unusual rewards. Favoritism and nepotism are intentional fictional social dynamics. Preserve named concepts and their boundaries: a verified connection to TO WORLD / GERTECH is permitted, but do not silently collapse separately established stories into one.
+**Identity:** **READY MAKER ONE** is the established fan-fiction sequel concept to *Ready Player One*: *The LEGO Movie* meets *Wreck-It Ralph* for real, with holograms and levels. The owner is an in-world player and difficult-to-find boss. Finding him may yield unusual rewards. Favoritism and nepotism are intentional fictional social dynamics. Preserve named concepts and their boundaries: a verified connection to TO WORLD / GERTECH is permitted, but do not silently collapse separately established stories into one.
 
 ## The players make the world
 
@@ -43,7 +43,7 @@ Before implementation, write a short **Priority Zero alignment statement** descr
 
 **Preservation law:** *An addition should preserve everything that exists and add new capabilities. It should never silently replace an established system with a simpler description of it.*
 
-This is a governing **long-term objective**, not a new GO to alter current film routing, dialogue, approved imagery, shot timings, cast locks, game code or the owner's selected next task. Owner-stated corrections override assistant inferences. Preserve original source passages, existing successful versions and linked records.
+This is a governing **long-term objective**, not a new GO to alter current film routing, dialogue, approved imagery, shot timings, cast locks, game code or the owner's selected next task. Later direct corrections take precedence over earlier interpretations. Preserve original source passages, existing successful versions and linked records.
 
 ## Canon source
 
