@@ -1,9 +1,9 @@
 # TO WORLD — PROJECT COMPASS, READY MAKER ONE, FILM / SERIES, AND CROSS-PLATFORM MMORPG
 **Shared AI-agent entry point · 26 November 2026**  
 **Owner:** Ryan / Isekai Ryan  
-**Status:** Working project compass and source index. Existing owner canon is linked, not replaced. The build sequence in Section 8 is an **ASSISTANT-PROPOSED planning synthesis**, not an owner-approved implementation order unless Ryan separately approves it.
+**Status:** Working project compass and source index. Existing canon is linked, not replaced. Section 8 is a proposed planning sequence, not an implementation order.
 
-> **The owner's overall vision:** an interconnected gaming system that connects with movies and film.  
+> **Overall vision:** an interconnected gaming system that connects with movies and film.  
 > **READY MAKER ONE:** the recognizable film/MMORPG project and organizing objective that makes the larger system understandable.  
 > **TO WORLD:** the shared seed / world foundation. These are related, but they are not interchangeable names or a folder hierarchy.
 
@@ -14,7 +14,7 @@ This page is for every AI agent, human collaborator, game developer, writer, fil
 ## 1. Read-first orientation
 
 1. **This compass:** understand the relationship between TO WORLD, READY MAKER ONE, the film/series, and the cross-platform MMORPG.
-2. **[READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md):** the owner-canon Priority Zero objective. Read the complete page. It governs new related projects and handoffs.
+2. **[READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md):** the Priority Zero objective. Read the complete page. It governs new related projects and handoffs.
 3. **[TO WORLD repository README](README.md):** current entry points, game standards, source status, and current task records.
 4. **[Current series and film continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit)** and **[native film router / act catalog](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit)**: current Google-native film production references. Read through Gemini/Drive access; do not assume a GitHub link proves these sources were opened.
 5. **[Current World Bible — tab 00 / Start Here](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit)**, **[World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit)**, and **[Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit)**: primary world, names, and terminology sources.
@@ -33,10 +33,10 @@ TO WORLD is the shared seed / world foundation and creative universe. It is not 
 
 The governing source-faithful vision is **an interconnected gaming system that connects with movies and film**. Individual projects and experiments are components or perspectives within that vision, not a linear sequence in which one project replaces another.
 
-The owner has described different games as different interactive interfaces affecting the same seed. This matters: do not create a new disconnected world simply because a different game, medium, player body, camera, or engine is used.
+Different games can act as different interactive interfaces affecting the same seed. This matters: do not create a new disconnected world simply because a different game, medium, player body, camera, or engine is used.
 
 ### READY MAKER ONE
-READY MAKER ONE is the MMORPG film project, recognizable entry point, and organizing objective that makes the larger connected system understandable. It is an owner-established fan-fiction sequel concept to *Ready Player One*, with a stated creative mix of *The LEGO Movie* and *Wreck-It Ralph*, holograms, levels, and a world that can be entered and changed.
+READY MAKER ONE is the MMORPG film project, recognizable entry point, and organizing objective that makes the larger connected system understandable. It is an established fan-fiction sequel concept to *Ready Player One*, with a stated creative mix of *The LEGO Movie* and *Wreck-It Ralph*, holograms, levels, and a world that can be entered and changed.
 
 READY MAKER ONE is **not** the parent folder, the name of TO WORLD, or another sibling branch. TO WORLD remains the shared world foundation. READY MAKER ONE gives the audience a legible entry point into the wider idea.
 
@@ -49,7 +49,7 @@ A different engine, platform, camera, character, or genre does not by itself cre
 
 ## 3. READY MAKER ONE — the game determines the movie
 
-The owner-canon objective is fully recorded in **[PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md)**. The central principle is:
+The objective is fully recorded in **[PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md)**. The central principle is:
 
 > The game determines who wins. The history reveals how. The studio discovers and makes the movie inside it.
 
@@ -78,7 +78,7 @@ The film and episodic series are not promotional footage pasted on top of a game
 
 The source production concept is to **record what is actually happening, then turn that record into a scripted science-fiction series**. The raw source includes the maker's decisions, discoveries, conversations, AI misunderstandings, corrections, failed attempts, repairs, jokes, arguments, and working results. The cinematic adaptation may compress, dramatize, combine, stage, visualize, and give events rhythm, but historical source and dramatic invention must remain distinguishable.
 
-The owner has used the Netflix wordplay deliberately: a **net of connected lives** and a continuing **stream of flicks**. Preserve that playful naming idea. A streaming/television outlet is an aspiration in the source objective, **not evidence of a Netflix contract, partnership, commission, or distribution agreement**.
+The Netflix wordplay is deliberate: a **net of connected lives** and a continuing **stream of flicks**. Preserve that playful naming idea. A streaming/television outlet is an aspiration in the source objective, **not evidence of a Netflix contract, partnership, commission, or distribution agreement**.
 
 The movie/series should be watchable as a complete cinematic work even by someone who does not know it came from a game. It should be professionally directed and edited: camera, performance, framing, story, music, and sound are part of the work. The game provides authoritative history and reusable world assets; filmmakers create the cinematic telling.
 
@@ -124,7 +124,7 @@ The target experience is a persistent, modular, player-created MMORPG that can b
 
 ## 6. Maker principle: show the line that supplies the world
 
-Ryan's 26 November explanation is an owner-stated clarification of how world placement should be understood:
+The 26 November explanation clarifies how world placement should be understood:
 
 The world should not cut from town to dungeon, shop menu to chest open, or spawn point to monsters while hiding the supply mechanism. It should show the infrastructure and route between source and result. A chest's contents, a shop's stock, a drop, and a spawn are caused by a line of infrastructure that places and supplies them.
 
@@ -154,23 +154,23 @@ Use the current task register and build handoff for operational status. This sec
 - WorldSeed local inventory ↔ universal shared backpack is **UNRESOLVED**. No duplicate ledgers or assumed integration.
 
 ### TO FAIRY World Seed direction
-The 18 November source instructions describe a separate 3D constructible World Seed direction: traversable geometry, physical room modules, detachable solids, fabrication, mechanisms, power, and persistent saved structure. The linked source describes a source-only v2 draft and specifically says Godot runtime has not run and the draft is not a playable or owner-approved implementation. It must not overwrite the Aqua Workshop project or its saves.
+The 18 November source instructions describe a separate 3D constructible World Seed direction: traversable geometry, physical room modules, detachable solids, fabrication, mechanisms, power, and persistent saved structure. The linked source describes a source-only v2 draft and specifically says Godot runtime has not run and the draft is not a playable implementation. It must not overwrite the Aqua Workshop project or its saves.
 
 ### Saturn Astra modular cockpit direction
-The 10 November design source describes one owner-selected reference automobile first, with modular mechanical docking and an optional separate four-rotor attachment. The page labels this DESIGN, not completed vehicle simulation. Its 26 November correction changes the reference workflow to JPEG Scrolls, not LoRAs. See [Saturn Astra modular cockpit world seed](design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md).
+The 10 November design source describes one selected reference automobile first, with modular mechanical docking and an optional separate four-rotor attachment. The page labels this DESIGN, not completed vehicle simulation. Its 26 November correction changes the reference workflow to JPEG Scrolls, not LoRAs. See [Saturn Astra modular cockpit world seed](design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md).
 
 ### Runtime verification
 No PASS may be recorded from static source reading alone. Use [GERTECH Game Task Register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) for the seven required checks: import, launch, full TETRAFORGE round/accounting, persistence, reset/backup, asset inspection, and Steam Deck controls/FPS.
 
 ---
 
-## 8. Proposed build sequence (ASSISTANT-PROPOSED, pending Ryan's direction)
+## 8. Proposed build sequence
 
-This is a planning synthesis of the existing owner objective and current source records. It is not a GO to start all phases at once, not a new canon hierarchy, and not permission to alter protected builds or film routing.
+This is a proposed sequence, not a GO to start all phases at once, not a new canon hierarchy, and not permission to alter protected builds or film routing.
 
 ### Phase A — Complete the shared source map
 - Read the current World Bible, controlled glossary, full name/identity registers, dialogue bank, complete chat exports, current film router, game standards, and active build registers.
-- Link source originals and versions. Make provenance visible: OWNER-STATED, OWNER-SUPPLIED, OWNER-APPROVED, ASSISTANT-PROPOSED, INFERENCE, UNVERIFIED, SUPERSEDED.
+- Link source originals and versions.
 - Preserve exact Ryan language in source context. Do not promote a summary or transcript reconstruction as a verbatim chat export.
 - Identify access gaps, duplicate exports, missing originals, and contradictions for Ryan. Do not rewrite the source documents to make the index look tidy.
 
@@ -191,7 +191,7 @@ This is a planning synthesis of the existing owner objective and current source 
 - Establish creator permissions, safe contribution review, source ownership, attribution, versioning, and rollback.
 - Let players/creators contribute a contained world/map/mechanic/quest/asset package through a documented interface.
 - Verify that a contribution can be loaded, tested, reviewed, promoted, and later retired without corrupting the persistent world.
-- Establish the owner-defined monthly content/raid cycle only when its event history, contribution and moderation rules are explicit.
+- Establish the monthly content/raid cycle only when its event history, contribution and moderation rules are explicit.
 
 ### Phase E — Connect play history to cinematic production
 - Record authoritative game events and state evidence as play occurs, with creator permission and exact provenance.
@@ -260,13 +260,13 @@ For each actual source, return: exact Google Drive title, native URL, file ID, v
 
 - Ryan is the Captain and final authority over canon, priorities, approvals, consequential GO/HOLD decisions, and release.
 - Gemini is CO and steward of Google Drive / Google-native source records. ChatGPT is XO and GitHub shared-reference steward. Follow the latest owner-directed lane boundaries.
-- GitHub is the shared reference for all agents. Link to the original source and record its provenance; do not create competing master documents.
+- GitHub is the shared reference for all agents. Link to the original source; do not create competing master documents.
 - Google Drive and GitHub are not mirrors. Public GitHub must not expose private conversations, private identity/account data, unreleased artwork binaries, or other private source material by assumption. Share public-safe project records and links to owner-authorized sources. Gemini should verify native source permissions and use Drive-native links for private source records.
 - **No art binaries in GitHub; no code in Google Drive.** Keep game source, manifests, schemas and technical records in GitHub. Keep original art, video, audio, private conversations and native production masters in their authorized storage.
 - Preserve ORDERS.md and AGENTS.md under their route-lock rule. Do not create or edit protected replacements without the exact phrase "Admiral Override".
 - Check existing GitHub and native source records before drafting. Preserve originals; add dated linked addenda only when Ryan asks or a verified gap requires one.
 - A post is not proof of a read. A handoff is not acceptance. A source file is not a runtime test. A design is not implementation. A render is not a finished film. A film is not published merely because an export exists.
-- Use provenance labels on material claims: **OWNER-STATED**, **OWNER-SUPPLIED**, **OWNER-APPROVED**, **ASSISTANT-PROPOSED**, **INFERENCE**, **UNVERIFIED**, and **SUPERSEDED**. Keep the label attached to the specific claim.
+
 
 ## 11. Current agent assignments related to source context
 
