@@ -24,4 +24,4 @@
 - Current film route is separately controlled in Google orders/Meta router. **Do not alter film direction or approve renders from game graphics updates.**
 
 ## Verification boundary
-This is a dated **owner direction**, not proof a GitHub push was read by Grok or that a new Godot build passed Steam Deck runtime QC. The game ZIP is issued separately as a private/user file and must not be represented by this Markdown handoff alone.
+
