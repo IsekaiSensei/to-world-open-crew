@@ -1,5 +1,5 @@
 # TO DOG / GERTECH — Godot 2D playable game: flow + Work coding projects
-**Status:** Owner-requested implementation map (2026-11-17). This is a build brief, not evidence that the 2D game already runs. No artwork or film source is replaced, no old 3D game is edited by this document, and no independent new canon is declared.
+**Status:** Implementation map (2026-11-17). This is a build brief, not evidence that the 2D game already runs. No artwork or film source is replaced, no old 3D game is edited by this document, and no independent new canon is declared.
 
 **Priority Zero alignment:** This complete 2D campaign slice advances modular gameplay, persistent characters and objects, recoverable event history, reusable visual assets, and real transitions between worlds. Future Ready Maker One MMORPG and film-production objectives remain separate expansions, not an excuse to delay a playable 2D game.
 
@@ -7,7 +7,7 @@
 - **Playable game:** TOP-DOWN 2D / optional layered 2.5D presentation of TO DOG. Outside view of the DOG and nearby FAIRY; Gauntlet-style live exploration/combat, not the rejected first-person Godot 3D workshop. Locations and characters use selectable user-supplied pictures. No authoring new faces, no mandatory 3D scene tree.
 - **Player promise:** DOG explores, fights, digs, retrieves a real identified part, processes it, installs it in the SAME damaged unit, passes a working test, saves progress, discovers a Fairy checkpoint, crosses a portal into a second area, wins a final challenge, and can continue playing. Every effect changes game state.
 - **Evidence:** The November 14 TO DoG progression record lists Tetris Foundry as implemented in a LEGACY Godot 3D project, DIG DOG/Breakout as incomplete docks or partial logic, and the 2D remake as planned. The legacy source is mirrored in `godot/GERTECH_Aqua_Workshop/` but is **not** evidence of an existing playable 2D remake. Prior TO DOG fuse/door tests belong to a different prototype; any reused code must be independently imported and tested.
-- **Art is replaceable, not a gate.** A deliberately plain placeholder playthrough must function completely with no selected JPEGs. A single data-driven art-slot manifest later swaps in owner-approved pictures without changing combat, coordinates, inventories, damage, spawn state or story.
+- **Art is replaceable, not a gate.** A deliberately plain placeholder playthrough must function completely with no selected JPEGs. A single data-driven art-slot manifest later swaps in selected pictures without changing combat, coordinates, inventories, damage, spawn state or story.
 - **Scope line:** first shipped game = finite, replayable 2D campaign with one completed cross-area loop. Full MMO servers, cross-engine transport to separate executable games, AI-created cinematic movies, advanced robot skins and actual volumetric 3D meshes are *separate future projects*, not silently claimed as implemented.
 
 ## Full player flowchart
@@ -64,7 +64,7 @@ flowchart TD
 **World travel / cutscene:** `checkpoint -> save universal backpack+equipment+active spawner state -> play INSIDE transition (or approved placeholder) -> resolve destinationGameId/worldId and spawnPointId -> restore destination-local flags and cooldowns -> arrive and acknowledge -> atomically commit transition`. Failed load goes back to source. No video itself is expected to serialize state. A destination world keeps its own coordinates; inventory never becomes a new copy.
 
 ## Minimum playable map and content
-Use neutral internal IDs, because owner art selection may establish different locations:
+Use neutral internal IDs, because art selection may establish different locations:
 - `zone_01_start`: damaged starter DOG, movement/laser-pointer tutorial, one real item/fuse puzzle, basic hostile, first salvage.
 - `zone_02_field`: branching path, resource/dig site, Gauntlet combat, discover first recoverable Fairy checkpoint.
 - `zone_03_workshop`: physically accounted item input, TETRAFORGE, DOGIEPRESS, repair/READY gate, inventory panel, assembly/snap yard.
@@ -84,7 +84,7 @@ The game must never claim a world exists because a button says "Enter" while the
 - `events[]`: append-only `event_id`, monotonic `tick`, `world_id`, `actor_id`, `unit_id`, `subject_id`, `event_type`, `tx_id` (nullable), `helper_actor_id` (nullable), `technology_family_id` (nullable), `tier_id` (nullable), `metrics_before`, `metrics_after`, `result` and `evidence_ref` (nullable). Core events: `item_collected`, `item_spent`, `part_forged`, `repair_test`, `construction_validated`, `helper_action`, `spawn_repaired`, `fairy_checkpoint`, `portal_travel`, `boss_defeated`. An event records an actual committed state transition; cutscenes do not generate fake history. The `tier_id` field is available without forcing an unapproved hierarchy or linking a technology family to costume color.
 - `constructs[construct_id]`: `piece_ids`, `solid_ids`, `world_local_transforms`, `connector_states`, `functional_result` and `validation_revision`; save the physical 2D collision/use state in addition to visuals and graph hints.
 - `fairy_world_links[link_id]`: `fairy_id`, `world_book_id`, `world_id`, `spawn_point_id`, `discovered`, `enabled`; match actual paired IDs on arrival. Color is an appearance option and is **not** a unique identity or job assignment.
-- `helper_rules[station_id]`: `behavior` (`none|advisory|required`), `eligible_helper_ids` (possibly empty), `baseline_metrics`, `expected_delta`, `result_metric`, `approval_status` (`proposed|owner_selected|verified`). `advisory` allows solo operation, optionally with a measured bonus. `required` blocks a specific operation if its approved prerequisite is missing. **Default to advisory/no bonus** in the first playable game; never convert suggested Rat/Gold/Blue/Rooster job allocations into owner-approved locks.
+- `helper_rules[station_id]`: `behavior` (`none|advisory|required`), `eligible_helper_ids` (possibly empty), `baseline_metrics`, `expected_delta`, `result_metric`, `approval_status` (`proposed|owner_selected|verified`). `advisory` allows solo operation, optionally with a measured bonus. `required` blocks a specific operation if its approved prerequisite is missing. **Default to advisory/no bonus** in the first playable game; never convert suggested Rat/Gold/Blue/Rooster job allocations into fixed locks.
 - `MinigameResult`, produced by EVERY station: `session_id`, `station_id`, `recipe_id`, `input_entries`, `status` (`success|failure|cancelled`), `raw_score`, `metrics`, `helper_actor_id` (nullable), `tier_id` (nullable), and `requested_output`. WORK-04 validates inventory, recipe, availability, thresholds, helper rules and receipt; it alone issues the resulting `tx_id` and accepted event. No free parts on failure or repeated click.
 **Measurement contract:** Each helper or station claim names an observable variable, a before value, an after value and its effect **in the next playable room** (e.g. `durability +5` changes a leg's load-test threshold; a revealed hidden salvage marker persists after save; an electrical connection test either passes or fails). A completion screen or high score without observable downstream effect does not pass. Compare no-helper baseline to with-helper result with identical seed and starting inventory; report deltas and any gating rule. The first acceptance test is deliberately **solo-only**; it does not validate helpers.
 
@@ -105,7 +105,7 @@ After WORK-04 + WORK-05 + WORK-07: with identical starting save, a selected scou
 | Gold-style lattice verification | WORK-07, functional test | Proposed, do not color-lock |
 | Blue-style containment | WORK-10, JezzBall/vacuum adapter | Proposed optional station |
 | Rooster-style inspection | WORK-10, diagnostics adapter | Proposed optional station |
-| Probe scouting | WORK-05, independent prospecting/scan mode | Explicit subtask, not forgotten; no extra WORK-13 until owner selects larger scope |
+| Probe scouting | WORK-05, independent prospecting/scan mode | Explicit subtask, not forgotten; no extra WORK-13 until the larger scope is selected |
 
 ## Work readiness map — do not accept integration by implication
 | Project | Code readiness | Cannot be claimed complete until |
@@ -133,7 +133,7 @@ No Work ticket should be blocked merely because a document proposes an exclusive
 `WorldSeedPiece` is an actual selected, inventory-backed, placeable 2D construction part with collision outline, real connectors and saved transform. Graph math can assist snapping but is never itself the deliverable.
 **Explicit retention boundary:** Keep rejected experiments as historical references, not live implementation dependencies. No automatic resurrection of the failed 3D WorldSeeder as the 2D gameplay foundation.
 
-## Art selection is the OWNER'S last stage
+## Art selection is the final stage
 Implement `res://data/art_slots.json` and `ArtRegistry.gd` with fallbacks. No art path hardcoded in game logic. Support one file per slot or a sprite-sheet+frame metadata. Give each placeholder a stable slot ID, screen placement and visible frame box so Ryan can select pictures without new code.
 ```
 intro.pages_sequence       -> opening selected frames / stills (skippable)
@@ -191,7 +191,7 @@ These are **coding assignments**, not completed features and not a mandate to is
 **Pass:** correct pairing opens gate; wrong pairing does not; summon sends an item with source ID and returns same item; inventory unaffected by the cutscene; travel + return preserve equipment, active wave and previous checkpoint; deliberate failure rolls back.
 
 ### WORK-09 — World Seed Pile of Shapes: playable construction
-**Depends:** 02+04. **Build:** follow the owner picture's progression **raw triangular pieces → assembled panels → first complete tetrahedron (four triangular faces) → functional modular block → additional five-solid families**. Generate seeded, distinct inventory-backed, **placeable 2D depictions** of tetrahedron/cube/octahedron/dodecahedron/icosahedron with snap connectors, collision outlines, rotation, saved placement and tangible construction functions. Respect real face geometry: cube has square faces and dodecahedron pentagonal faces, so advanced face-panel assembly is required rather than pretending all five solids are made directly from triangular faces. Gameplay must include the actual assembly/unlock step and a traversable bridge/support/relay. A diagram of 5 shapes or decorative graph fails.
+**Depends:** 02+04. **Build:** follow the reference picture's progression **raw triangular pieces → assembled panels → first complete tetrahedron (four triangular faces) → functional modular block → additional five-solid families**. Generate seeded, distinct inventory-backed, **placeable 2D depictions** of tetrahedron/cube/octahedron/dodecahedron/icosahedron with snap connectors, collision outlines, rotation, saved placement and tangible construction functions. Respect real face geometry: cube has square faces and dodecahedron pentagonal faces, so advanced face-panel assembly is required rather than pretending all five solids are made directly from triangular faces. Gameplay must include the actual assembly/unlock step and a traversable bridge/support/relay. A diagram of 5 shapes or decorative graph fails.
 **Pass:** player collects four triangle faces, assembles a tetrahedron, unlocks its specific linkage/bracing function, places and snaps it into a bridge/relay, visibly gains access to a previously blocked path, and saves/reloads with identical geometry and functionality. A separate test instantiates all five valid solid families as functional pieces. This 2D game does **not** claim to generate volumetric 3D meshes; that is a distinct later 3D game/export acceptance test.
 
 ### WORK-10 — Remaining workshop arcade stations and physical pipeline
@@ -236,7 +236,7 @@ flowchart LR
 
 ## Milestone scopes — prove SOLO before HELPERS
 **Milestone A — solo complete loop:** Launch → DOG moves/inspects → recover real item → spend/forge once → install in SAME DOG → load/READY test → door opens → save/quit/reopen. No helper is required or evaluated. A saved success does not depend on selected pictures.
-**Milestone B — helper comparison:** Same initial save/seed → scout/probe (or owner-selected helper) creates a measured, persisted discovery → DOG recovers item → optional verification changes measured test result → save/quit/reopen retains helper event, part lineage and unit identity. Compare the identical solo branch: no helper cannot generate unearned resources. This milestone is separate and may be deferred without falsely downgrading the completed solo game.
+**Milestone B — helper comparison:** Same initial save/seed → scout/probe (or selected helper) creates a measured, persisted discovery → DOG recovers item → optional verification changes measured test result → save/quit/reopen retains helper event, part lineage and unit identity. Compare the identical solo branch: no helper cannot generate unearned resources. This milestone is separate and may be deferred without falsely downgrading the completed solo game.
 **Milestone C — full campaign:** Start through ending and continued play, including functional solid construction, a real Fairy/Book match, a paid item summon and a rollback-safe portal transfer. Never call mere scenes or screenshots completed features.
 
 ## Demonstration contract for every Work project
