@@ -1,5 +1,5 @@
 # TO WORLD — Saturn Astra modular cockpit world seed
-**Design reference — November 10, 2026. Not a claim of playable implementation or a Meta render order.**
+**Design reference — November 10, 2026.**
 
 ## Core game
 Build and iron out ONE reference automobile first: the recognizable black five-door Saturn Astra commuter. The purpose is a reusable car-as-cockpit system that other players can use with this reference module or adapt to a car of their own choosing. Any car, from any manufacturer and era, has the *potential* to be a cockpit module; that is a design goal, not an assertion that every car is already modeled or playable. Player-built finished vehicles may earn a **canon level**; exact criteria, review process, and reward mechanics have not yet been defined.
@@ -20,13 +20,13 @@ The two visual design requirements are BOTH binding: (a) show the complete rear-
 A separate modular flight capability uses **four rotor assemblies** attaching mechanically to the intact car. Once attached, articulated arms **fold outward** to a stable four-rotor lift configuration. The reviewed short film demonstrates the fold-out and takeoff visually; clip-on arrival and actual game physics were not verified in that footage. These are optional separate modules, not permission to replace the SR-71 cockpit mechanism or add rotors to every spacecraft scene.
 
 ## Visual DNA / LoRA
-For each player's original car, one car-specific LoRA can supply a visual styling guide for modular spacecraft renders: finish, paint, trim, metal texture, silhouette, panel break lines, headlights, glazing and interior character. The GERTECH chassis/functions/ports remain separable. A LoRA-generated image **is not** automatically a working 3D mesh, collision body, or a validated docking joint. First prototype and test the owner's Saturn appearance; permit players to iterate their own.
+For each player's original car, one car-specific LoRA can supply a visual styling guide for modular spacecraft renders: finish, paint, trim, metal texture, silhouette, panel break lines, headlights, glazing and interior character. The GERTECH chassis/functions/ports remain separable. A LoRA-generated image **is not** automatically a working 3D mesh, collision body, or a validated docking joint. First prototype and test the Saturn appearance; permit players to iterate their own.
 
 ## Film route / distinction from game
 For the selected film redesign, the ordinary Saturn boards a Navy helicopter/amphibious assault carrier through a real vehicle-loading entrance, rides on the **surface** toward the Mariana Trench, then enters the purpose-built cockpitless aircraft from its rear and locks in as the cockpit. The completed craft launches, enters the water, and descends toward the facility. The carrier **does not submerge**. This replaces the earlier concealed Coronado road slab / submersible ferry route for the revised sequence. The older route and original six-paragraph GERTECH MORGUE monologue are history/source material, not to be deleted or paraphrased.
 
 ## Storyboard and source hygiene
-When the owner requests a storyboard, use **static numbered comic panels**, including a 5×5 page when specified, with enough cutaway views to prove physical operations. Consult the approved Gremlin JPEG before matching its specific design treatment; do not invent new labels, identities, mythology or named aircraft. Earlier generated inscriptions such as “Darkwing,” aircraft serials and tan/khaki panels are **not current canon**. “Khaki” arose from misheard **kayak**, a boat reference, and did not authorize any color change. No speculative names or comments on artwork; operations/agent status notes belong outside the rendered panels.
+When creating a storyboard, use **static numbered comic panels**, including a 5×5 page when specified, with enough cutaway views to prove physical operations. Consult the approved Gremlin JPEG before matching its specific design treatment; do not invent new labels, identities, mythology or named aircraft. Earlier generated inscriptions such as “Darkwing,” aircraft serials and tan/khaki panels are **not current canon**. “Khaki” arose from misheard **kayak**, a boat reference, and did not authorize any color change. No speculative names or comments on artwork; operations/agent status notes belong outside the rendered panels.
 
 ## Implementation status (2026-11-10)
 - World Seed v0.1 exists as a separate construction-data prototype; it is **not** a completed Saturn vehicle or flight simulation.
