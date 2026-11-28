@@ -1,6 +1,6 @@
 # GERTECH / THE MAN IN THE POCKET — PROGRESSION MAP + ACTUAL BUILD AUDIT
 **Date:** 2026-11-11 · **Scope:** GAME only · **Status:** working synthesis and source-level audit; **not** a new Godot feature or film directive.  
-**Owner naming correction:** **DIG DOG** is the approved in-game name. **Dig Dug** is only a *mechanics reference*, not the player-facing dock name. Prior ChatGPT audit saying otherwise was wrong.
+**DIG DOG** is the public in-game name. **Dig Dug** is only a *mechanics reference*.
 
 ## 1. Evidence, authority and release
 The authoritative source is the existing [Godot project](../godot/GERTECH_Aqua_Workshop/) with [current build handoff](GODOT_CURRENT_BUILD_HANDOFF.md). Code inspected from GitHub, plus a direct byte-level check of the full 82-file private ZIP. Core source is **Godot 4.7 / GL Compatibility**; the main scene is `res://scenes/workshop.tscn`. The full ZIP included `workshop/inventory.gd` and the `worldseed/` scripts. Do not use the 54-file incomplete/stubbed ZIP.
@@ -34,7 +34,7 @@ ADDITIVE MINI-GAME TOOLS — DESIGNED / PROTOTYPE ASSIGNMENT, NOT MERGED
   TIME ICE IDLE → GAME TIME currency             [no time-ledger implementation]
   GLASSBLOWING → made glass tubes                [no playable station]
 
-POTENTIAL FUTURE CONSTRUCTION / ECONOMY FLOW (OWNER RULES, NOT IN BUILD)
+POTENTIAL FUTURE CONSTRUCTION / ECONOMY FLOW (NOT IN BUILD)
   Mine / recover / refine → material inventory
     → Align mana, health, power, poison crystals & Time Ice as a distinct time currency
     → Fabricate modular crystal blocks + superconducting GOLD-line links
@@ -51,10 +51,10 @@ POTENTIAL FUTURE CONSTRUCTION / ECONOMY FLOW (OWNER RULES, NOT IN BUILD)
 
 **Source vs proposal boundary:** The *visual* DNA double-helix Galactic Ether Relay currently present in the workshop is not a working travel portal. The crystal reactors, living-metal loom, vats and Mouse Maze exhibit are visible environment architecture; do not equate these with implemented manufacturing games or NPC intelligence. The seven docks are physical, not seven playable minigames. Save/load/F9 reset pathways exist in code and still require actual Godot on-device tests.
 
-**Owner's shop/spawn rule:** Two real connected wormholes are the shop prerequisite. Mice and Rats give crystals **in exchange for the player's blown glass tubes**; the direction of the trade matters. Giving the Rats of **NIMB** a complete set of laboratory equipment unlocks a spawn point. Lab parts, exact trades, station outputs, NPC spawns, spawn allowed entities, cooldowns and recipes are not yet specified. Do not generate free stock or invent these parameters.
+**Shop/spawn rule:** Two real connected wormholes are the shop prerequisite. Mice and Rats give crystals **in exchange for the player's blown glass tubes**; the direction of the trade matters. Giving the Rats of **NIMB** a complete set of laboratory equipment unlocks a spawn point. Lab parts, exact trades, station outputs, NPC spawns, spawn allowed entities, cooldowns and recipes are not yet specified. Do not generate free stock or invent these parameters.
 
 ## 3. Tools and operations are MANY-TO-MANY
-Owner correction: **A minigame is a tool, not a fixed one-output recipe.** A selected operation (refine, assemble, cut, sort, transport, build, repair, etc.) + target item/structure + input materials + tool capabilities + success state determine result. **Balloon and Bubble** might both assemble, and either may later refine or build depending on approved job. Tools may evolve **in visuals and functionality**, but stylistic skin never silently changes economy/physics. No standalone mini-game prototype writes the live inventory; ChatGPT/core reviews receipts and controls integration.
+**A minigame is a tool, not a fixed one-output recipe.** A selected operation (refine, assemble, cut, sort, transport, build, repair, etc.) + target item/structure + input materials + tool capabilities + success state determine result. **Balloon and Bubble** might both assemble, and either may later refine or build depending on approved job. Tools may evolve **in visuals and functionality**, but stylistic skin never silently changes economy/physics. No standalone mini-game prototype writes the live inventory; ChatGPT/core reviews receipts and controls integration.
 
 **Currency:** Time Ice is **idle-game currency based on game time**; it needs a dedicated, authoritative game-tick/transaction ledger with replay protection. It is not an ordinary physical fifth crystal payout. Rates, spending rules, offline accrual and conversions are undecided.
 
@@ -65,10 +65,10 @@ Owner correction: **A minigame is a tool, not a fixed one-output recipe.** A sel
 | Feature | Actual latest project status | Confidence / gate |
 |---|---|---|
 | Aqua Workshop, Forge Loft, walk/fly, HUD | **Source implemented** | Read code; Godot launch/FPS not tested in this audit |
-| 10×20 Tetris Foundry, material-consuming tetrominoes, heat, hold, line-clear, receipts | **Source implemented** | Runtime play, balance and exit-to-workshop deposit not independently tested |
+| 10×20 Tetris Foundry, material-consuming tetrominoes, heat, hold, line-clear, receipts | **Source implemented** | Runtime play, balance and exit-to-workshop deposit: pending test |
 | Shared `WorkshopInventory`, `WorldSeed` v1, JSON save/load and legacy import | **Source implemented** | Persistent behavior must be validated; full files in 82-file ZIP |
 | Reset/F9 and empty WorldSeed starter-stock logic | **Source implemented** | Reset/saved-world restoration not runtime-tested |
-| Crystal/gold geometry, lattice, visual tubes, gallery, visual relay, workshops | **Present as visuals** | Not proof of wormhole, trading, growth systems |
+| Crystal/gold geometry, lattice, visual tubes, gallery, visual relay, workshops | **Present as visuals** | Visuals only; wormhole, trading and growth mechanics are not present |
 | Mouse Maze, Dig Dog, Breakout, Frogger, Asteroids, Space Invaders | **Docks/exhibit only** | Not playable in current project |
 | Breakout/Bejeweled | **Isolated design/prototype tasks #13/#14** | No accepted merged runtime implementation verified |
 | Forge **recovery-mode** variant | **Concept in prior synthesis** | Not found as implemented playable mode |
@@ -77,7 +77,7 @@ Owner correction: **A minigame is a tool, not a fixed one-output recipe.** A sel
 | Superconducting GOLD lines / active torus / entanglement-helix wormhole | **Visual/story design** | No active portal travel logic |
 | Two-wormhole trading shop; Mice/Rats; glassblowing | **Future progression** | No NPC/transaction/portal gating implementation |
 | Rats of NIMB full equipment -> spawn point | **Future progression** | No lab-kit schema, NPC spawn system or graph unlock yet |
-| Sword Builder MK1, Shield Maker MK2, robotic staff, INDENTURED app | **Future-only notes, owner said DON'T ADD YET** | No bot assignment or code integration |
+| Sword Builder MK1, Shield Maker MK2, robotic staff, INDENTURED app | **Future-only; do not add yet** | No bot assignment or code integration |
 | Modular evolving minigames and player defaults (style + function) | **Future-only** | No gameplay modification authorized |
 | **Music/SFX**, Tesla-coil effects, rhythmic compressor | **Required direction, NOT IMPLEMENTED** | ZIP has zero .wav/.ogg/.mp3/.flac/.mid sound files and zero `AudioStreamPlayer` references |
 
