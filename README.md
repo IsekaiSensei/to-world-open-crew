@@ -44,7 +44,7 @@ Art/video are maintained separately in Drive; these are game **data** and **stan
 - [Orbital / Near-Dyson Design Backlog issue #16](https://github.com/IsekaiSensei/chat.work.open.ai/issues/16) — design-only tracking; no implementation assigned.
 
 **26 November — source recovery references (not new canon):**
-- [Mesh / Four Lenses / Spawner Recovery](recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md) — owner-stated four lenses on one mesh; existing spawner function-change rule; SPAWER remains unconfirmed.
+- [Mesh / Four Lenses / Spawner Recovery](recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md) — four lenses on one mesh; existing spawner function-change rule; SPAWER remains unconfirmed.
 - [Armature Castle / Tier 3 Robot Build Visual Recovery](recovery/TO_WORLD_ARMATURE_CASTLE_TIER3_VISUAL_RECOVERY_2026-11-26.md) — existing seven-stage castle growth, Tier 3 Site 19 dossier, illustrated Five States of Gold and scale callouts.
 - [Cross-agent World Layer Alignment Order](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md) — Meta, Grok/Grokbots and Gemini readpoints and scope boundaries.
 
