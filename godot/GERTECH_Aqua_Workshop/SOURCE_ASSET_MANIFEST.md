@@ -4,7 +4,7 @@
 
 ## Public project source
 - Godot project source: [godot/GERTECH_Aqua_Workshop/](./)
-- Current source and runtime status: [GODOT_CURRENT_BUILD_HANDOFF.md](../../../game/GODOT_CURRENT_BUILD_HANDOFF.md)
+- Current source and runtime status: [GODOT_CURRENT_BUILD_HANDOFF.md](../../game/GODOT_CURRENT_BUILD_HANDOFF.md)
 - Current project code is the GitHub source tree. A private archive or local copy is not automatically newer or tested.
 
 ## Public assets and private-source boundary
