@@ -75,7 +75,7 @@ The sampler does a connection and collision preflight, bounds the voxel count, b
 
 **Different 3D procedures have different contracts:** `Delaunay3D` generates tetrahedra of a point cloud's convex hull and is useful for local free-form interiors, not a watertight representation of arbitrary concave silhouettes; the masked-cell tetra split preserves the accepted silhouette's voxelized domain by construction. It is not a constrained-Delaunay tetrahedralizer or an image-to-3D model generator. For arbitrary closed 3D imported meshes, a separate true mesh-interior sampling/collision stage is still required.
 
-**Runtime limitations:** Source references and syntax structure have been inspected, but Godot 4 itself is not installed in the authoring container, so this ZIP is not yet engine-compiled, Steam-Deck-tested, or verified in a production export. Existing scenes are retained. Original GERTECH GLB binaries remain owner-held and are not included in this public GitHub mirror; restore them only through the owner's assigned private-source process. This adds no character identities, invented canon or changes to existing Google/Meta film orders.
+**Runtime limitations:** Source references and syntax structure have been inspected, but Godot 4 was not installed in the authoring environment used for this source snapshot. This public source mirror is not an engine-compiled or Steam-Deck-tested release, and no production export has been verified. Existing scenes are retained. Original GERTECH GLB binaries remain owner-held and are not included in this public GitHub mirror; restore them only through the owner's assigned private-source process. This adds no character identities, invented canon or changes to existing Google/Meta film orders.
 
 ## 2026-11-11 Visual / Reset pass (incremental)
 
@@ -86,4 +86,4 @@ The sampler does a connection and collision preflight, bounds the voxel count, b
 - Two static crystal/gold sample modules sit on **existing arrival-gallery benches** so the look is visible without producing fake game items.
 - Foundry script indentation normalized to tabs throughout to resolve the prior mixed-space parser error.
 - This is a **visual prototype**. Nebula lighting and material quality will differ from reference JPEGs; images are art references, not extracted geometry or textures.
-- **Godot runtime NOT tested here:** no Godot executable in this environment. The ZIP CRC, source diffs, and Python geometry tests were checked, but on-machine engine parser/import/fps still need verification.
+- **Godot runtime NOT verified in the recorded authoring environment:** no Godot executable was available. Earlier owner-held package CRC, source-diff and Python geometry checks are historical static checks, not proof that the current public source mirror imports, parses or runs. On-device engine parser/import/FPS still need verification.
