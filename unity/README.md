@@ -1,6 +1,6 @@
 # GERTECH Unity Workshop
 
-Parallel Unity (C#) scaffold of Ryan's GERTECH manufacturing universe, built for direct comparison with the Godot Aqua Workshop and the Roblox port.
+Parallel Unity (C#) scaffold for the GERTECH manufacturing universe, built for direct comparison with the Godot Aqua Workshop and the Roblox port.
 
 **Source of truth:** the Godot project at [`../godot/GERTECH_Aqua_Workshop`](../godot/GERTECH_Aqua_Workshop) in this repository (`IsekaiSensei/to-world-open-crew`). Item ids, starter stock, foundry material rules, visor-chip upgrade, and workshop module names are copied from that tree. The Unity look pass is **provisional**, not canon. Reference artwork is optional, local-only, and excluded from Git.
 
