@@ -26,7 +26,7 @@ The owner reported deleting many older local versions after version proliferatio
 4. **WorldSeed 1.0:** graph vertices, edges, assemblies, optional tetrahedra, event records, stock and equipment; save/load through user://gertech_worldseed_v1.json. The older workshop configuration can be imported from user://gertech_workshop.cfg.
 5. **Construction tools:** lattice growth, inventory-funded module placement, 2D Delaunay connections, 3D tetrahedralization, silhouette/tetra demonstration, Foundry entry/exit and upgrade tools.
 6. **Reset:** F9 twice within five seconds arms the reset, backs up the current JSON to user://gertech_worldseed_before_reset.json, clears the constructed graph, resets starter stock and saves. This is source behavior only; interactive behavior remains runtime-unverified.
-7. **Visual pass:** gold/crystal presentation, underwater sky/caustics, PBR materials, service pipes, window frames, trusses, fixtures and visual quality profiles 0–3. These are presentation features; decorative joints and gold edges are not automatically physical ports, inventory items or valid graph connections.
+7. **Visual pass:** gold/crystal presentation, underwater sky/caustics, PBR materials, service pipes, window frames, trusses, fixtures and visual quality profiles 0–3. The graphics-first direction also calls for better glass/metal/crystal materials, material variants, real roughness/reflection response, scale, lighting and stable modular nodes while preserving TETRAFORGE behavior. These are presentation features; decorative joints and gold edges are not automatically physical ports, inventory items or valid graph connections.
 
 ## 3. Minigame and project boundaries
 
@@ -35,6 +35,7 @@ The owner reported deleting many older local versions after version proliferatio
 - **DIG DOG** is the approved mining-dock UI name. “Dig Dug” is an external mechanic reference, not the in-game label. The public source change is recorded in commit [ca165f8](https://github.com/IsekaiSensei/to-world-open-crew/commit/ca165f8edf69df43a4c9a36d670ac6c46d538b16); that commit changes the dock label only, not gameplay.
 - A separate isolated **BREAKOUT / refined-parts** prototype was explicitly authorized in [issue #13](https://github.com/IsekaiSensei/chat.work.open.ai/issues/13). That authorization does not mean it is merged into the main workshop or that its receipts can write to core inventory.
 - JezzBall, Boids, grayscale metal finishing, plasma processing, wafer dicing, chiplet packaging and structural-color ideas remain design proposals in the [November 11 cross-window handoff](GODOT_CROSS_WINDOW_HANDOFF_2026-11-11.md). They are not implemented gameplay or current core assignments.
+- Molds/pour and ceramics/clay were also flagged as future manufacturing systems to retain in design. They are not implemented in the current source baseline.
 
 ## 4. Historical indentation error and current source check
 
@@ -75,7 +76,7 @@ Do not record PASS without a real engine run and evidence. If a new error appear
 
 ## 7. Public/private asset boundary
 
-The public GitHub tree contains the project source and public-safe generated presentation assets. Original owner-provided meshes and source-associated media are not published here. The separate 19-GLB construction packet discussed in the November 11 handoff is a different source-input set from the original binary assets omitted from the Aqua Workshop mirror; neither set is a tested Godot import package.
+The public GitHub tree contains the project source and public-safe generated presentation assets. Original owner-provided meshes and source-associated media are not published here. A separate owner-controlled construction-mesh packet discussed in the November 11 handoff is a different source-input set from the original binary assets omitted from the Aqua Workshop mirror; neither set is a tested Godot import package.
 
 Do not add private art, source media, private filenames, file IDs, checksums, Drive URLs or private asset manifests to this public repository. The public-safe summary is [SOURCE_ASSET_MANIFEST.md](../godot/GERTECH_Aqua_Workshop/SOURCE_ASSET_MANIFEST.md). Obtain private source material only through the owner's assigned private-source process.
 
