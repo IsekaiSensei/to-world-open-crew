@@ -61,7 +61,7 @@ theme_foundry/forge_foundry.gd       Visual theme and material-to-output mapping
 
 - Extended the original `GERTECH_Aqua_Workshop` project created in this conversation, preserving the scene, structures, rooms and exploratory controls.
 - The physical loft/foundry interpretation uses the owner's October 22, 2026 original Loft Codex and the present conversation's production graph and Tetris Forge Foundry direction.
-- No external downloaded models, textures, shaders, plugins or internet services. All machines, labels and geometry are Godot nodes constructed by the scene script.
+- The public project requires no third-party downloaded assets, plugins or internet services. Its public procedural machines, labels and geometry are built from Godot nodes and shaders. Owner-provided original GLB meshes remain private and are not included in this public mirror; see `SOURCE_ASSET_MANIFEST.md`.
 - Intended for Godot 4.x's **GL Compatibility** renderer, including lower-powered Linux devices and Steam Deck. Source and resource dependencies have been structurally reviewed. **A Godot executable was not available in this authoring environment, so an engine launch and on-device performance test could not be completed here.**
 
 
@@ -75,7 +75,7 @@ The sampler does a connection and collision preflight, bounds the voxel count, b
 
 **Different 3D procedures have different contracts:** `Delaunay3D` generates tetrahedra of a point cloud's convex hull and is useful for local free-form interiors, not a watertight representation of arbitrary concave silhouettes; the masked-cell tetra split preserves the accepted silhouette's voxelized domain by construction. It is not a constrained-Delaunay tetrahedralizer or an image-to-3D model generator. For arbitrary closed 3D imported meshes, a separate true mesh-interior sampling/collision stage is still required.
 
-**Runtime limitations:** Source references and syntax structure have been inspected, but Godot 4 itself is not installed in the authoring container, so this ZIP is not yet engine-compiled, Steam-Deck-tested, or verified in a production export. Existing scenes and original GERTECH GLBs are retained. This adds no character identities, invented canon or changes to existing Google/Meta film orders.
+**Runtime limitations:** Source references and syntax structure have been inspected, but Godot 4 itself is not installed in the authoring container, so this ZIP is not yet engine-compiled, Steam-Deck-tested, or verified in a production export. Existing scenes are retained. Original GERTECH GLB binaries remain owner-held and are not included in this public GitHub mirror; restore them only through the owner's assigned private-source process. This adds no character identities, invented canon or changes to existing Google/Meta film orders.
 
 ## 2026-11-11 Visual / Reset pass (incremental)
 
