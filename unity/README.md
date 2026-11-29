@@ -2,7 +2,7 @@
 
 Parallel Unity (C#) scaffold of Ryan's GERTECH manufacturing universe, built for direct comparison with the Godot Aqua Workshop and the Roblox port.
 
-**Source of truth:** the Godot project at [`../godot/GERTECH_Aqua_Workshop`](../godot/GERTECH_Aqua_Workshop) in this repository (`IsekaiSensei/to-world-open-crew`). Item ids, starter stock, foundry material rules, visor-chip upgrade, and workshop module names are copied from that tree. The Unity look pass is **provisional PNG assist**, not canon.
+**Source of truth:** the Godot project at [`../godot/GERTECH_Aqua_Workshop`](../godot/GERTECH_Aqua_Workshop) in this repository (`IsekaiSensei/to-world-open-crew`). Item ids, starter stock, foundry material rules, visor-chip upgrade, and workshop module names are copied from that tree. The Unity look pass is **provisional**, not canon. Reference artwork is optional, local-only, and excluded from Git.
 
 Open this `unity/` folder (or `/workspace/gertech-unity` on the shared box) in **Unity 6.3 LTS** (`6000.3.28f1` is the targeted editor version recorded in `ProjectSettings/ProjectVersion.txt`). Unity Editor / Hub are not assumed to be installed in every environment, and this tree does not include a signed-in license.
 
@@ -17,18 +17,22 @@ Open this `unity/` folder (or `/workspace/gertech-unity` on the shared box) in *
    - `Assets/Data/Recipes/*.asset` — TETRAFORGE `CraftingRecipe` assets
    - `Assets/Data/GertechLookPalette.asset` — sampled gold / chrome / cyan / teal / space-black palette
    - `Assets/Art/Materials/` — URP Lit-compatible gold, chrome, cyan-edge, crystal-glass materials
-   - `Assets/Scenes/WorkshopHub.unity` — hub with stations, the DNA wormhole helix portal and visual, crystal block, modular assemblies (car / torso / machine cluster / starship), Workshop Guide, flipbooks, and reference plates
+   - `Assets/Scenes/WorkshopHub.unity` — hub with stations, the DNA wormhole helix portal and visual, crystal block, modular assemblies (car / torso / machine cluster / starship), Workshop Guide, flipbooks, and any optional reference plates available locally
 5. Open `Assets/Scenes/WorkshopHub.unity` if it is not already active, and press Play.
 
 The Editor scripts live at `Assets/Editor/EditorBootstrap.cs` and `Assets/Editor/GertechLookBootstrap.cs`. Materials target **URP Lit** property names (`_BaseColor`, `_Metallic`, `_Smoothness`, `_EmissionColor`, `_Surface`) and also set Built-in Standard names so the project can open before a URP package is added. A URP Lit shader is not pinned in `Packages/manifest.json`; install Universal RP in the Editor if you want the Lit path.
 
 ## Look pass (provisional)
 
-Reference PNGs are under `Assets/Art/Refs/` (see `Assets/Art/Refs/ORIGINALS.md` and `LOOK_MAP.md`). Originals are at `/workspace/gertech_shared_refs/visual_2026-11-14/` (batch 1) and `/workspace/gertech_shared_refs/visual_2026-11-14_batch2/` (batch 2). Copies in the local project are downscaled (max 512 px, 256-color PNG). Do not push raw PNGs through the GitHub text file API (it UTF-8-transcodes them). Restore after a clone with `python3 tools/decode-art-refs.py` (see `Assets/Art/Refs/ORIGINALS.md` and `packed_512px_pngs.json`).
+Reference artwork is not stored in this repository. The tracked project contains code and text-only reference maps; it does not contain image files, encoded image payloads, or packed image archives.
 
-Shared look: black space with star dust, polished gold and chrome, glowing cyan edges, gold Platonic frames, a DNA wormhole helix as a **torus of distortion with a helix inside**, fractal gold/silver/teal clusters, Voronoi lattices, and golden-spiral polyhedra chains. The PNGs are used directly as backdrop plates, floor decals, UI-style flipbook screens, and inner nebula textures.
+When a visual pass needs a reference, copy the authorized image files from their approved private media storage into the matching local folders under `Assets/Art/Refs/` (including `batch2/`, `crops/`, or `characters/` when needed). These local image files are ignored by Git and must remain in their authorized media storage as the originals. Do not commit art binaries, base64/packed art, screenshots, or generated image payloads.
 
-Palette hex (sampled from the refs): space black `#000000`, space navy `#0C192A` (REF_14), gold `#BF8F43` (REF_05), gold joint `#EF9E29` (REF_10), chrome `#BDC0BC` (REF_03), cyan emissive `#35CAD8` (REF_09), teal `#3A8D9F`, nebula violet `#701AA9` and nebula magenta `#882DB4` (REF_18 / REF_10 interiors), gold glow `#DC7F03` (warm-orange gold edges on REF_18 / REF_19), infinity blue `#3A7DFF` (Workshop Guide accent; provisional until the turnaround sheet is on disk).
+Reference images are optional. The Editor bootstrap skips missing textures; procedural materials, geometry, stations, and scene construction do not require the reference plates. A clone without local reference artwork will not display those image-backed plates or flipbook sheets until the authorized files are supplied locally.
+
+Shared procedural look: black space, star dust, polished gold and chrome, glowing cyan edges, gold Platonic frames, a DNA wormhole helix visual, fractal gold/silver/teal clusters, Voronoi lattices, and golden-spiral polyhedra chains.
+
+Palette values are provisional look guidance, not proof that a particular reference image is present in the repository.
 
 ## Layout
 
@@ -46,7 +50,7 @@ Assets/Scripts/Look/          Gertech.Look     Palette, material factory, sky/ba
                                                DNA wormhole helix visual, crystal block,
                                                triangle module, flipbook, elemental row,
                                                crystal-block grid / vehicle / starship hull
-Assets/Art/Refs/              Downscaled GERTECH_REF_01..26 (batch2/ holds 15–26 as packed JSON), characters/, crops
+Assets/Art/Refs/              Local-only, Git-ignored art references; tracked text maps only
 Assets/Editor/                Scene / data / look bootstrap (Unity Editor only)
 Assets/Data/                  ScriptableObject output (after bootstrap)
 Packages/manifest.json        Built-in modules only
@@ -66,7 +70,7 @@ The loft stock exchange recipe from Godot (4 `packed_block` + 1 `forged_blank` �
 
 ## Portal naming
 
-Item transfer in and out of the workshop goes through `DnaWormholeHelixPortal`. The matching visual is `DnaWormholeHelixVisual` (distortion torus + inner double helix). Those names refer to the DNA wormhole helix / Godot **05 / GALACTIC ETHER RELAY** ("DOUBLE HELIX OPENS THE POCKET DIMENSION"). Do not use other informal nicknames for this aperture in code or docs.
+Item transfer in and out of the workshop goes through `DnaWormholeHelixPortal`. The matching visual is `DnaWormholeHelixVisual` (distortion torus + inner double helix). Those names refer to the DNA wormhole helix / Godot **05 / GALACTIC ETHER RELAY** ("DOUBLE HELIX OPENS THE POCKET DIMENSION"). Use this exact name for this transfer aperture. The Zipper Principle is connective logic across existing parts, not an alternate portal name or a separate project.
 
 ## Godot / Roblox (what this mirrors)
 
