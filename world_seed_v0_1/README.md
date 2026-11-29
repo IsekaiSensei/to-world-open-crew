@@ -1,6 +1,6 @@
 # TO WORLD — Universal Construction DNA / World Seed v0.1
 
-**Status:** runnable data prototype, not a finished Godot game or physically certified construction system. The newer owner-selected [Saturn Astra modular cockpit world seed](../design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md) is a separate design target; this construction prototype does not yet implement it. Owner's construction grammar: Geometry → Connection → Material → Function → Assembly → Transformation.
+**Status:** runnable data prototype, not a finished Godot game or physically certified construction system. The newer selected [Saturn Astra modular cockpit world seed](../design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md) is a separate design target; this construction prototype does not yet implement it. Construction grammar: Geometry → Connection → Material → Function → Assembly → Transformation.
 
 **The cube does not know it is a spaceship.** Its definition is context-independent. Assembly behavior follows from validated neighbors, compatible ports, active devices, connectivity, state and world context.
 
@@ -16,7 +16,7 @@ Legacy ammo/potion/equipment backpack in `to-world-open-crew` remains intact for
 - `world_seed.schema.json`: JSON Schema for the separate construction domain.
 - `module_catalog.json`: material and connector properties + reusable module definitions.
 - `examples/bridge_seed.json`: three identical cube modules linked into a load-path bridge prototype; the role is inferred from connected supports.
-- `examples/corvette_38_source_manifest.json`: 38 deliberately unresolved source slots with owner reference provenance, **not** a fake reconstruction.
+- `examples/corvette_38_source_manifest.json`: 38 deliberately unresolved source slots, **not** a reconstructed asset list.
 - `examples/dog_builder.json`: TO DOG role as autonomous scanner/fabricator, not a pile of parts to loot.
 - `world_seed.py`: standard-library loader, validation, scan, move, clone, builds, roles, SHA-256, file save.
 - `tests/test_world_seed.py`: tested invariants and rejection of bad connections, tampering, missing source geometry, inventory gating.
