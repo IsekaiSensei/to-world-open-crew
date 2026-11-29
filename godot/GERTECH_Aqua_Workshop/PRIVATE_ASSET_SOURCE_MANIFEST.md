@@ -6,4 +6,4 @@ Per the owner-directed November 29, 2026 public/private boundary, this public re
 
 The detailed private asset manifest belongs only in the owner's private storage, under the assigned private-source steward. No private identifiers or media details are reproduced here.
 
-For the public source summary, see [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md). For current code and verification status, see [GODOT_CURRENT_BUILD_HANDOFF.md](../../../game/GODOT_CURRENT_BUILD_HANDOFF.md).
+For the public source summary, see [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md). For current code and verification status, see [GODOT_CURRENT_BUILD_HANDOFF.md](../../game/GODOT_CURRENT_BUILD_HANDOFF.md).
