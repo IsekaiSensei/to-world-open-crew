@@ -60,7 +60,7 @@ The shared voxel spatial language is established direction. The SVO connection r
 
 ## 8. Phone-derived flying robot
 
-The supplied crystal-winged android image is the destination form of the iPhone becomes: **a little flying robot**. The phone becomes the robot; it is not a phone strapped onto a separate android, and the robot should not have an invented smartphone slab added to its torso. Preserve the supplied image as the visual reference: blue-haired humanoid, transparent faceted wing and body panels, gold articulated framework, visible joints, and a central geometric chest element. Do not rename the subject or infer an identity from its appearance.
+The supplied crystal-winged android image is the destination form for the iPhone becoming **a little flying robot**. The phone becomes the robot; it is not a phone strapped onto a separate android, and the robot should not have an invented smartphone slab added to its torso. Preserve the supplied image as the visual reference: blue-haired humanoid, transparent faceted wing and body panels, gold articulated framework, visible joints, and a central geometric chest element. Do not rename the subject or infer an identity from its appearance.
 
 A generated reinterpretation from this conversation that added a phone-like torso is explicitly rejected. It is not an approved Scroll, replacement, or production asset. The original supplied image remains the reference; its pixels have not been edited or published here.
 
