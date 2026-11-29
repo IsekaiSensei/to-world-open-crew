@@ -1,6 +1,6 @@
 # GERTECH Unity handoff — 2026-11-14 (America/Los_Angeles)
 
-Unity parallel of Ryan's GERTECH manufacturing universe, for comparison with Godot (teammate bot "Godot Continuity") and Roblox. Godot remains the source of truth for current workshop logic. Look work is provisional, not canon. The DNA wormhole helix portal is the name of this specific transfer visual/system. The Zipper Principle is connective logic across existing parts, not an alternate portal name, project, branch, or destination.
+Unity parallel of the GERTECH manufacturing universe, for comparison with Godot and Roblox. Godot remains the source of truth for current workshop logic. Look work is provisional, not canon. The DNA wormhole helix portal is the name of this specific transfer visual/system. The Zipper Principle is connective logic across existing parts, not an alternate portal name, project, branch, or destination.
 
 Local tree: `/workspace/gertech-unity`. Canonical repo path: `unity/` in https://github.com/IsekaiSensei/to-world-open-crew (branch `main`).
 
@@ -39,7 +39,7 @@ Local tree: `/workspace/gertech-unity`. Canonical repo path: `unity/` in https:/
 
 Godot Continuity later numbered additional shared refs:
 
-- **REF_27 / 27b** — crystal-block world hall. **THE room reference** (walkable shell target). 27 and 27b are pixel-identical; Unity packed 27 only.
+- **REF_27 / 27b** — crystal-block world hall. **THE room reference** (walkable shell target). 27 and 27b are pixel-identical; the Unity text map lists the subject once.
 - **REF_28** — galaxy-crystal machine cluster.
 - **REF_29** (Godot) — Modular Crystal Block "Forms Everything" sheet, pixel-identical to batch-1 `GERTECH_REF_10`. Not given a new Unity number.
 - **REF_30** (Godot) — crystal starship + interior room sheet, pixel-identical to Unity batch-2 `GERTECH_REF_18`.
