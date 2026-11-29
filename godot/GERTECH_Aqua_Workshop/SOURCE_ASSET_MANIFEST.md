@@ -10,6 +10,7 @@
 ## Public assets and private-source boundary
 - The public tree includes project scripts, scenes, shaders, generated neutral presentation textures and a generic demonstration silhouette.
 - Original owner-provided construction meshes and source-associated media are intentionally not published in this public repository.
+- Some Godot editor-generated import metadata may remain for source assets that are not present in the public tree. Those sidecars are metadata only: they do not contain, restore or prove successful import of the missing source media. Treat missing-resource warnings as expected until the owner supplies the corresponding source through the assigned private-source process; perform any import checks in an isolated copy.
 - A separate owner-controlled GERTECH construction-mesh packet was reported as containing 19 GLB conversion inputs and preview references. It is distinct from the original binary assets omitted from the Aqua Workshop source mirror. Neither set is a tested Godot import package.
 - Exact private filenames, file IDs, archive names, checksums, folder paths and download URLs are intentionally withheld from this public manifest under the November 29 preservation order.
 - Do not publish original art, substitute unrelated meshes, reconstruct missing source files from historical names, or treat a preview image as an imported mesh.
