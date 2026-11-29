@@ -8,18 +8,11 @@
 ## Purpose
 This record consolidates the November 11 Godot package, related design records, asset files, and technical checks. A package receipt establishes archive contents, not a successful engine run. Keep every feature tied to its actual source path and test result.
 
-## 1. Actual current package
+## 1. Earlier package review — historical, not a current release pointer
 
-**Project:** GERTECH / Aqua Workshop + Forge Loft, also discussed as Godot Import Troubleshooting.
+The November 11 review confirmed an Aqua Workshop + Forge Loft project rooted at GERTECH_Aqua_Workshop, targeting Godot 4.7 GL Compatibility, with main scene scenes/workshop.tscn and Tetris Foundry, inventory, WorldSeed and geometry systems. Exact private archive names, checksums, entry counts, source-file counts and binary inventories are intentionally omitted from the current public branch. The current code and feature status are maintained in [GODOT_CURRENT_BUILD_HANDOFF.md](GODOT_CURRENT_BUILD_HANDOFF.md).
 
-[Actual inspected-project ZIP receipt on issue #12](https://github.com/IsekaiSensei/chat.work.open.ai/issues/12#issuecomment-6803347333):
-- User-supplied filename: gertech_-_aqua_workshop_+_forge_loft_2026-11-11_09-54-53.zip.
-- SHA-256: 91ad30f4e9516fe0da38f8978e71c8e79cef2d8d65dd0d2fa53a1688e5556411.
-- Actual archive: 76 entries; ZIP CRC PASS; Godot 4.7 GL Compatibility project; project root GERTECH_Aqua_Workshop; main scene scenes/workshop.tscn; main workshop script scripts/workshop.gd.
-- Contents: 20 GDScripts, 2 scenes, 6 GLB meshes, workshop explorer, inventory, 10×20 Tetris Forge/Foundry, and WorldSeed vertex/edge/assembly/rendering, lattice, silhouette/tetra systems. Source-package evidence; **no Godot runtime launch confirmed**.
-- Per README, **only the Tetris Forge is implemented as a playable minigame**; Dig Dug, Breakout, Frogger, Asteroids, Space Invaders and Mouse Maze have environmental docks, not full playable loops. Material output includes packed_block, stabilized_frame, forged_blank and scrap; stock-exchange upgrade costs **4 packed blocks + 1 forged blank**.
-- User asked for a richer script-drawn 3D workshop: Godot procedural boxes, beams, cylinders, toruses and crystals should support more detailed glass/metal/crystal materials, color variants, true roughness/reflections, improved scale/lighting, and stable modular nodes. Also flagged **molds/pour and ceramics/clay** as manufacturing systems to retain in design. Do not change the existing Tetris behavior to improve appearances.
-- The earlier 31-entry prototype and other dated archives are **historical packaging records**, not current source authority. The current Aqua Workshop code is now present at [godot/GERTECH_Aqua_Workshop/](../godot/GERTECH_Aqua_Workshop/) and is documented in [GODOT_CURRENT_BUILD_HANDOFF.md](GODOT_CURRENT_BUILD_HANDOFF.md). The separate 19-GLB construction-mesh packet is a conversion-input set, not the current workshop's omitted binary assets and not a tested Godot package. Compare the actual local project with the current GitHub source before any replacement or merge.
+The current build handoff confirms TETRAFORGE as the only playable minigame in the source baseline; other classic-game docks are scenery, not completed playable loops. The earlier package inspection did not confirm a Godot runtime launch. Do not use a historical archive as the current release, overlay old packages, or ask the owner to restore deleted versions. Compare the actual current local project with the GitHub source tree before any replacement or merge.
 
 ## 2. November 11 design records and technical proposals
 
@@ -35,7 +28,7 @@ E. **Graphics import/testing task**: The available task record shows an import/t
 
 ## 3. Owner-private GERTECH mesh packet — source input, not a tested Godot package
 
-The November 11 audit reported a separate owner-controlled GERTECH construction-mesh packet containing **19 GLB meshes**, preview images and a modular concept sheet. This is a conversion-input set only. It is distinct from the original binary assets omitted from the public Aqua Workshop source mirror; do not combine the two inventories or assume that the 19-mesh packet is already inside the current game.
+The November 11 audit reported a separate owner-controlled GERTECH construction-mesh packet containing multiple GLB meshes, preview images and a modular concept sheet. This is a conversion-input set only. It is distinct from the original binary assets omitted from the public Aqua Workshop source mirror; do not combine the two inventories or assume that the 19-mesh packet is already inside the current game.
 
 The proposed next test was an isolated Godot preview scene with a source manifest, measuring scene-vs-MeshLibrary suitability, collisions, scale and import behavior. **No successful Godot import, MeshLibrary bake, collider validation, in-engine scale check or WorldSeed instancing is established by this record.** The 19-mesh packet is not a tested Godot package and is not an implementation receipt.
 
