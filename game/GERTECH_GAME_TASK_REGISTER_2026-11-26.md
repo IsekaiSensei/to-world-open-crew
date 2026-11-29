@@ -51,7 +51,7 @@ See [canonical Orbital Network Design](../design/GERTECH_ORBITAL_NETWORK_DESIGN.
 
 ## E. Governance rules
 
-1. Every feature/task records provenance, scope, date, status and source path.
+1. Every feature/task records scope, date, status, affected paths, and test result.
 2. DESIGN ONLY is not implementation. ACTIVE BUILD requires a current source location. Runtime-verified requires real engine evidence.
 3. HISTORICAL PROTOTYPE never becomes active by proximity or name similarity.
 4. UNRESOLVED remains explicit; do not fill gaps by inference.

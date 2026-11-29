@@ -1,7 +1,5 @@
 # Germanium-Tech / Silicon-Based Crystalline Lifeforms / Aztec-Mexican-Japanese Samurai Fusion
 
-**Source:** Direct conversation thread (Ryan + Grok), Archaeology Mode / Garden Sort context.  
-**Status:** Missing subsection now added for agent visibility.  
 **Date filed:** 2026-11-08
 
 ## Core Concept
@@ -22,7 +20,7 @@ Germanium (Ge) is a metalloid in Group 14. Key properties used:
 
 These properties produce a sleek, semi-translucent, faceted, prismatic blade that can glow with a pulsing multicolor (full-spectrum rainbow) shimmer under light (especially neon), potentially channel energy, and act as more than a simple cutting tool.
 
-## Image / Visual Progression (User-Directed)
+## Image / Visual Progression
 
 1. Hot / voluptuous crystalline silicon-based woman, full body, smoother skin, stronger multicolor full-spectrum rainbow glow, under neon lights.
 2. Back view of the same.

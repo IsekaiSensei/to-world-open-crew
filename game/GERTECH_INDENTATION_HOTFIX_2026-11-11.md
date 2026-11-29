@@ -1,5 +1,5 @@
 # GERTECH Premium Workshop — Godot GDScript indentation hotfix (2026-11-11)
-**From:** ChatGPT / Aqua Workshop development window. **Scope:** exact packaging correction; **NOT** new game mechanics or film directions.
+**Scope:** exact packaging correction; **NOT** new game mechanics or film directions.
 
 ## Symptom and verified cause
 Owner's Godot 4.7.2.stable editor screenshot showed **Parser Error: Used space character for indentation instead of tab as used before in the file** at `res://scripts/workshop.gd:372`, with 19 errors visible in the debugger. The prior `GERTECH_Aqua_Workshop_Premium_Graphics_First_2026-11-11.zip` had 4-space indentation in newly added portions of four scripts, while their earlier portions used tab indentation. This is a **confirmed source text error**, not yet a verified successful engine launch.
@@ -36,18 +36,17 @@ The four fixed ZIP sources **exactly match** existing public GitHub source blob 
 | `worldseed/seed_renderer.gd` | `609b9f61be403fa9eb209b61a2c7271431e04dfc` |
 | `worldseed/world_seed.gd` | `4ad393190ab1804acc323122eb548ff670ada1cf` |
 
-**DO NOT needlessly replace GitHub source:** it is already tab-normalized, and overwriting would risk parallel authors' changes. Commit/publish this manifest and reference instead. The private ZIP is the working package; public source intentionally omits original private GLB/JPEG media. Source dependency manifest: `godot/GERTECH_Aqua_Workshop/ASSET_SOURCE_MANIFEST.md`.
+**DO NOT needlessly replace GitHub source:** it is already tab-normalized, and overwriting would risk replacing newer source changes. Commit/publish this manifest and reference instead. The private ZIP is the working package; public source intentionally omits original private GLB/JPEG media. Source dependency manifest: `godot/GERTECH_Aqua_Workshop/ASSET_SOURCE_MANIFEST.md`.
 
 ## Actual tests / outstanding
 **PASS (performed on actual local ZIPs):** archive CRC and 82/4-member inventories; SHA-256 hashes; exact four-file diff; each changed file identical once leading whitespace is stripped; 0 remaining space-indented lines across all four repaired scripts; Git blob SHAs compared; `tests/check_voxel_tetra.py` passes all three assertions (6 tetrahedra/voxel, conforming shared faces across x/y/z, no artificial boundary or nonmanifold triangle on shared faces).
 
 **Known facts:** The three other `graphics/*.gd` files that use spaces are **uniformly spaces-only** within each file; mixing in these files was not detected and this hotfix does not alter them. The corrected scripts are uniformly tab-indented.
 
-**NOT TESTED:** Godot launch, full project import/parse, Foundry play, reset/save operation, FPS/performance, or visual QC on Steam Deck. No Godot executable was available here. Owner/Grok should open **the NEW full ZIP as a separate project**, check Godot 4.7.2 debugger for next parser/import errors, and report exact paths/lines and screenshots. No claim the previous 19 errors have been cleared by a real engine run.
+**NOT TESTED:** Godot launch, full project import/parse, Foundry play, reset/save operation, FPS/performance, or visual QC on Steam Deck. No Godot executable was available here. Open **the NEW full ZIP as a separate project**, check the Godot 4.7.2 debugger for further parser/import errors, and record exact paths, lines, and screenshots. No claim the previous 19 errors have been cleared by a real engine run.
 
 ## Cross-window direction
 - One game, one `godot/GERTECH_Aqua_Workshop/` source tree. Do not create a competing project or reintroduce the space-indented earlier ZIP.
-- Owner has invited Grok to review this fix; posting a link is **not** a confirmed Grok read/test.
 - No new minigames, source-art renaming, character/lore injection or film changes.
 - Existing living brainstorm: https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md
 - Existing full build handoff: https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GODOT_CURRENT_BUILD_HANDOFF.md

@@ -1,60 +1,60 @@
-An addition should preserve everything that exists and add new capabilities. It should never silently replace an established system with a simpler description of it
+An addition should preserve everything that exists and add new capabilities. It should never silently replace an established system with a simpler description of it.
 
-## SHARED PROJECT COMPASS — ALL AI AGENTS START HERE
+# TO WORLD — PROJECT INDEX
 
-**[TO WORLD — Project Compass, READY MAKER ONE, Film / Series, and Cross-Platform MMORPG](PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md)** — shared orientation, source index, current build facts, and clearly labelled proposed build sequence. This page links rather than replaces the World Bible, dialogue, glossary, game standards, film router, or technical records.
+**Vision:** an interconnected gaming system that connects with movies and film.
 
-## PRIORITY ZERO — PERSISTENT OBJECTIVE FOR NEW PROJECTS
+**TO WORLD** is the shared seed and world foundation.
 
-**[Read the full owner canon: READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md).** Build a modular, player-created, persistent MMORPG whose genuine raid-winning group determines the eventual film protagonist. Reconstruct that group's real journey back to its origin; use creator clips and authoritative game history as evidence; make a fully cinematic film/series rather than gameplay footage. Player accomplishments can become next month's official content; played-through characters persist as NPCs. Every new related project or bot handoff must state how it advances this objective while preserving existing source canon and the owner's current production routing.
+**READY MAKER ONE** is the MMORPG film project, its recognizable entry point, and the organizing objective that makes the larger system understandable. They are related, but they are not interchangeable names or a folder hierarchy.
 
-# TO WORLD — UNIVERSAL GAME STANDARDS
+## Start here
 
-**Current build:** [GERTECH Aqua Workshop + Forge Loft](godot/GERTECH_Aqua_Workshop/) · [current build handoff and actual validation status](game/GODOT_CURRENT_BUILD_HANDOFF.md). Film production is selected by the [AI’s Got No Talent act router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit).
+- [Project Compass](PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md) — how the world, projects, game systems, and film connect.
+- [READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md) — the central long-term objective.
+- [World Bible](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit), [World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit), and [Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit).
+- [The Line Before the Line — Dialogue Bank](https://docs.google.com/document/d/1CFFHujAE3RCELy6HkBE7oI282k7qBd-Tzj8uilGYH6E/edit).
+- [Series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit) and [film router / act catalog](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit).
 
-**Series production** — [Series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit) · [The Copy Episode screenplay](https://docs.google.com/document/d/1OC9NOWcvs0cJjqsSdE_ta0uavRy4i4IDCOKRTG8KYHU/edit) · [Batch 01, DARPA D001–D010](https://docs.google.com/document/d/1aIbHQksrFITBg4sY576qs9Mo5D77QuK-H99QSy47vtY/edit) · [Native film router and act catalog](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit). Cube’s quantum-table pilot plays first. The next episode returns to the DARPA accident. The Man in the Pocket connects the bench, bar, stage and game auditions. AI’s Got No Talent casts returning performers for films and GERTECH games.
+## Current game work
 
-**October 30, 2026 — HISTORICAL STANDARDS RESET.**
+- **Current documented Godot source:** [GERTECH Aqua Workshop + Forge Loft](godot/GERTECH_Aqua_Workshop/).
+- [Current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md) — what the repository contains and what has or has not been tested.
+- [GERTECH Game Task Register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) — active game tasks and verification.
+- [TO FAIRY / GERTECH World Seed instructions](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md).
+- [Construction DNA v0.1](world_seed_v0_1/) — a separate construction-data prototype, not a completed game or proof of a connected runtime.
+- [Universal Game Standards](GAME_STANDARDS.md), [shared JSON schema](UNIVERSAL_GAME_SCHEMA.json), and [example item / spawner / save data](UNIVERSAL_GAME_EXAMPLE.json).
 
-All old scripts, batch productions, rendered-story assignments and standalone game prototypes are **retired from the current branch**. They can be recovered through Git history; this reset does not delete or move Google Drive artwork, video or offline archives.
+**Current documented baseline:** TETRAFORGE is the only playable minigame in the Aqua Workshop source record. The other docks are scenery, not completed minigames. The WorldSeed inventory and universal shared backpack are not yet integrated. Read the current handoff before treating any feature as implemented or runtime-tested.
 
-**SHARED STANDARDS FOUNDATION (October 30):** Standardize mechanics shared by compatible games—bullets, potions, backpack, spawning/spawn points, transition portability and save/load. This standards work remains available; it does not override the owner's newer Saturn-first game direction.
+## Film and series
 
-- **[CURRENT GAME DESIGN — Saturn Astra modular cockpit world seed (November 10)](design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md)** — one reference car first; player-supplied cars later; mechanical drive-in cockpit and optional folding-rotor flight module. Design, not a completed game or an automatic render queue.
-- [Universal Game Standards](GAME_STANDARDS.md)
-- [Shared JSON Schema](UNIVERSAL_GAME_SCHEMA.json)
-- [Example Item/Spawner/Save Data](UNIVERSAL_GAME_EXAMPLE.json)
-- [Current cross-agent readpoint and Google Drive handoff](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/RECENT_CHAT_QC_AND_CROSS-AGENT_HANDOFF_2026-11-26.md) · [World-layer alignment order](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md)
-- [Meta agent instructions](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/META.md)
+Film production uses the [AI’s Got No Talent act router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit).
 
-Art/video are maintained separately in Drive; these are game **data** and **standards**, not media or active projects.
+Current series references:
+- [Series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit)
+- [The Copy Episode screenplay](https://docs.google.com/document/d/1OC9NOWcvs0cJjqsSdE_ta0uavRy4i4IDCOKRTG8KYHU/edit)
+- [Batch 01 — DARPA D001–D010](https://docs.google.com/document/d/1aIbHQksrFITBg4sY576qs9Mo5D77QuK-H99QSy47vtY/edit)
 
+Cube’s quantum-table pilot plays first. The next episode returns to the DARPA accident. The Man in the Pocket connects the bench, bar, stage, and game auditions. The film/series uses the shared world and its real history as source material, then presents a directed cinematic story rather than raw gameplay footage.
 
-## Godot development — cross-window continuity (November 11, 2026)
+## Current design and recovery references
 
-**Current game context:** the owner supplied a newer GERTECH / Aqua Workshop + Forge Loft Godot 4.7 source ZIP in another ChatGPT window (76 archive entries; 20 GDScripts, 2 scenes, 6 GLBs, with workshop/WorldSeed and Tetris Forge). The older world_seed_v0_1 preview and 31-file ZIP are reference/historical prototypes, **not proof of the latest runnable game**. Source archive and checksum are recorded in [Godot Cross-Window Handoff](game/GODOT_CROSS_WINDOW_HANDOFF_2026-11-11.md), along with verified November 11 Grok GitHub/Drive pushes, existing/missing feature boundaries, and the owner’s most recent Godot-script/material-detail direction. **No game code was merged by this documentation update; Godot runtime testing remains a separate verification gate.** The [one shared ChatGPT–Grok brainstorm](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md) remains the developing idea log. Existing assets remain in private Drive; do not publish original art by changing this README.
+- [Saturn Astra modular cockpit World Seed](design/SATURN_ASTRA_MODULAR_COCKPIT_WORLD_SEED_2026-11-10.md).
+- [GERTECH Orbital Network Design](design/GERTECH_ORBITAL_NETWORK_DESIGN.md) — includes orbital transport, Near-Dyson and modular SPS/SBSP energy infrastructure.
+- [World Layers Addendum](canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md).
+- [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md).
+- [Astrofarmers Union and Vessel Interconnection Index](design/ASTROFARMERS_UNION_AND_VESSEL_INTERCONNECTION_INDEX_2026-11-27.md).
+- [Mesh / Four Lenses / Spawner Recovery](recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md).
+- [Armature Castle / Tier 3 Robot Build Visual Recovery](recovery/TO_WORLD_ARMATURE_CASTLE_TIER3_VISUAL_RECOVERY_2026-11-26.md).
+- [A Month in the Workshop](essays/2026-11-19/a-month-in-the-workshop.md).
 
+## Working conventions
 
-## 26 November 2026 — world layers, orbital design and game task status
-
-- [Canonical GERTECH Orbital Network Design](design/GERTECH_ORBITAL_NETWORK_DESIGN.md) — **DESIGN ONLY**; keeps Orbital and Gate transport mechanisms separate and defines the Orbital / Gate / Workshop / WorldSeed layer boundaries.
-- [World Layers Addendum](canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md) — dated, additive governance note; does not replace the World Bible.
-- [Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md) — JPEG Scroll reference system, renderer terminology, and the shared voxel language for cross-platform WorldSeed presentation (including TO FAIRY Spawners and Leylines).
-- [Revised GERTECH Game Task Register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) — active-build verification lane kept separate from design backlog.
-- [Orbital / Near-Dyson Design Backlog issue #16](https://github.com/IsekaiSensei/chat.work.open.ai/issues/16) — design-only tracking; no implementation assigned.
-
-**26 November — source recovery references (not new canon):**
-- [Mesh / Four Lenses / Spawner Recovery](recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md) — four lenses on one mesh; existing spawner function-change rule; SPAWER remains unconfirmed.
-- [Armature Castle / Tier 3 Robot Build Visual Recovery](recovery/TO_WORLD_ARMATURE_CASTLE_TIER3_VISUAL_RECOVERY_2026-11-26.md) — existing seven-stage castle growth, Tier 3 Site 19 dossier, illustrated Five States of Gold and scale callouts.
-- [Cross-agent World Layer Alignment Order](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md) — Meta, Grok/Grokbots and Gemini readpoints and scope boundaries.
-
-The current game remains Aqua Workshop + Forge Loft, with TETRAFORGE as the only playable minigame in the documented source baseline. The six other docks remain scenery. WorldSeed inventory ↔ universal shared backpack remains **UNRESOLVED**. Godot runtime remains unverified in the current handoff.
-
-
-## 27 November 2026 — connected design index
-
-- [Astrofarmers Union & Vessel Interconnection Index](design/ASTROFARMERS_UNION_AND_VESSEL_INTERCONNECTION_INDEX_2026-11-27.md) — additive design index connecting the Dragon host/capital-ship concept, Behemoth Leviathan world-colony ship, Fairy Ship shuttle, starting crew and Gertrude extraction premise, Astrofarmers body plans and protection concepts. It keeps independent projects and unresolved relationships separately indexed.
-- [GERTECH Orbital Network Design](design/GERTECH_ORBITAL_NETWORK_DESIGN.md) — now cross-references the vessel architecture while preserving the distinction between Orbital, Gate, Workshop and WorldSeed mechanisms.
-- [Universal Item Families](design/GERTECH_UNIVERSAL_ITEM_FAMILIES_STONE_BRONZE_FANTASY_2026-11-11.md) — now indexes Backpack Forge as a separate project connected to portable item families and the universal backpack standard.
-
-**Status:** design/index only. These references do not claim current-game implementation, merge the TO FAIRY World Seed with the Fairy Ship, or collapse the Dragon, Leviathan and solar Dragon power-station concepts into one entity.
+- Work in the existing source file for the selected task. Do not create another index, handoff, or status document when a focused update to the current file will do.
+- Keep project documents focused on project content; leave out commentary about the tools or process used to produce them.
+- Keep engineering facts that help the work proceed: file paths, versions, implementation state, test steps, observed results, and unresolved defects.
+- Preserve working systems and original files. Make changes additive and reviewable; do not silently replace an established system.
+- Keep code, schemas, and technical records in GitHub. Keep original art, video, audio, and private production masters in their authorized storage; do not add art binaries to Git.
+- Preserve ORDERS.md and AGENTS.md under their existing route-lock rule. Do not alter protected files without the required override.
+- A design is not implementation, source presence is not a runtime test, and a successful test proves only the behavior it actually exercises.

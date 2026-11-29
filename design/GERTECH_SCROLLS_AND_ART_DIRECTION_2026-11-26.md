@@ -28,7 +28,7 @@ In design documentation, use the structural term **lattice** when it describes t
 
 Use exact supplied character and object references. Do not redraw, rename, reassign, or merge identities without direction. Adapt subject geometry to the chosen asset while preserving the approved camera-view stations/angles when applying a common Lattice Master. New derivations are additional pages; do not replace source masters or existing character sheets.
 
-The source pixels and direct correction outrank AI captions, filenames, generated labels, and an agent's invented interpretation. Mark missing source assets as unavailable rather than substitute a guess.
+The supplied pixels and direct corrections take precedence over captions, filenames, or inferred labels. Mark missing source assets as unavailable rather than substitute a guess.
 
 ## 5. Visual communication
 
@@ -37,9 +37,9 @@ The source pixels and direct correction outrank AI captions, filenames, generate
 - Keep material appearance separate from physical behavior and game capability.
 - A rendered reference is not proof of a mesh, collider, port, animation or runtime feature.
 
-## 6. Evidence labels
+## 6. Asset state
 
-Use separate states for SOURCE FOUND, PIXELS INSPECTED, SCROLL ASSEMBLED, MODEL/GEOMETRY PRESENT, RENDERED, QC REVIEWED, OWNER APPROVED and IMPLEMENTED. Do not compress them into a single "done" badge.
+Track the practical state of each asset: reference found, pixels inspected, Scroll assembled, model/geometry present, rendered, QC reviewed, and implemented. Do not call a reference a model or a render an implementation.
 
 
 ## 7. Shared voxel world — cross-platform spatial language

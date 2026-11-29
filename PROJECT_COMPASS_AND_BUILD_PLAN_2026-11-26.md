@@ -1,29 +1,25 @@
 # TO WORLD — PROJECT COMPASS, READY MAKER ONE, FILM / SERIES, AND CROSS-PLATFORM MMORPG
-**Shared AI-agent entry point · 26 November 2026**  
-**Owner:** Ryan / Isekai Ryan  
+**Project reference · updated 29 November 2026**  
 **Status:** Working project compass and source index. Existing canon is linked, not replaced. Section 8 is a proposed planning sequence, not an implementation order.
 
 > **Overall vision:** an interconnected gaming system that connects with movies and film.  
 > **READY MAKER ONE:** the recognizable film/MMORPG project and organizing objective that makes the larger system understandable.  
 > **TO WORLD:** the shared seed / world foundation. These are related, but they are not interchangeable names or a folder hierarchy.
 
-This page is for every AI agent, human collaborator, game developer, writer, filmmaker, visual artist, researcher, and production contributor joining the work. Read the linked source records before proposing changes. Do not use this page as a substitute for the World Bible, source dialogue, code, original art, approved film directions, or current task registers.
+Use this page as a map of the project. Open the current reference relevant to the work in front of you; this page is not a second copy of the World Bible, source dialogue, code, original art, film directions, or task register.
 
 ---
 
-## 1. Read-first orientation
+## 1. Start here
 
-1. **This compass:** understand the relationship between TO WORLD, READY MAKER ONE, the film/series, and the cross-platform MMORPG.
-2. **[READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md):** the Priority Zero objective. Read the complete page. It governs new related projects and handoffs.
-3. **[TO WORLD repository README](README.md):** current entry points, game standards, source status, and current task records.
-4. **[Current series and film continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit)** and **[native film router / act catalog](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit)**: current Google-native film production references. Read through Gemini/Drive access; do not assume a GitHub link proves these sources were opened.
-5. **[Current World Bible — tab 00 / Start Here](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit)**, **[World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit)**, and **[Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit)**: primary world, names, and terminology sources.
-6. **[The Line Before the Line — Dialogue Bank](https://docs.google.com/document/d/1CFFHujAE3RCELy6HkBE7oI282k7qBd-Tzj8uilGYH6E/edit)**: source dialogue and creative realizations. It is a curated bank, not a complete account export.
-7. **[Current Godot handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md)** and **[GERTECH Game Task Register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md)**: current source baseline and actual test status.
-8. **[World-layer alignment order](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORLD_LAYER_ALIGNMENT_ORDER_2026-11-26.md)**: shared distinctions and cross-agent scope.
+1. Use this compass to understand the relationship between TO WORLD, READY MAKER ONE, the connected projects, and the film/series.
+2. Read [READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md) for the central long-term objective.
+3. Use the [repository README](README.md) to locate the current game source, standards, and task register.
+4. Use the current [World Bible](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit), [World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit), and [Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit) when working on world details or names.
+5. Use the current [series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit) and [film router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit) for film work.
+6. Use the [Godot current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md) and [game task register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) for current implementation work.
 
-**Important:** the October 17 recovery record and old conversation archives are historical recovery sources. Their own dates, labels, and caveats remain attached. The current live World Bible, latest direct Ryan corrections, approved film routing, and current source/build records take precedence for current decisions.
-
+Older recovery records remain historical references. Use the current project file and selected task for active work.
 ---
 
 ## 2. The project map: one shared world, several ways to enter it
@@ -63,7 +59,7 @@ The important film-selection rule is that the movie's protagonist and winning gr
 4. The studio then turns that evidence into a directed cinematic story and presents the journey forward in time.
 5. The resulting film or episodic cinematic series is not raw gameplay footage, a Twitch highlight compilation, or a fabricated story about a player who did not win.
 
-Played-through characters may persist as NPCs with their actual appearance, equipment, skills, history, relationships, and provenance. Retired player characters may later become bosses. Community events and accomplishments may feed future official content, including a monthly map/content or raid-boss cycle. Preserve previous world history when new content is added.
+Played-through characters may persist as NPCs with their actual appearance, equipment, skills, history, relationships, and recorded contributions. Retired player characters may later become bosses. Community events and accomplishments may feed future official content, including a monthly map/content or raid-boss cycle. Preserve previous world history when new content is added.
 
 ### Event and replay evidence
 A clip is not the world history by itself. Where the engine supports it, record opt-in creator clips and reactions alongside authoritative event IDs, timestamps, locations, character identity, object lineage, party/raid receipts, and world-state changes. Preserve the event and relevant state evidence before the eventual winner is known. The final movie can then be directed and rendered using the shared environments, characters, modular parts, animation rigs, cameras, and scene data.
@@ -92,7 +88,7 @@ The movie/series should be watchable as a complete cinematic work even by someon
 The repository README currently identifies Cube's quantum-table pilot as the first item in the referenced current series route, with the next episode returning to the DARPA accident. **Treat the linked native router and current owner direction as controlling for actual production.** This compass is not an instruction to change the act order, screenplay, cast, render queue, shot timing, or selected next episode.
 
 ### Conversation-to-film method
-The preserved archive *The Line Before the Line* records a characteristic dramatic pattern: Ryan observes → AI misunderstands → Ryan corrects → the assistant recognizes the missing connection → the next action changes. Preserve the actual exchange that caused the realization, not only a polished assistant conclusion. Keep the actual speaker, quoted words, source, and context separate from adaptation, editorial narration, and newly written dialogue.
+The preserved archive *The Line Before the Line* records a characteristic pattern: Ryan observes → an interpretation misses a connection → Ryan corrects the gap → the next action changes. Preserve the exchange that produced the realization rather than replacing it with a polished summary. Keep source dialogue distinct from later adaptation and editorial narration.
 
 ---
 
@@ -100,7 +96,7 @@ The preserved archive *The Line Before the Line* records a characteristic dramat
 
 The target experience is a persistent, modular, player-created MMORPG that can be inhabited and influenced through different devices, interfaces, worlds, and forms of participation. The cross-platform intention is to share world identity and compatible data while allowing each platform and engine to implement its own rendering, input, physics, and UI.
 
-### Owner-canon objectives already recorded
+### Established objectives
 - A public, modular engine/repository and creator tools can allow players to contribute worlds, maps, mechanics, machines, quests, and performances.
 - The world is persistent. Player history, characters, items, relationships, and meaningful consequences should not silently disappear between sessions or content cycles.
 - Played-through characters can persist as NPCs and carry their real history forward.
@@ -115,7 +111,7 @@ The target experience is a persistent, modular, player-created MMORPG that can b
 3. **Portable state:** define explicit schemas and adapters for data that truly travels between games. Do not infer compatibility from similar item names or visual designs.
 4. **Persistence:** version saves, preserve source state, and migrate reversibly. Do not silently reset, merge, or convert old saves.
 5. **Cross-play:** claim cross-platform multiplayer only after platform-specific authentication, networking, permissions, synchronization, latency, security, and recovery tests have passed.
-6. **Media provenance:** preserve event identity, character and item lineage, source clips, permissions, and adaptation status independently of the rendered movie.
+6. **Event and media records:** preserve event identity, character and item lineage, source clips, permissions, and adaptation status independently of the rendered movie.
 
 ### Existing universal standards reference
 [GAME_STANDARDS.md](GAME_STANDARDS.md), [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json), and [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json) define an October 30 shared-data foundation for compatible games, including portable items, backpack entries, spawner templates, game-local spawn points, save/load, and transitions. The standards document explicitly states that its specification is **not** evidence every game has implemented the shared backpack or transition system. The Aqua Workshop local WorldSeed inventory ↔ universal shared backpack remains **UNRESOLVED / NOT VERIFIED**.
@@ -137,7 +133,7 @@ The four experiential lenses on the same mesh are **Fantasy / Science / Manufact
 - **Workshop:** processing, fabrication, assembly, repair, and material accounting.
 - **WorldSeed:** persistent spatial structure, entities, IDs, topology, and saved world state.
 
-See [World Layers Addendum](canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md) and [GERTECH Orbital Network Design](design/GERTECH_ORBITAL_NETWORK_DESIGN.md). The Orbital / Near-Dyson design lane remains DESIGN ONLY as labelled in its canonical design page.
+See [World Layers Addendum](canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md) and [GERTECH Orbital Network Design](design/GERTECH_ORBITAL_NETWORK_DESIGN.md). The orbital design now includes Solar Power Satellite (SPS / SBSP) architecture as an intermediate modular energy-system scale between planetary infrastructure and the Near-Dyson network. The Orbital / Near-Dyson / SPS design lane remains DESIGN ONLY as labelled in its canonical design page.
 
 ---
 
@@ -182,7 +178,7 @@ This is a proposed sequence.
 
 ### Phase C — Define shared world data before cross-engine claims
 - Identify which identities and events must persist across game perspectives.
-- Version stable IDs for worlds, players/characters, items, assets, events, and creator provenance.
+- Version stable IDs for worlds, players/characters, items, assets, events, and creator contribution history.
 - Define a portable data contract for shared data, while leaving platform-local behavior to each game.
 - Specify explicit adapters and reversible migrations. Do not merge inventories, schemas, or save files by assumption.
 - Test round-trip transitions between two small controlled test experiences before broadening.
@@ -194,7 +190,7 @@ This is a proposed sequence.
 - Establish the monthly content/raid cycle only when its event history, contribution and moderation rules are explicit.
 
 ### Phase E — Connect play history to cinematic production
-- Record authoritative game events and state evidence as play occurs, with creator permission and exact provenance.
+- Record authoritative game events and state evidence as play occurs, with creator permission and exact event, player, and world references.
 - Preserve opt-in clips and original assets separately from extracted dialogue, editorial summaries, and adapted screenplays.
 - Select the film protagonist/group only after the actual game outcome, then reconstruct their lived path and adapt it into a directed story.
 - Reuse the game world's compatible assets and animation/camera data where practical, while maintaining cinematic craft and separate film approvals.
@@ -211,71 +207,17 @@ Every milestone should report: source/version, owner direction, implementation p
 
 ---
 
-## 9. Source corpus and conversation records that must remain linked
+## 9. Working rules
 
-The following are known source names recovered from the accessible ChatGPT Library and the source inventory. Their discovery in the ChatGPT Library is **not** proof that the same file exists in Google Drive or GitHub. Gemini / Drive Steward must locate the Google-native originals or matching copies, return exact file IDs and links, and distinguish original from duplicate, derivative, summary, or partial export.
+- Keep project documents focused on project content. Do not add tool credits, authorship notes, production-process commentary, or self-referential disclaimers.
+- Work in the existing source file for the selected task. Do not create parallel indexes, duplicate handoffs, or extra status documents when a focused update to the current file will do.
+- Preserve established systems, working code, original creative material, and saved data. Make changes additive and reviewable.
+- Keep code, schemas, and technical records in GitHub. Keep original art, video, audio, and private production masters in their authorized storage.
+- Preserve ORDERS.md and AGENTS.md under their existing route-lock rule. Do not alter protected files without the required override.
+- Record only useful implementation facts: the changed path, version, test steps, observed result, and any remaining defect. A design is not implementation, source presence is not a runtime test, and a test proves only what it exercises.
 
-### Collected World Books and source packets
-- TO_WORLD_WORLD_BOOK_MISSING_PIECES_2026-10-17.md — recovery assembly that preserves the October 12 collected World Bible text, recovered origins, Tier 4 visual reference, and clearly labels missing pieces. Its October 17 assembled copy is a recovery source, not assumed latest live Bible.
-- GERTECH_TO_WORLD_CLAUDE_OFFLINE_NEW_BIBLE_2026-10-19.md — Claude offline continuity packet for Oct 17–19; explicitly not an exact export of every user utterance and not a silent edit to the live Book.
-- MASTER_CONVERSATION_2026-10-19.md — reconstructed multi-thread conversation continuity; explicitly not a verbatim ChatGPT export or new World Book.
-- 00_TO_WORLD_DEEPSEEK_OFFLINE_FIELD_PACKET_2026-10-15.txt — sanitized project-only manual relay packet; expressly not a chat dump or complete private archive.
-- DEEP-SPACE-EMBRYO-BIBLE.txt — locate and inspect; do not assume it supersedes current World Bible.
-- Gartron-Populatiors-FULL-TEXT-SWEEP(1).txt — locate and inspect; verify exact filename/title and provenance.
+## 10. Using this compass
 
-### Chat and conversation dumps / preservation archives
-The accessible Library inventory contains multiple records with overlapping or timestamped names, including:
-- chat.txt, chat(1).txt through chat(10).txt
-- chat(20261104-032513).txt, chat(20261104-032524).txt, chat(20261104-032534).txt, chat(20261104-032609).txt, chat(20261104-032712).txt, chat(20261104-032713).txt
-- chat(20261105-151012).txt, chat(20261105-151014).txt, chat(20261105-151015).txt, chat(20261105-151016).txt, chat(20261105-151159).txt, chat(20261105-151341).txt, chat(20261105-151345).txt, chat(20261105-152956).txt, chat(20261105-152957).txt, chat(20261105-164350).txt, chat(20261105-164351).txt, chat(20261105-164352).txt, chat(20261105-164638).txt, chat(20261105-164828).txt
-- chat-002.txt, chat-conversation-recovery-01.txt, chat_verification.txt
-- chat_x5f_transcript_x5f_full.txt
-- COMPLETE_x5f_CHAT_x5f_ALL_x5f_PROMPTS_x5f_REPLIES_x5f_ONE_x5f_WINDOW_x5f_2026-10-16.txt
-- 2026-10-15_ChatGPT_Work_XO_checkin_part01.txt
-- CHATGPT_CROSS_CHAT_HANDOFF_2026-11-22.md
-- CHAT_SWEEP_2026-10-13_TASK_LIST_REVIEW.md
+This page is a project map, not a task queue. Follow the current task in its existing project file. Update that file when work changes its status or implementation. Add a new document only when it contains a distinct design, implementation, or test result that cannot live clearly in the existing record.
 
-These names are a retrieval aid, **not a declaration that every file is a complete transcript or unique conversation**. Some files are duplicated in Library indexing, some are merged or reconstructed, some are partial windows, and some may be exact duplicates. Gemini must compare actual file IDs, content, dates, source coverage, and provenance before calling them complete.
-
-### Dialogue and performance archives
-- CIRCUIT_CIRCUS_169_DIALOGUE_LIBRARY.md
-- CIRCUIT_CIRCUS_169_META_DIALOGUE_BANK.txt
-- CIRCUIT_CIRCUS_169_META_DIALOGUE_BANK(1).txt
-- CIRCUIT_CIRCUS_PILOT01_10_DIALOGUES.txt
-- CHAT_META_Snippy_Fairy_Five_Second_Exchange_Bank_160.md
-- BATCH_07_DIALOGUES_061-070_REFRAMED.txt
-- Dialogue_Archive_Draft.md
-- GERTECH_Dialogue_Extractor_Protocol_v1.md
-- GERTECH_Dialogue_Extraction_Template.csv
-- GERTECH_Dialogue_Extraction_Template.json
-
-### Source-intake instructions for Gemini
-For each actual source, return: exact Google Drive title, native URL, file ID, version/modified time, source author/provenance, date range covered, full or partial read, original/duplicate/derivative status, and relation to the current World Bible or dialogue bank. Preserve the full raw text and original versions. Do not rewrite, consolidate, delete, rename, or move the original corpus during discovery.
-
-**The name/rename record also remains incomplete:** TO_WORLD_RENAME_LIST_READABLE_2026-10-17.md is explicitly a working reconstruction, not Ryan's located original complete rename list. Gemini must find the original name list, cast/character/creature/place/agent registers, and all glossary versions. Do not substitute the reconstruction for the missing original.
-
----
-
-## 10. Agent operating rules and handoff
-
-- Ryan is the Captain and final authority over canon, priorities, approvals, consequential GO/HOLD decisions, and release.
-- Gemini is CO and steward of Google Drive / Google-native source records. ChatGPT is XO and GitHub shared-reference steward. Follow the latest owner-directed lane boundaries.
-- GitHub is the shared reference for all agents. Link to the original source; do not create competing master documents.
-- Google Drive and GitHub are not mirrors. Public GitHub must not expose private conversations, private identity/account data, unreleased artwork binaries, or other private source material by assumption. Share public-safe project records and links to owner-authorized sources. Gemini should verify native source permissions and use Drive-native links for private source records.
-- **No art binaries in GitHub; no code in Google Drive.** Keep game source, manifests, schemas and technical records in GitHub. Keep original art, video, audio, private conversations and native production masters in their authorized storage.
-- Preserve ORDERS.md and AGENTS.md under their route-lock rule. Do not create or edit protected replacements without the exact phrase "Admiral Override".
-- Check existing GitHub and native source records before drafting. Preserve originals; add dated linked addenda only when Ryan asks or a verified gap requires one.
-- A post is not proof of a read. A handoff is not acceptance. A source file is not a runtime test. A design is not implementation. A render is not a finished film. A film is not published merely because an export exists.
-
-
-## 11. Current agent assignments related to source context
-
-- **Issue #19 — Gemini CO: Full World Bible / Ryan Voice / Names & Glossary Source Intake:** [open issue](https://github.com/IsekaiSensei/chat.work.open.ai/issues/19). This asks Gemini to read the current World Bible, glossary, dialogue bank, locate original lists, and identify the true coverage of raw chats.
-- **Issue #17 — Gemini CO: bounded Drive media/catalog QC:** [open issue](https://github.com/IsekaiSensei/chat.work.open.ai/issues/17). This remains separate and currently limited to read-only inspection in the latest Captain direction.
-- Do not assume Gemini has read or accepted either issue until Gemini supplies a direct, attributable receipt.
-
-## 12. How to use this page
-
-This is the project compass and link index. It does not authorize a build, render, release, migration, source replacement, inventory integration, platform connection, or film-route change. Before doing work, open the current relevant source, confirm its date and status, align to Priority Zero, and report only what was actually read, found, changed, or tested.
-
-**One world. Multiple ways to make, play, and tell it. Preserve the source. Show the cause. Make the history count.**
+**One world. Multiple ways to make, play, and tell it. Show the cause. Make the history count.**

@@ -1,9 +1,9 @@
 # GERTECH Aqua Workshop — ZIP member SHA-256 checksum ADDENDUM
-**Primary authority:** [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md). This is a supplementary **per-member SHA-256 inventory**, not a second source/asset-policy authority. Another authorized development window already published 54 source text files plus 9 owner-safe generic/generated images. Original owner's GLBs and companion-source texture remain private. This addendum records the contents of the same private candidate ZIP.
+**Primary authority:** [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md). This is a supplementary **per-member SHA-256 inventory**, not a second source/asset-policy authority. The public source tree already contains 54 source text files plus 9 generic/generated images. Original source GLBs and companion-source texture remain private. This addendum records the contents of the same private candidate ZIP.
 
 ## Complete private build
 - **ZIP filename:** `GERTECH_Aqua_Workshop_Premium_Graphics_First_2026-11-11.zip`
-- **Private Drive ID:** `1bYIhdn3Cvy39TXIXONGhS8sANoYdfsg_`; [owner-only ZIP](https://drive.google.com/file/d/1bYIhdn3Cvy39TXIXONGhS8sANoYdfsg_/view)
+- **Private Drive ID:** `1bYIhdn3Cvy39TXIXONGhS8sANoYdfsg_`; [restricted-access ZIP](https://drive.google.com/file/d/1bYIhdn3Cvy39TXIXONGhS8sANoYdfsg_/view)
 - **SHA-256 (independently rechecked against downloaded bytes, 2026-11-11):** `cc8c3ed6cb41ecac102715b06256ebb9630aeacb4507b6370822d8ca27124276`
 - **Archive:** 1,534,914 bytes; 82 entries; CRC test PASS.
 - **Original 19-GLB source ZIP:** [private Drive source archive](https://drive.google.com/file/d/1yyVmg9JbjS2zQ4bcBsjzucsayn_T5l0-/view). Compare names and hashes before incorporating any candidate assets.
@@ -11,11 +11,11 @@
 
 ## All binary image and mesh members in the source ZIP (19): private/public status
 
-SHA-256 values were calculated directly from the ZIP member bytes; sizes are uncompressed member lengths. **Only the 9 original GLB meshes plus 1 source-associated cube PNG are omitted from public GitHub.** Eight neutral PBR maps and one generic demo silhouette PNG were already published in the main source tree by a separate authorized window. This addendum itself publishes **hashes and names only**, not binary image or mesh bytes.
+SHA-256 values were calculated directly from the ZIP member bytes; sizes are uncompressed member lengths. **Only the 9 original GLB meshes plus 1 source-associated cube PNG are omitted from public GitHub.** Eight neutral PBR maps and one generic demo silhouette PNG were already published in the main source tree. This addendum itself publishes **hashes and names only**, not binary image or mesh bytes.
 
 | Relative path under `res://` | Bytes | SHA-256 | GitHub status |
 |---|---:|---|---|
-| `assets/gertech_cube/parts/conduit_U.glb` | 6996 | `5b4ce6a7ccd65c56ca76b4960374b473a1c7369548c12380f6ca780853738c60` | PRIVATE owner-source mesh/PNG; withheld |
+| `assets/gertech_cube/parts/conduit_U.glb` | 6996 | `5b4ce6a7ccd65c56ca76b4960374b473a1c7369548c12380f6ca780853738c60` | PRIVATE source mesh/PNG; withheld |
 | `assets/gertech_cube/parts/corner_bracket.glb` | 2348 | `3fa24af22de6fc20c52ec330c1f81feac3487c15c9c7c480a914a79d479842c3` | PRIVATE owner-source mesh/PNG; withheld |
 | `assets/gertech_cube/parts/cube_1m.glb` | 173528 | `7d4e5d668078dfa425ea33adb5908836058c1deae5fc4f58a18f567ccdb3ae9f` | PRIVATE owner-source mesh/PNG; withheld |
 | `assets/gertech_cube/parts/cube_1m_0.png` | 117200 | `37584f8e43fa56879bb02820220512f7904ad385bd147e08388933d0bd336a34` | PRIVATE owner-source mesh/PNG; withheld |
@@ -25,8 +25,8 @@ SHA-256 values were calculated directly from the ZIP member bytes; sizes are unc
 | `assets/gertech_cube/parts/gold_rail.glb` | 1320 | `77f5e2e7fd4e84b2420e69a4424dc81e77f195d70c70c5ff66638ba0f9dc15bb` | PRIVATE owner-source mesh/PNG; withheld |
 | `assets/gertech_cube/parts/manifold.glb` | 179780 | `0645f0dcc0978af5d50e4321488a0c4cd3feb6599f52d862ef04370534add7d5` | PRIVATE owner-source mesh/PNG; withheld |
 | `assets/gertech_cube/parts/reactor.glb` | 49092 | `481ca36bd0253568355b6d7be0426ebb14aaf6931a7bacce54bd5180ddd103e2` | PRIVATE owner-source mesh/PNG; withheld |
-| `assets/premium/brushed_metal_color.png` | 92886 | `b5432e814276a24f325e98416e3cc2a6898cb481286437f65c0fab6e4c9a6966` | PUBLIC, owner-safe generated/generic PNG |
-| `assets/premium/brushed_metal_normal.png` | 246535 | `8aae9d73af9c1d499681c71a41b5147976f8667e855a1bb9aa91ea36e97f8ac7` | PUBLIC, owner-safe generated/generic PNG |
+| `assets/premium/brushed_metal_color.png` | 92886 | `b5432e814276a24f325e98416e3cc2a6898cb481286437f65c0fab6e4c9a6966` | PUBLIC, generated/generic PNG |
+| `assets/premium/brushed_metal_normal.png` | 246535 | `8aae9d73af9c1d499681c71a41b5147976f8667e855a1bb9aa91ea36e97f8ac7` | PUBLIC, generic generated/generic PNG |
 | `assets/premium/carbon_weave_color.png` | 119562 | `10d05c4cb02fd0a55cfb1eb57055c86875ddf9826ffd8df30586c8ab8df3a765` | PUBLIC, owner-safe generated/generic PNG |
 | `assets/premium/carbon_weave_normal.png` | 218804 | `60ecaceb562bf75fca9eef64eb8bee1e7248732fc0f46a0e3a4dcc459a734d84` | PUBLIC, owner-safe generated/generic PNG |
 | `assets/premium/ceramic_color.png` | 12407 | `609f9b6aa147d6ae1ee569a1e201194aea014087b5807f9fb3d6c6d634566749` | PUBLIC, owner-safe generated/generic PNG |
@@ -36,13 +36,13 @@ SHA-256 values were calculated directly from the ZIP member bytes; sizes are unc
 | `assets/silhouette/demo_alpha_mask.png` | 2504 | `419ddb21ea555cd93a2f2584b47b84cee8a5fc36a8c9f5d1e207b8ac345c6949` | PUBLIC, owner-safe generated/generic PNG |
 
 ## Files intentionally not mirrored
-Godot-generated `.import` records were omitted from the public mirror because they are editor-managed local import metadata. Godot will reconstruct them when original assets are restored in the private workspace. As of this audit, the eight neutral PBR PNGs and `assets/silhouette/demo_alpha_mask.png` already exist publicly; only restore the **ten owner-private** assets from the private ZIP.
+Godot-generated `.import` records were omitted from the public mirror because they are editor-managed local import metadata. Godot will reconstruct them when original assets are restored in the private workspace. As of this audit, the eight neutral PBR PNGs and `assets/silhouette/demo_alpha_mask.png` already exist publicly; only restore the **ten private source** assets from the private ZIP.
 
-## Compatibility and provenance
+## Compatibility and source records
 - Main scene: `res://scenes/workshop.tscn`; primary script `res://scripts/workshop.gd`; engine target Godot **4.7 GL Compatibility**.
 - Source mirror was extracted as actual file text from the complete candidate ZIP, not recreated from description.
 - `graphics/premium_workshop_pass.gd` and Foundry visual skins are code; original art remains private.
 - Decorative gold lattice edges are **not** validated WorldSeed ports. Save/stock behavior stays in the original gameplay scripts.
 - **Godot runtime/import NOT TESTED** by this posting window. Do not classify the mirror as a build QA pass.
 
-**Coordination correction (2026-11-11):** This addendum preserves independent per-asset SHA-256 audit evidence and defers to the existing authoritative [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md); do not create a second project copy or change the owner-approved publication policy.
+This addendum preserves per-asset SHA-256 checks and defers to the canonical [SOURCE_ASSET_MANIFEST.md](SOURCE_ASSET_MANIFEST.md). Do not create a second project copy or change the existing publication boundary.

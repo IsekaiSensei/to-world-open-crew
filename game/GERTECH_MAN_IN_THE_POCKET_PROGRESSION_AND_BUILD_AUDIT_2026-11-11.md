@@ -54,7 +54,7 @@ POTENTIAL FUTURE CONSTRUCTION / ECONOMY FLOW (NOT IN BUILD)
 **Shop/spawn rule:** Two real connected wormholes are the shop prerequisite. Mice and Rats give crystals **in exchange for the player's blown glass tubes**; the direction of the trade matters. Giving the Rats of **NIMB** a complete set of laboratory equipment unlocks a spawn point. Lab parts, exact trades, station outputs, NPC spawns, spawn allowed entities, cooldowns and recipes are not yet specified. Do not generate free stock or invent these parameters.
 
 ## 3. Tools and operations are MANY-TO-MANY
-**A minigame is a tool, not a fixed one-output recipe.** A selected operation (refine, assemble, cut, sort, transport, build, repair, etc.) + target item/structure + input materials + tool capabilities + success state determine result. **Balloon and Bubble** might both assemble, and either may later refine or build depending on approved job. Tools may evolve **in visuals and functionality**, but stylistic skin never silently changes economy/physics. No standalone mini-game prototype writes the live inventory; ChatGPT/core reviews receipts and controls integration.
+**A minigame is a tool, not a fixed one-output recipe.** A selected operation (refine, assemble, cut, sort, transport, build, repair, etc.) + target item/structure + input materials + tool capabilities + success state determine result. **Balloon and Bubble** might both assemble, and either may later refine or build depending on approved job. Tools may evolve **in visuals and functionality**, but stylistic skin never silently changes economy/physics. No standalone minigame writes directly to live inventory; the central game runtime validates receipts and controls integration.
 
 **Currency:** Time Ice is **idle-game currency based on game time**; it needs a dedicated, authoritative game-tick/transaction ledger with replay protection. It is not an ordinary physical fifth crystal payout. Rates, spending rules, offline accrual and conversions are undecided.
 
@@ -77,7 +77,7 @@ POTENTIAL FUTURE CONSTRUCTION / ECONOMY FLOW (NOT IN BUILD)
 | Superconducting GOLD lines / active torus / entanglement-helix wormhole | **Visual/story design** | No active portal travel logic |
 | Two-wormhole trading shop; Mice/Rats; glassblowing | **Future progression** | No NPC/transaction/portal gating implementation |
 | Rats of NIMB full equipment -> spawn point | **Future progression** | No lab-kit schema, NPC spawn system or graph unlock yet |
-| Sword Builder MK1, Shield Maker MK2, robotic staff, INDENTURED app | **Future-only; do not add yet** | No bot assignment or code integration |
+| Sword Builder MK1, Shield Maker MK2, robotic staff, INDENTURED app | **Future-only; do not add yet** | No helper assignment or code integration |
 | Modular evolving minigames and player defaults (style + function) | **Future-only** | No gameplay modification authorized |
 | **Music/SFX**, Tesla-coil effects, rhythmic compressor | **Required direction, NOT IMPLEMENTED** | ZIP has zero .wav/.ogg/.mp3/.flac/.mid sound files and zero `AudioStreamPlayer` references |
 
@@ -91,13 +91,13 @@ The real workshop should sound as purposeful as its machinery, not like an arcad
 ## 6. Story and identity boundary
 The Man in the Pocket uses the workshop framing. Its established elements are pocket-dimension DNA wormholes; the physical cause/action/result; source-faithful GERTECH crystal/gold modules; player-built shop infrastructure; the lab-equipped NIMB spawn rule; and tools as adaptable operations. Player customization and future modular evolution remain distinct from engine-confirmed features.
 
-## 7. Bot work boundary and test plan
-- **Core ChatGPT:** owns `scripts/workshop.gd`, inventory, WorldSeed, Foundry, save/reset, schema/receipts and main-scene integration.
-- **Individual bots:** one lead per isolated game/tool, cross-process tool capabilities; no source overwrites or stubs. [Central dispatch issue #15](https://github.com/IsekaiSensei/chat.work.open.ai/issues/15).
+## 7. Runtime ownership and test plan
+- The central game runtime controls `scripts/workshop.gd`, inventory, WorldSeed, Foundry, save/reset, schema/receipts, and main-scene integration.
+- Each isolated minigame uses a defined interface. No source overwrites or placeholder stubs.
 - **No replacement core, no new untested merge**, no private art in public GitHub, no new film instructions.
 - **Next actual runtime acceptance:** fresh import of newest complete ZIP into Godot 4.7, report debugger paths/lines; navigate workshop; run Tetris with ledger before/after; close and reload; verify F9 reset and saved backup; inspect imported meshes and Steam Deck FPS; inspect sound only after assets/audio logic are authored.
 
-**Related:** [Grokbots Breakout #13](https://github.com/IsekaiSensei/chat.work.open.ai/issues/13), [Bejeweled #14](https://github.com/IsekaiSensei/chat.work.open.ai/issues/14), [single shared brainstorm](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md). 
+**Related minigame candidates:** Breakout and Bejeweled remain separate modules; they do not write directly to the live inventory. 
 
 
 ---
