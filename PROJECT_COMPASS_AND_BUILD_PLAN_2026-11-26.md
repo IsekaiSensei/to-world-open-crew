@@ -88,7 +88,7 @@ The movie/series should be watchable as a complete cinematic work even by someon
 The repository README currently identifies Cube's quantum-table pilot as the first item in the referenced current series route, with the next episode returning to the DARPA accident. **Treat the linked native router and current project direction as controlling for actual production.** This compass is not an instruction to change the act order, screenplay, cast, render queue, shot timing, or selected next episode.
 
 ### Conversation-to-film method
-The preserved archive *The Line Before the Line* records a characteristic pattern: Ryan observes → an interpretation misses a connection → Ryan corrects the gap → the next action changes. Preserve the exchange that produced the realization rather than replacing it with a polished summary. Keep source dialogue distinct from later adaptation and editorial narration.
+The preserved archive *The Line Before the Line* records a characteristic pattern: an observation → a missed connection → a correction → a changed next action. Preserve the exchange that produced the realization rather than replacing it with a polished summary. Keep source dialogue distinct from later adaptation and editorial narration.
 
 ---
 
@@ -181,8 +181,8 @@ This is a proposed sequence.
 ### Phase A — Complete the shared source map
 - Read the current World Bible, controlled glossary, full name/identity registers, dialogue bank, complete chat exports, current film router, game standards, and active build registers.
 - Link source originals and versions.
-- Preserve exact Ryan language in source context. Do not promote a summary or transcript reconstruction as a verbatim chat export.
-- Identify access gaps, duplicate exports, missing originals, and contradictions for Ryan. Do not rewrite the source documents to make the index look tidy.
+- Preserve exact language in source context. Do not promote a summary or transcript reconstruction as a verbatim chat export.
+- Identify access gaps, duplicate exports, missing originals, and contradictions. Do not rewrite the source documents to make the index look tidy.
 
 ### Phase B — Verify one existing playable foundation
 - Start with the actual current source project and intended engine environment, not a new rewrite.
