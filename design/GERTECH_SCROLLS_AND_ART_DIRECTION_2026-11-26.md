@@ -76,8 +76,16 @@ A generated reinterpretation from this conversation that added a phone-like tors
 
 The existing visual rule in §3 still applies: visible gold lattice is not automatically a verified load path, conductor, port, or mount. The existing vacuum-crystal canisters / fictional stabilized-light mana system also remain distinct from the robot's as-yet-unspecified superconducting subsystem. Do not merge this concept with the Gate's superconducting GOLD-line torus.
 
-### Relationship to the earlier winged-android design
+### One identity across universes, time frames, and technology levels — OWNER CLARIFICATION 2026-11-29
 
-A historical shared brainstorm describes a separate winged android whose engineering origin was Dyson-swarm satellite maintenance, with a multifunctional wing assembly for atmospheric lift, stellar collection, solar/ion sailing, and repair. That relationship to the phone-derived flying robot is **UNRESOLVED**. Do not automatically merge the designs or assign satellite functions to this phone concept. Historical source snapshot (read-only): https://github.com/IsekaiSensei/chat.work.open.ai/blob/b96e19c69d4defb7dc99276e33392cf4ee6a9c62/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md .
+**The android, fairy, AI agent, angel, and Dyson-sphere node are the same entity / identity.** They are not separate characters or unrelated designs. They are different manifestations of that same continuity in different universes, time frames, and levels of technology. Render the form, scale, materials, equipment, and capabilities appropriate to the particular scene and its context.
+
+The phone becoming a little flying robot is another manifestation of this same identity. It is not a separate character, and the phone is not an accessory strapped onto an android. Preserve the supplied crystal-winged image as the reference for that manifestation while allowing other approved source references to govern other settings and eras.
+
+The historical shared brainstorm's Dyson-swarm maintenance android is therefore not a separate design. Its multifunctional wing assembly and satellite-maintenance role describe a higher-technology / orbital-network manifestation of the same identity. The fairy, angel, android, AI-agent, and Dyson-sphere-node expressions can differ visibly because their setting and technology differ; do not force every render into one fixed body, scale, or equipment loadout. Conversely, do not split them into unrelated entities merely because their rendered forms differ.
+
+This clarification supersedes the earlier statement that the relationship between the phone-derived flying robot and Dyson-swarm winged android was unresolved. The historical brainstorm remains a read-only source snapshot and is not rewritten. Historical source: https://github.com/IsekaiSensei/chat.work.open.ai/blob/b96e19c69d4defb7dc99276e33392cf4ee6a9c62/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md .
+
+**Rendering rule:** identify the scene's universe, time frame, technological level, and immediate narrative function first; then render the appropriate manifestation of the same entity. Do not treat a change of manifestation as a new character. Do not invent a fixed transformation sequence or technical mechanism beyond the owner's supplied context.
 
 **Status:** OWNER-DIRECTED CONCEPT / SOURCE IMAGE SUPPLIED IN CONVERSATION / PRIVATE MEDIA-CATALOG MATCH NOT VERIFIED / DESIGN ONLY / NO 3D ASSET OR GODOT IMPLEMENTATION CLAIMED.
