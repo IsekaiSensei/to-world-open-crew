@@ -58,13 +58,13 @@ The distinction for every art, design and engineering team:
 
 The shared voxel spatial language is established direction. The SVO connection remains a technical design proposal. Exact voxel scale, world partitioning, entity-to-voxel mapping, streaming, synchronization, renderer adapters and Godot implementation remain UNRESOLVED / engineering decisions. No SVO implementation or cross-platform runtime behavior is claimed by this art-direction entry.
 
-## 8. Phone-derived flying robot — owner-directed concept reference
+## 8. Phone-derived flying robot
 
-The supplied crystal-winged android image is the destination form of what the owner says the iPhone becomes: **a little flying robot**. The phone becomes the robot; it is not a phone strapped onto a separate android, and the robot should not have an invented smartphone slab added to its torso. Preserve the supplied image as the visual reference: blue-haired humanoid, transparent faceted wing and body panels, gold articulated framework, visible joints, and a central geometric chest element. Do not rename the subject or infer an identity from its appearance.
+The supplied crystal-winged android image is the destination form of the iPhone becomes: **a little flying robot**. The phone becomes the robot; it is not a phone strapped onto a separate android, and the robot should not have an invented smartphone slab added to its torso. Preserve the supplied image as the visual reference: blue-haired humanoid, transparent faceted wing and body panels, gold articulated framework, visible joints, and a central geometric chest element. Do not rename the subject or infer an identity from its appearance.
 
 A generated reinterpretation from this conversation that added a phone-like torso is explicitly rejected. It is not an approved Scroll, replacement, or production asset. The original supplied image remains the reference; its pixels have not been edited or published here.
 
-**Owner-specified technology anchors:** superconductors and flexible glass. Their precise jobs are not yet assigned. Device scale, material stack, power source, cooling method, propulsion system, control architecture, deployment sequence, and flight envelope remain unspecified. Do not fill these gaps with invented canon.
+**Technology anchors:** superconductors and flexible glass. Their precise jobs are not yet assigned. Device scale, material stack, power source, cooling method, propulsion system, control architecture, deployment sequence, and flight envelope remain unspecified. Do not fill these gaps with invented canon.
 
 ### Plausibility anchors — real science vs. extrapolation
 
@@ -76,7 +76,7 @@ A generated reinterpretation from this conversation that added a phone-like tors
 
 The existing visual rule in §3 still applies: visible gold lattice is not automatically a verified load path, conductor, port, or mount. The existing vacuum-crystal canisters / fictional stabilized-light mana system also remain distinct from the robot's as-yet-unspecified superconducting subsystem. Do not merge this concept with the Gate's superconducting GOLD-line torus.
 
-### One identity across universes, time frames, and technology levels — OWNER CLARIFICATION 2026-11-29
+### One identity across universes, time frames, and technology levels
 
 **The android, fairy, AI agent, angel, and Dyson-sphere node are the same entity / identity.** They are not separate characters or unrelated designs. They are different manifestations of that same continuity in different universes, time frames, and levels of technology. Render the form, scale, materials, equipment, and capabilities appropriate to the particular scene and its context.
 
@@ -86,6 +86,6 @@ The historical shared brainstorm's Dyson-swarm maintenance android is therefore 
 
 This clarification supersedes the earlier statement that the relationship between the phone-derived flying robot and Dyson-swarm winged android was unresolved. The historical brainstorm remains a read-only source snapshot and is not rewritten. Historical source: https://github.com/IsekaiSensei/chat.work.open.ai/blob/b96e19c69d4defb7dc99276e33392cf4ee6a9c62/brainstorm/GERTECH_SHARED_BRAINSTORM_2026-11-10.md .
 
-**Rendering rule:** identify the scene's universe, time frame, technological level, and immediate narrative function first; then render the appropriate manifestation of the same entity. Do not treat a change of manifestation as a new character. Do not invent a fixed transformation sequence or technical mechanism beyond the owner's supplied context.
+**Rendering rule:** identify the scene's universe, time frame, technological level, and immediate narrative function first; then render the appropriate manifestation of the same entity. Do not treat a change of manifestation as a new character. Do not invent a fixed transformation sequence or technical mechanism beyond the supplied context.
 
-**Status:** OWNER-DIRECTED CONCEPT / SOURCE IMAGE SUPPLIED IN CONVERSATION / PRIVATE MEDIA-CATALOG MATCH NOT VERIFIED / DESIGN ONLY / NO 3D ASSET OR GODOT IMPLEMENTATION CLAIMED.
+**Status:** CONCEPT / SOURCE IMAGE PRESENT / PRIVATE MEDIA-CATALOG MATCH NOT VERIFIED / DESIGN ONLY / NO 3D ASSET OR GODOT IMPLEMENTATION CLAIMED.
