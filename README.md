@@ -10,6 +10,7 @@ An addition should preserve everything that exists and add new capabilities. It 
 
 ## Start here
 
+- **AI startup gate:** read [CHECK MY MEMORY](CHECK_MY_MEMORY.md) immediately after this README and before relying on saved Memory or prior assistant summaries. Run its lingering-error check when Memory is used.
 - [Project Compass](PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md) — how the world, projects, game systems, and film connect.
 - [READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md) — the central long-term objective.
 - [World Bible](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit), [World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit), and [Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit).
