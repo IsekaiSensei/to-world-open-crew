@@ -105,6 +105,20 @@ The target experience is a persistent, modular, player-created MMORPG that can b
 - Godot, Unity, Roblox, and Unreal implementations remain separate implementations. Shared canon or a common data contract does not prove that cross-play or engine-to-engine save compatibility has been built.
 - The long-term direction includes AR/VR/AI participation and a life-scale interactive layer. This is a design horizon, not a claim that current devices or AI agents already provide the complete experience.
 
+### Owner-stated physical-world and AI integration direction
+
+The owner describes the longer-horizon direction as:
+
+> “Moving all Toward a MMORPG that lends Motion capture and user controls into real world robotics and Space building. using Platonic Solid Structions modudelly in building and designing. focusing on 5 fold symmetry and theory of physics working out in a Virtual sandbox.”
+
+The owner also describes the shared-world concept as:
+
+> “one seed one shared world games that can change maps and models with Ai integrations”
+
+These statements record a connected direction: motion capture and user controls linked to real-world robotics and space building; modular Platonic-solid structures for building and design; five-fold symmetry and physics exploration in a virtual sandbox; and AI integrations through which games can change maps and models while participating in one shared seed/world.
+
+**Status boundary:** These are owner-stated design directions, not evidence that motion-capture-to-robotics control, space-building systems, five-fold design tools, or AI-driven map/model changes are implemented, tested, or connected to the current builds. This entry records the direction only; it does not specify a mechanism, authorize changes to existing builds, or promote AI-generated changes to accepted world canon.
+
 ### Cross-platform boundaries
 1. **World identity:** use stable world, character, entity, item, event, and creator identifiers where the relevant system supports them.
 2. **Game-local implementation:** each game owns local physics, input, camera, rendering, scene structure, and interaction rules.
