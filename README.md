@@ -28,6 +28,8 @@ An addition should preserve everything that exists and add new capabilities. It 
 
 **Current documented baseline:** TETRAFORGE is the only playable minigame in the Aqua Workshop source record. The other docks are scenery, not completed minigames. The WorldSeed inventory and universal shared backpack are not yet integrated. Read the current handoff before treating any feature as implemented or runtime-tested.
 
+**Parallel engine work:** [GERTECH Unity Workshop](unity/) · [Unity handoff](unity/HANDOFF.md). This is a parallel C# implementation for comparison with Godot. Godot remains the source of truth for current workshop logic. Unity Editor/runtime behavior remains unverified; see its handoff. Reference artwork is local-only and is not included in Git.
+
 ## Film and series
 
 Film production uses the [AI’s Got No Talent act router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit).
