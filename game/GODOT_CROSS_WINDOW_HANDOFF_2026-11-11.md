@@ -22,7 +22,7 @@ B. **Cube / Platonic puzzle rooms**: [Design packet](../garden/drops/2026-11-11-
 
 C. **Upgrades, ZIPPER and networks**: [Godot merge map](../garden/drops/2026-11-11-godot-merge-map.md). Connect older upgrade packets, Galactic Ether Relay / ZIPPER SEND actions, spawn points, portable equipment and world transitions to existing GAME_STANDARDS and UNIVERSAL_GAME_SCHEMA. Status: **proposal**, not schema-valid code or committed gameplay.
 
-D. **Asset inclusion audit**: [private source reference withheld]. Copy verified 19 GLB cubes/gold-joint sources to an isolated Godot import test, preserve the finished game; World Seed HTML and Fairy images are references, NOT Godot meshes. No new geometry was made in this pass.
+D. **Asset inclusion audit:** The separate owner-controlled construction-mesh packet is a source input only. Compare owner-approved source assets against the actual current local project in an isolated Godot import test; preserve originals and the finished game. World Seed HTML and Fairy images are references, NOT Godot meshes. No new geometry was made in this pass. Private source references and asset inventory are intentionally withheld from this public record.
 
 E. **Graphics import/testing task**: The available task record shows an import/testing assignment, but no confirmed completed import or engine launch.
 
@@ -38,7 +38,7 @@ Private archive names, file IDs, checksums, folder paths and download URLs are i
 
 **Keep current runtime first:** 3D Aqua workshop/Forge Loft, main GDScript scene, inventory and Tetris Foundry receipts, existing six GLBs, modular WorldSeed graph. Proposed aesthetic pass: deeper script-based gold lattice, crystal/glass, colored metal, ceramics/clay, molds/pour, believable scale and reflections while preserving modular nodes, user selected source visuals and functional controls.
 
-**Known verified source geometry:** 19 GLBs (part cubes, connectors, rail, conduit, bracket, manifold, reactor plus assembled/stage views) are downloadable **source inputs**. Compare by name/hash against the six already in the current ZIP before importing only missing items; isolated scene, manifest and engine test required.
+**Known owner-controlled source geometry:** a separate GERTECH construction-mesh packet is available as a conversion input. Its exact asset count, filenames, hashes and download location are withheld from this public record. Compare only owner-approved assets against the actual current local project; import only confirmed missing assets into an isolated preview scene, with a source manifest and engine test. No successful import is established here.
 
 **Use or test as additive modules, NOT implicit implementation:**
 1. Dual-mode Tetris salvage/encrypted recovery without breaking working production, inventory, or foundry_runs semantics.
