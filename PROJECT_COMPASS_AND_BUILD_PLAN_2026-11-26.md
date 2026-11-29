@@ -85,7 +85,7 @@ The movie/series should be watchable as a complete cinematic work even by someon
 - [Native film router and act catalog](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit)
 - [Current READY MAKER ONE objective](PROJECT_OBJECTIVE.md)
 
-The repository README currently identifies Cube's quantum-table pilot as the first item in the referenced current series route, with the next episode returning to the DARPA accident. **Treat the linked native router and current owner direction as controlling for actual production.** This compass is not an instruction to change the act order, screenplay, cast, render queue, shot timing, or selected next episode.
+The repository README currently identifies Cube's quantum-table pilot as the first item in the referenced current series route, with the next episode returning to the DARPA accident. **Treat the linked native router and current project direction as controlling for actual production.** This compass is not an instruction to change the act order, screenplay, cast, render queue, shot timing, or selected next episode.
 
 ### Conversation-to-film method
 The preserved archive *The Line Before the Line* records a characteristic pattern: Ryan observes → an interpretation misses a connection → Ryan corrects the gap → the next action changes. Preserve the exchange that produced the realization rather than replacing it with a polished summary. Keep source dialogue distinct from later adaptation and editorial narration.
@@ -105,19 +105,19 @@ The target experience is a persistent, modular, player-created MMORPG that can b
 - Godot, Unity, Roblox, and Unreal implementations remain separate implementations. Shared canon or a common data contract does not prove that cross-play or engine-to-engine save compatibility has been built.
 - The long-term direction includes AR/VR/AI participation and a life-scale interactive layer. This is a design horizon, not a claim that current devices or AI agents already provide the complete experience.
 
-### Owner-stated physical-world and AI integration direction
+### Physical-world and AI integration direction
 
-The owner describes the longer-horizon direction as:
+The longer-horizon direction is:
 
 > “Moving all Toward a MMORPG that lends Motion capture and user controls into real world robotics and Space building. using Platonic Solid Structions modudelly in building and designing. focusing on 5 fold symmetry and theory of physics working out in a Virtual sandbox.”
 
-The owner also describes the shared-world concept as:
+The shared-world concept is:
 
 > “one seed one shared world games that can change maps and models with Ai integrations”
 
 These statements record a connected direction: motion capture and user controls linked to real-world robotics and space building; modular Platonic-solid structures for building and design; five-fold symmetry and physics exploration in a virtual sandbox; and AI integrations through which games can change maps and models while participating in one shared seed/world.
 
-**Status boundary:** These are owner-stated design directions, not evidence that motion-capture-to-robotics control, space-building systems, five-fold design tools, or AI-driven map/model changes are implemented, tested, or connected to the current builds. This entry records the direction only; it does not specify a mechanism, authorize changes to existing builds, or promote AI-generated changes to accepted world canon.
+**Status boundary:** These are design directions, not evidence that motion-capture-to-robotics control, space-building systems, five-fold design tools, or AI-driven map/model changes are implemented, tested, or connected to the current builds. This entry records the direction only; it does not specify a mechanism, authorize changes to existing builds, or promote AI-generated changes to accepted world canon.
 
 ### Cross-platform boundaries
 1. **World identity:** use stable world, character, entity, item, event, and creator identifiers where the relevant system supports them.
@@ -213,11 +213,11 @@ This is a proposed sequence.
 ### Phase F — Expand platforms and participation one proof at a time
 - Select a contained feature and implement it separately in each intended engine/platform.
 - Test networking, identity, state, controls, device performance, accessibility, moderation, security and save/recovery per platform.
-- Add AR/VR and more autonomous AI capabilities only as current platform capabilities and owner-authorized scopes support them.
+- Add AR/VR and more autonomous AI capabilities only as current platform capabilities and approved scopes support them.
 - Expand from local tests to connected worlds only when explicit adapters and end-to-end evidence show the connection works.
 
 ### Completion evidence
-Every milestone should report: source/version, owner direction, implementation path, test environment, test steps, observed result, evidence, limitations, and owner acceptance state. Distinguish **DESIGN ONLY**, **SOURCE PRESENT**, **RUNTIME TESTED**, **OWNER ACCEPTED**, and **PUBLISHED**.
+Every milestone should report: source/version, project direction, implementation path, test environment, test steps, observed result, evidence, limitations, and acceptance state. Distinguish **DESIGN ONLY**, **SOURCE PRESENT**, **RUNTIME TESTED**, **ACCEPTED**, and **PUBLISHED**.
 
 ---
 
