@@ -1,6 +1,6 @@
 # GERTECH / AQUA WORKSHOP + LOFT FORGE FOUNDRY
 
-**A Godot 4 project, not a screenplay or an environment sketch.** Open `project.godot` in Godot 4 and run the project. The main scene is `res://scenes/workshop.tscn`. The workshop is a navigable, 3D GERTECH factory beneath San Diego Bay, with an attached Tetris-style forge that deposits real results into the shared workshop inventory.
+**A Godot 4 project, not a screenplay or an environment sketch.** Open `project.godot` in Godot 4 and run the project. The main scene is `res://scenes/workshop.tscn`. The workshop is a navigable, 3D GERTECH factory beneath San Diego Bay, with an attached Tetris-style forge that deposits real results into the Aqua Workshop's local shared stock ledger.
 
 ## Walkthrough space
 
@@ -36,7 +36,9 @@ The forge operator console is on the **east/northeast side of the DNA chamber**,
 
 ## Actual material process
 
-The workshop initially has a labeled quantity of **staging stock** (ore, salvage, pure components). The forge receives only stock the workshop actually has. Every locked tetromino uses four material units. Alloy-enabled pieces mix pure components with base material. Filled rows crystallize into persistent `packed_block` items; salvage-rich rows can make `stabilized_frame`, alloy rows can yield `forged_blank`, and residual chamber material becomes `scrap` at the end of the run. When you return, the material receipts are deposited and saved to `user://gertech_workshop.cfg` (normal Godot per-user storage). Finished products appear physically on the shared conveyor. Forge heat, score, rows and piece holds are included in the result dictionary.
+The workshop initially has a labeled quantity of **staging stock** (ore, salvage, pure components). The forge receives only stock the workshop actually has. Every locked tetromino uses four material units. Alloy-enabled pieces mix pure components with base material. Filled rows crystallize into persistent `packed_block` items; salvage-rich rows can make `stabilized_frame`, alloy rows can yield `forged_blank`, and residual chamber material becomes `scrap` at the end of the run. When you return, material receipts are deposited in the local WorldSeed ledger and saved to `user://gertech_worldseed_v1.json`. The older `user://gertech_workshop.cfg` file is imported only when no WorldSeed JSON save exists; it is not the active save destination.
+
+**Inventory boundary:** The Workshop and Foundry share one local Aqua Workshop / WorldSeed stock ledger. It is not the universal cross-game player backpack; that bridge remains unresolved. F9 reset applies to this local WorldSeed/workshop state and its backup only. Finished products appear physically on the shared conveyor. Forge heat, score, rows and piece holds are included in the result dictionary.
 
 The workshop exchange can spend **4 packed blocks + 1 forged blank** to build increased mouse-visor chip capacity. That equipment is held in the workshop, with a method to inject it into a future maze config. **The complete Mouse Maze, Dig Dog, Frogger, Breakout, Space Invaders, and Asteroids game loops are not implemented**; their docks are positioned and routed as environmental infrastructure, not falsely claimed to be playable minigames.
 
@@ -46,7 +48,7 @@ The workshop exchange can spend **4 packed blocks + 1 forged blank** to build in
 scenes/workshop.tscn                  Original 3D workshop main scene
 scripts/workshop.gd                  Full workshop environment, foundry, docks and HUD
 scripts/explorer.gd                  3D first-person walk / free camera
-workshop/inventory.gd                Persistent inventory, results, equipment
+workshop/inventory.gd                Persistent local workshop inventory, results, equipment
 core/game_loop/minigame_interface.gd Generic result/config interface
 core/tetris/tetromino_grid.gd        Theme-free tetromino grid/line rules
 theme_foundry/forge_foundry.tscn     Foundry operator scene
