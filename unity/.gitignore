@@ -46,3 +46,17 @@ sysinfo.txt
 # Headless compile-check artifacts
 tools/compile-check/bin/
 tools/compile-check/obj/
+
+# Private/local-only art references (never commit artwork or encoded image payloads)
+Assets/Art/Refs/**/*.png
+Assets/Art/Refs/**/*.jpg
+Assets/Art/Refs/**/*.jpeg
+Assets/Art/Refs/**/*.webp
+Assets/Art/Refs/**/*.gif
+Assets/Art/Refs/**/*.bmp
+Assets/Art/Refs/**/*.tif
+Assets/Art/Refs/**/*.tiff
+Assets/Art/Refs/**/*.psd
+Assets/Art/Refs/**/*.exr
+Assets/Art/Refs/**/*.tga
+Assets/Art/Refs/packed_512px_pngs*.json
