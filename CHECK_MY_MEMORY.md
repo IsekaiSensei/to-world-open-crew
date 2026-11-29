@@ -19,7 +19,6 @@ If the README points to a more specific current instruction or source, follow it
 - Keep Memory lean: durable collaboration instructions and genuinely useful operating context only.
 - Do not turn Memory into a duplicate World Book, project index, implementation record, asset catalog, task tracker, or history of every correction.
 - Do not treat assistant summaries, interpretations, guesses, repetition, silence, or lack of objection as approval.
-- **Do not preserve, create, or use provenance/authorship categories or labels.** Remove those instructions entirely. Do not trace or classify who authored a statement, maintain provenance indexes, or add replacement attribution frameworks.
 - Preserve scope: global, project-specific, item-specific, or conversation/window-specific. Never promote a narrow instruction into a global rule.
 - When the material already exists, retrieve and read the original. Do not invent, expand, rename, or rewrite it.
 - Do not claim a file, Memory entry, or external source was read, changed, or verified unless that action actually occurred.
