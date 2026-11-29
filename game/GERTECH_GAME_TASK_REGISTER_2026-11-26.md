@@ -8,6 +8,7 @@
 **Status:** ACTIVE BUILD SOURCE / RUNTIME UNVERIFIED
 **Single playable minigame:** 10×20 Tetris / Forge Foundry (**TETRAFORGE**).
 **Other six docks:** Mouse Maze, DIG DOG, Breakout, Frogger, Asteroids and Space Invaders are scenery / dock infrastructure only; no playable loop is claimed for them in the current source.
+**Separate prototype authorization:** [Issue #13](https://github.com/IsekaiSensei/chat.work.open.ai/issues/13) authorizes an isolated Breakout / refined-parts prototype only. It is not merged into the current workshop and does not change the source baseline above.
 **WorldSeed 1.0:** graph, local inventory, assembly structures and save/reset paths are source-present in the historical Aqua Workshop code. Godot editor/engine launch, live gameplay, persistence, reset and Steam Deck performance remain unverified in the current handoff environment.
 **Separation:** Aqua Workshop is retained as legacy source/save schema. TO FAIRY World Seed instructions (18 Nov) are a distinct direction and must not overwrite this project.
 **Inventory bridge:** local WorldSeed inventory ↔ universal shared backpack = **UNRESOLVED**. No duplicate ledgers, assumed adapter, silent conversion or save migration.
@@ -40,6 +41,7 @@ All entries below remain **DESIGN ONLY** unless explicitly noted otherwise:
 - Candidate manufacturing chain beyond TETRAFORGE, including crystal processing, glassblowing, portal calibration, NIMB lab/spawn progression and related stations.
 - Candidate music/SFX language (Tesla-coil discharge, compressor cycle, machinery ambience) until audio assets/code are actually present.
 - Any additional minigame or worker automation not already authorized by an existing scoped task.
+- November 11 manufacturing/minigame proposals (plasma smelting, precision kerf, JezzBall/Boids, grayscale customer-spec metal finishing, wafer dicing/chiplet packaging and structural-blue materials) remain DESIGN ONLY; see the [cross-window source record](GODOT_CROSS_WINDOW_HANDOFF_2026-11-11.md).
 
 See [canonical Orbital Network Design](../design/GERTECH_ORBITAL_NETWORK_DESIGN.md). Candidate manufacturing and progression detail remains in the [source-backed progression/build audit](GERTECH_MAN_IN_THE_POCKET_PROGRESSION_AND_BUILD_AUDIT_2026-11-11.md).
 
