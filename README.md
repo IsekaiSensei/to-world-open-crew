@@ -8,6 +8,11 @@ An addition should preserve everything that exists and add new capabilities. It 
 
 **READY MAKER ONE** is the MMORPG film project, its recognizable entry point, and the organizing objective that makes the larger system understandable. They are related, but they are not interchangeable names or a folder hierarchy.
 
+## Public Hub
+
+- **Public hub source:** [index.html](index.html) — TO WORLD / GERTECH overview, connected-world orientation, prototypes, audience boundaries, adult visual standards, and links to authoritative project records.
+- **Hosting status:** The repository's GitHub Pages hosting was not enabled when this page was checked on 30 November 2026. The homepage source is committed and ready; a repository administrator must enable **Settings → Pages → Deploy from a branch → `main` → `/(root)`** before it has a live Pages URL.
+
 ## Start here
 
 - **AI startup gate:** read [CHECK MY MEMORY](CHECK_MY_MEMORY.md) immediately after this README and before relying on saved Memory or prior assistant summaries. Run its lingering-error check when Memory is used.
