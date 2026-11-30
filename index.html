@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TO WORLD / GERTECH — Ready Maker One Public Hub</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            void: '#07090f',
+            panel: '#0e1320',
+            panelAlt: '#131b2e',
+            gold: '#e8b04b',
+            goldSoft: '#f6d28b',
+            ether: '#2dd4bf',
+            stellar: '#38bdf8',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #07090f;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .glass {
+      background: rgba(14, 19, 32, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .gold-ring {
+      box-shadow: 0 0 0 1px rgba(232, 176, 75, 0.45), 0 0 24px rgba(232, 176, 75, 0.14);
+    }
+    .bond-glow {
+      box-shadow: 0 0 14px rgba(232, 176, 75, 0.75);
+    }
+    .tab-active {
+      background: #e8b04b;
+      color: #07090f;
+      font-weight: 700;
+    }
+    .tab-idle {
+      background: rgba(15, 23, 42, 0.7);
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .tab-idle:hover {
+      border-color: rgba(232, 176, 75, 0.5);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-gold to-amber-600 text-void font-black text-sm grid place-items-center tracking-tight">TW</span>
+        <div class="leading-tight">
+          <div class="font-extrabold text-sm tracking-wide text-white">TO WORLD <span class="text-gold">/ GERTECH</span></div>
+          <div class="font-mono text-[10px] text-slate-400 uppercase tracking-widest">Ready Maker One</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#vision" class="hover:text-gold transition">Vision</a>
+        <a href="#canon" class="hover:text-gold transition">World Canon</a>
+        <a href="#crew" class="hover:text-gold transition">Crew &amp; Anchors</a>
+        <a href="#prototypes" class="hover:text-gold transition">Prototypes</a>
+        <a href="#standards" class="hover:text-gold transition">Standards</a>
+        <a href="#social" class="hover:text-gold transition">Social Hub</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="open-links-btn" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-gold text-void font-bold text-xs tracking-wide hover:bg-goldSoft transition">
+          <span>Preview Social Links</span>
+        </button>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="md:hidden w-10 h-10 rounded-lg border border-slate-700 text-slate-200 grid place-items-center hover:border-gold">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-panel px-4 py-3 space-y-2 text-sm">
+      <a href="#vision" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">Vision</a>
+      <a href="#canon" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">World Canon</a>
+      <a href="#crew" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">Crew &amp; Anchors</a>
+      <a href="#prototypes" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">Prototypes</a>
+      <a href="#standards" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">Standards</a>
+      <a href="#social" class="mobile-nav-link block py-1.5 text-slate-200 hover:text-gold">Social Hub</a>
+      <button id="mobile-edit-links-btn" type="button" class="w-full mt-2 py-2 rounded-lg bg-gold text-void font-bold text-xs">Preview Social Links</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-800/70">
+      <canvas id="torus-canvas" class="absolute inset-0 w-full h-full opacity-45 pointer-events-none"></canvas>
+      <div class="absolute inset-0 bg-gradient-to-b from-void/40 via-void/70 to-void pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/10 border border-gold/30 text-gold font-mono text-xs mb-6">
+            <span class="w-2 h-2 rounded-full bg-ether animate-pulse"></span>
+            <span>PUBLIC HUB · WORKING SUMMARY · CREATOR: RYAN LUZADER (ISEKAI RYAN)</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.08]">
+            The Fairy Is More Than a Character.<br />
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-goldSoft to-ether">The Fairy Is the Connection.</span>
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            <strong>TO WORLD</strong> is the shared seed and world foundation. <strong>READY MAKER ONE</strong> is the connected MMORPG / film project, its recognizable entry point, and the organizing objective. Different games, engines, and media can work with the same world without implying that their code, saves, inventory, or runtime are already integrated.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#canon" class="px-5 py-3 rounded-xl bg-gold text-void font-bold text-sm hover:bg-goldSoft transition">
+              Read the World Canon
+            </a>
+            <a href="#prototypes" class="px-5 py-3 rounded-xl bg-panelAlt border border-slate-700 text-white font-semibold text-sm hover:border-gold transition">
+              Try the Interactive Lab
+            </a>
+            <a href="https://github.com/IsekaiSensei/to-world-open-crew" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900/80 border border-slate-700 text-slate-200 font-mono text-xs sm:text-sm flex items-center gap-2 hover:border-stellar hover:text-white transition">
+              <span>GitHub Open Crew</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Key Numbers Strip -->
+        <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div class="glass rounded-xl p-4">
+            <div class="font-mono text-xs text-slate-400">ARCHITECTURE</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-white">Cross-Engine Design</div>
+            <div class="mt-0.5 text-xs text-slate-400">Godot · Unity · supporting tools</div>
+          </div>
+          <div class="glass rounded-xl p-4">
+            <div class="font-mono text-xs text-slate-400">CORE FORMAT</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-gold">Seed + Event History</div>
+            <div class="mt-0.5 text-xs text-slate-400">Portable-state design target; integration varies</div>
+          </div>
+          <div class="glass rounded-xl p-4">
+            <div class="font-mono text-xs text-slate-400">CREATIVE RULE</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-ether">No Wasted Renders</div>
+            <div class="mt-0.5 text-xs text-slate-400">Steer the frame, find its place</div>
+          </div>
+          <div class="glass rounded-xl p-4">
+            <div class="font-mono text-xs text-slate-400">LONG-RANGE AIM</div>
+            <div class="mt-1 text-lg sm:text-xl font-extrabold text-stellar">World · Games · Film</div>
+            <div class="mt-0.5 text-xs text-slate-400">A connected creative and playable system</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Layer Vision -->
+    <section id="vision" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-800/70">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="font-mono text-xs text-gold uppercase tracking-widest">01 // The 10-Year North Star</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">Three Connected Workstreams of Ready Maker One</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Don't pretend the future has arrived. Document the present, build toward the future, and make the journey the entertainment.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <article class="glass rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-xs text-stellar mb-3">LAYER 01 · DOCUMENTARY</div>
+            <h3 class="text-xl font-bold text-white">Record the Real Adventure</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Build records, experiments, corrections, failures, and maker breakthroughs can become source material. Keep source evidence, owner decisions, and dramatized additions distinguishable. Prototypes are experiments with their own documented status.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-800 font-mono text-[11px] text-slate-400">
+            Status: Source records and implementation evidence are tracked separately
+          </div>
+        </article>
+
+        <article class="glass rounded-2xl p-6 flex flex-col justify-between gold-ring">
+          <div>
+            <div class="font-mono text-xs text-gold mb-3">LAYER 02 · SERIES</div>
+            <h3 class="text-xl font-bold text-white">Dramatized Sci-Fi Adaptation</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              A directed science-fiction series can adapt connected lives, technologies, and autonomous agents into episodes while keeping historical source evidence distinct from screenplay invention.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-800 font-mono text-[11px] text-goldSoft">
+            Visual treatment follows the approved project art direction and scene-specific references
+          </div>
+        </article>
+
+        <article class="glass rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-xs text-ether mb-3">LAYER 03 · MMORPG STUDIO</div>
+            <h3 class="text-xl font-bold text-white">Life-Layered World &amp; Cinema</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              The long-range MMORPG objective lets makers contribute functioning world content. Genuine play outcomes and contribution records determine the eventual winning group and cinematic focus; the screenplay does not preselect the winner.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-800 font-mono text-[11px] text-slate-400">
+            Long-range objective · not a claim that the full MMORPG is implemented
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- World Canon Explorer -->
+    <section id="canon" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-800/70">
+      <div class="mb-8">
+        <div class="font-mono text-xs text-gold uppercase tracking-widest">02 // Distilled World Bible</div>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">Core World Architecture</h2>
+        <p class="mt-2 text-sm text-slate-400 max-w-2xl">
+          A public-facing summary of selected world and design principles. It does not replace the World Bible, current project records, or build handoffs.
+        </p>
+        <div class="mt-4 rounded-xl border border-amber-400/20 bg-amber-500/5 px-4 py-3 text-xs leading-relaxed text-slate-300">
+          <strong class="text-amber-200">Source and status rule:</strong> A design principle, visual reference, browser demo, source file, engine test, and accepted playable feature are different evidence states. Nothing on this page should be read as proof of cross-engine runtime, shared saves, or completed integration unless the current project record says so.
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-start">
+        <!-- Pillar Buttons -->
+        <div id="canon-tabs" class="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-2.5"></div>
+
+        <!-- Pillar Detail Card -->
+        <div id="canon-detail" class="lg:col-span-7 glass rounded-2xl p-6 sm:p-8 min-h-[320px] flex flex-col justify-between"></div>
+      </div>
+    </section>
+
+    <!-- Crew, Anchors & NPCs -->
+    <section id="crew" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-800/70">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="font-mono text-xs text-gold uppercase tracking-widest">03 // Cast &amp; Roles</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">World Views, Work Anchors &amp; Lab NPCs</h2>
+        </div>
+
+        <div class="inline-flex rounded-xl p-1 bg-panel border border-slate-800 self-start">
+          <button type="button" data-crew-tab="players" class="crew-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition tab-active">Example Views + 5th Angle</button>
+          <button type="button" data-crew-tab="anchors" class="crew-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition text-slate-300 hover:text-white">Work Anchors</button>
+          <button type="button" data-crew-tab="npcs" class="crew-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition text-slate-300 hover:text-white">Android NPCs</button>
+        </div>
+      </div>
+
+      <div id="crew-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- Interactive Prototypes & Story Preview -->
+    <section id="prototypes" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-800/70">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="font-mono text-xs text-gold uppercase tracking-widest">04 // Interactive Demos &amp; Story Preview</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">Interactive Demonstrations &amp; Story Previews</h2>
+        </div>
+
+        <div class="inline-flex rounded-xl p-1 bg-panel border border-slate-800 self-start">
+          <button type="button" data-proto-tab="gummy" class="proto-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition tab-active">Gummy Bond · 2D Demo</button>
+          <button type="button" data-proto-tab="psyche" class="proto-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition text-slate-300 hover:text-white">TO DOG: Story Preview</button>
+        </div>
+      </div>
+
+      <div class="mb-6 rounded-2xl border border-slate-700 bg-panel/70 p-5">
+        <div class="font-mono text-[10px] uppercase tracking-widest text-ether">Current documented build baseline</div>
+        <h3 class="mt-1 text-lg font-bold text-white">GERTECH Aqua Workshop + Forge Loft</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-300">The current repository record identifies TETRAFORGE as the only playable minigame in the documented Godot source baseline. Other arcade docks are scenery, not completed minigames. Unity is a parallel C# comparison effort; runtime behavior and cross-engine parity remain subject to the current handoff and verification record.</p>
+        <p class="mt-2 text-xs leading-relaxed text-slate-400">The universal shared-backpack / cross-game persistence target is not proof that every current build has integrated it.</p>
+      </div>
+
+      <!-- Tab 1: Interactive Gummy Bond Lab (Consolidated from Pileverse + Gummy Ship Breaker) -->
+      <div id="proto-gummy" class="glass rounded-2xl p-6 sm:p-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-ether/10 border border-ether/30 text-ether font-mono text-[11px]">
+              BROWSER CONCEPT DEMO // 2D ADJACENCY ONLY
+            </div>
+            <h3 class="text-2xl font-extrabold text-white">One Pile. Infinite Ships.</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              This small browser demo illustrates a 5×5 grid and marks side-adjacent cells as connected. It is not the live WorldSeed, a 3D geometry solver, a physics simulation, or a save/persistence test.
+            </p>
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div class="rounded-xl bg-void/70 border border-slate-800 p-3">
+                <div class="font-mono text-[10px] text-slate-400">PLACED MODULES</div>
+                <div id="bench-modules-count" class="text-2xl font-black text-white">0</div>
+              </div>
+              <div class="rounded-xl bg-void/70 border border-slate-800 p-3">
+                <div class="font-mono text-[10px] text-slate-400">ADJACENCY LINKS</div>
+                <div id="bench-bonds-count" class="text-2xl font-black text-gold">0</div>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <button id="bench-preset-btn" type="button" class="px-4 py-2 rounded-lg bg-gold text-void font-bold text-xs hover:bg-goldSoft transition">Load Cruiser Pattern</button>
+              <button id="bench-clear-btn" type="button" class="px-4 py-2 rounded-lg bg-slate-800 text-slate-200 font-semibold text-xs hover:bg-slate-700 transition">Clear Bench</button>
+            </div>
+            <p id="bench-status" class="font-mono text-xs text-ether">Tap any grid cell to place or remove a crystal module.</p>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col items-center">
+            <div id="maker-bench" class="grid grid-cols-5 gap-2 sm:gap-2.5 p-4 rounded-2xl bg-void border border-slate-800 w-full max-w-[380px] aspect-square"></div>
+            <div class="mt-3 font-mono text-[11px] text-slate-400 text-center">
+              Gold border = adjacent cells in this 2D illustration · no gravity or universe-shift simulation
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: TO DOG — Psyche 16 (Consolidated 13-Chapter Story Preview) -->
+      <div id="proto-psyche" class="hidden glass rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-5 mb-6 border-b border-slate-800">
+          <div>
+            <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-amber-500/15 border border-amber-400/30 text-amber-300 font-mono text-[11px]">
+STORY DRAFT · PUBLIC RELEASE PENDING OWNER SIGN-OFF
+            </div>
+            <h3 class="mt-2 text-2xl font-extrabold text-white">TO DOG — The Cave Orders (Psyche 16)</h3>
+            <p class="text-sm text-slate-400 mt-1">
+              Robot DOG (XPL-4L) lands on metal asteroid Psyche 16 with society orders to build the last-stage cave. A 13-chapter reading draft assembled from earlier panel material; this preview is not final publication approval.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="ch-prev-btn" type="button" class="px-3 py-2 rounded-lg bg-slate-800 text-slate-200 text-xs font-mono hover:bg-slate-700">← Prev</button>
+            <button id="ch-next-btn" type="button" class="px-3 py-2 rounded-lg bg-gold text-void text-xs font-mono font-bold hover:bg-goldSoft">Next →</button>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div id="chapter-list" class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1.5 max-h-[380px] overflow-y-auto pr-1"></div>
+          <div id="chapter-viewer" class="lg:col-span-7 rounded-2xl bg-void border border-slate-800 p-6 flex flex-col justify-between min-h-[340px]"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Audience Architecture & Visual Standards -->
+    <section id="standards" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-b border-slate-800/70">
+      <div class="mb-8">
+        <div class="font-mono text-xs text-gold uppercase tracking-widest">05 // Audience Lanes &amp; Production Standards</div>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">One Universe, Clear Boundaries</h2>
+        <p class="mt-2 text-sm text-slate-400 max-w-2xl">
+          Shared world lore does not mean one flat tone. Every project in TO WORLD / GERTECH follows explicit audience lanes and strict visual casting rules.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-4 mb-6">
+        <article class="glass rounded-2xl p-5 border-t-2 border-t-ether">
+          <div class="font-mono text-[10px] text-ether">NORMAL GAME · FAMILY-FACING</div>
+          <h3 class="mt-1.5 text-lg font-extrabold text-white">K–12 Game Treatment</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">The Normal game is the family-facing lane. It keeps mature dialogue and adult-only content out of the K–12 experience. The audience may be young; the visual casting standard still requires adult-looking characters and no minor or age-ambiguous depictions.</p>
+        </article>
+        <article class="glass rounded-2xl p-5 border-t-2 border-t-gold">
+          <div class="font-mono text-[10px] text-gold">CREATIVE / ACCESS BOUNDARY</div>
+          <h3 class="mt-1.5 text-lg font-extrabold text-white">The 420 Wall · PG-13</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">The 420 Wall marks a PG-13 creative boundary between family-facing material and heavier mature stories. It is not the Steam Adult game, not a blanket permission for mature content, and not an official platform or regulatory rating.</p>
+        </article>
+        <article class="glass rounded-2xl p-5 border-t-2 border-t-purple-400">
+          <div class="font-mono text-[10px] text-purple-300">MATURE STORY / DIALOGUE LANE</div>
+          <h3 class="mt-1.5 text-lg font-extrabold text-white">High Calvary</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">A dedicated adult creative lane for its hemp-colony world, living King Arthur, grown-up humor, and mature dialogue. Its adult lines stay with the works assigned to this lane; they do not leak into the Normal game or the 420 Wall.</p>
+        </article>
+        <article class="glass rounded-2xl p-5 border-t-2 border-t-stellar">
+          <div class="font-mono text-[10px] text-stellar">SEPARATE GAME · STEAM</div>
+          <h3 class="mt-1.5 text-lg font-extrabold text-white">Adult Game for Steam</h3>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">Owner-stated direction · 30 November 2026: a separate adult-audience game for Steam, planned as a follow-on after the Normal game is finished. It will reuse the assists developed for the Normal game. Unity is the likely engine, not a locked decision. Its exact relationship to High Calvary has not been specified here.</p>
+        </article>
+      </div>
+      <p class="mb-6 text-xs leading-relaxed text-slate-400">These are distinct audience and production lanes, not a single rating ladder. Mature dialogue is assigned by project; it does not change casting, wardrobe, or visual-reference rules. The Steam Adult game is a separate game project, not the Normal game with adult dialogue switched on.</p>
+      <div class="glass rounded-2xl p-6">
+        <div class="font-mono text-xs text-gold uppercase tracking-wider mb-4">Visual &amp; Art Direction Rules</div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+          <div class="rounded-xl bg-void/70 border border-slate-800 p-4">
+            <div class="font-bold text-white">Adults-Only Casting</div>
+            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">No minors, age-ambiguous, childlike, or infantilized human/humanoid depictions anywhere in the visual pipeline. Characters must read unmistakably adult. The owner-selected reference governs identity, mature facial structure, adult proportions, and any specified scale.</p>
+          </div>
+          <div class="rounded-xl bg-void/70 border border-slate-800 p-4">
+            <div class="font-bold text-white">Editorial ≠ Wardrobe</div>
+            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">Magazine/editorial references guide composition, lighting, framing, and polish only. They do not authorize unrequested latex, lingerie, fetish styling, sexualized poses, or wardrobe changes.</p>
+          </div>
+          <div class="rounded-xl bg-void/70 border border-slate-800 p-4">
+            <div class="font-bold text-white">GERTECH Material System</div>
+            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">Color communicates what something is; shape communicates what it does. Crystal, porcelain, silk-glass treatments, gold lattice, and articulated mechanics carry the visual language. Never rely on red alone to communicate a state or value.</p>
+          </div>
+          <div class="rounded-xl bg-void/70 border border-slate-800 p-4">
+            <div class="font-bold text-white">Clean Image Output</div>
+            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">Place first, items second, persons third. Preserve the exact approved reference and identity. Brand the object, not the picture; image-only renders contain no accidental AI pseudo-text.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Follow & Social Hub -->
+    <section id="social" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="font-mono text-xs text-gold uppercase tracking-widest">06 // Follow the Build</div>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">Official Channels &amp; Links</h2>
+          <p class="mt-2 text-sm text-slate-400 max-w-2xl">
+            Every platform where Ryan Luzader (Isekai Ryan) shares clips, dev logs, and world drops. Pending links can be filled in directly via the link editor below.
+          </p>
+        </div>
+        <button id="social-config-btn" type="button" class="px-4 py-2.5 rounded-xl bg-panelAlt border border-gold/40 text-gold font-mono text-xs font-bold hover:bg-gold hover:text-void transition self-start md:self-auto">
+          + Preview Social Links on This Device
+        </button>
+      </div>
+
+      <div id="social-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <p class="mt-4 text-xs leading-relaxed text-slate-500">The link editor stores a local preview in the visitor's browser. To change the public defaults for everyone, update this page's source.</p>
+
+      <div class="mt-10 border-t border-slate-800 pt-6">
+        <div class="font-mono text-xs uppercase tracking-widest text-gold">Source &amp; Project Records</div>
+        <p class="mt-2 text-sm text-slate-400">This hub is a public orientation page, not the authoritative implementation record. Use the linked source documents for current scope, design, and verification status.</p>
+        <div class="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-sm">
+          <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="text-goldSoft hover:text-white underline underline-offset-4">Project Index</a>
+          <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md" target="_blank" rel="noopener noreferrer" class="text-goldSoft hover:text-white underline underline-offset-4">Project Compass</a>
+          <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/GAME_STANDARDS.md" target="_blank" rel="noopener noreferrer" class="text-goldSoft hover:text-white underline underline-offset-4">Universal Game Standards</a>
+          <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/game/GODOT_CURRENT_BUILD_HANDOFF.md" target="_blank" rel="noopener noreferrer" class="text-goldSoft hover:text-white underline underline-offset-4">Current Godot Handoff</a>
+          <a href="https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md" target="_blank" rel="noopener noreferrer" class="text-goldSoft hover:text-white underline underline-offset-4">Art Direction</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-panel/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div>
+        <strong class="text-slate-200">TO WORLD / GERTECH</strong> · Created by Ryan Luzader (Isekai Ryan)
+      </div>
+      <div class="flex items-center gap-4 font-mono">
+        <a href="https://github.com/IsekaiSensei/to-world-open-crew" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition">GitHub Open Crew ↗</a>
+        <button id="footer-config-btn" type="button" class="hover:text-gold transition">Configure Links</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page Social Link Configurator Modal -->
+  <div id="links-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass rounded-2xl max-w-lg w-full p-6 border border-slate-700 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+        <div>
+          <h3 class="text-lg font-extrabold text-white">Fill In Your Social Links</h3>
+          <p class="text-xs text-slate-400 mt-0.5">Preview profile URLs in this browser. This editor saves locally and does not publish changes for other visitors.</p>
+        </div>
+        <button id="close-modal-btn" type="button" aria-label="Close modal" class="w-8 h-8 rounded-lg bg-slate-800 text-slate-300 hover:text-white grid place-items-center">✕</button>
+      </div>
+
+      <form id="links-form" class="mt-5 space-y-3.5">
+        <div>
+          <label for="input-tiktok" class="block font-mono text-xs text-slate-300 mb-1">TikTok URL</label>
+          <input id="input-tiktok" type="url" placeholder="https://www.tiktok.com/@yourhandle" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label for="input-youtube1" class="block font-mono text-xs text-slate-300 mb-1">YouTube Channel 1 (Primary)</label>
+          <input id="input-youtube1" type="url" placeholder="https://www.youtube.com/@channel1" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label for="input-youtube2" class="block font-mono text-xs text-slate-300 mb-1">YouTube Channel 2 (Optional)</label>
+          <input id="input-youtube2" type="url" placeholder="https://www.youtube.com/@channel2" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label for="input-instagram" class="block font-mono text-xs text-slate-300 mb-1">Instagram URL</label>
+          <input id="input-instagram" type="url" placeholder="https://www.instagram.com/yourhandle" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label for="input-x" class="block font-mono text-xs text-slate-300 mb-1">X (Twitter) URL</label>
+          <input id="input-x" type="url" placeholder="https://x.com/yourhandle" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+        <div>
+          <label for="input-facebook" class="block font-mono text-xs text-slate-300 mb-1">Facebook URL</label>
+          <input id="input-facebook" type="url" placeholder="https://www.facebook.com/yourpage" class="w-full px-3 py-2 rounded-lg bg-void border border-slate-700 text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+
+        <div class="pt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-800">
+          <button id="copy-config-btn" type="button" class="px-3.5 py-2 rounded-lg bg-slate-800 text-slate-200 font-mono text-xs hover:bg-slate-700">Copy Links JSON</button>
+          <div class="flex gap-2">
+            <button id="cancel-modal-btn" type="button" class="px-4 py-2 rounded-lg border border-slate-700 text-slate-300 text-xs font-semibold hover:text-white">Cancel</button>
+            <button type="submit" class="px-4 py-2 rounded-lg bg-gold text-void text-xs font-bold hover:bg-goldSoft">Apply Locally</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-panelAlt border border-gold/50 text-white text-xs font-mono shadow-xl"></div>
+
+  <script>
+    // ---------- Data: Distilled Canon ----------
+    const CANON_PILLARS = [
+      {
+        id: 'fairy',
+        tag: 'PILLAR 01',
+        title: 'The Fairy Is the Connection',
+        subtitle: 'Intent ↔ Interface ↔ World',
+        summary: 'The Fairy can serve as a cursor and interface between player intention and the shared world. It can also be a companion and a living character. Interface function does not erase character agency, and a different visual manifestation does not automatically create a different identity.',
+        bullets: [
+          'The Fairy is more than a mascot or menu decoration.',
+          'Preserve the approved Fairy / World Book pairing where that pocket-world relationship is used.',
+          'Different points of view can act on the same world without creating separate world seeds.'
+        ]
+      },
+      {
+        id: 'engine',
+        tag: 'PILLAR 02',
+        title: 'One World, Multiple Engines',
+        subtitle: 'Portable Design · Separate Implementations',
+        summary: 'The long-range design keeps world content and history portable while engines provide their own presentation and interaction. The current documented Godot workshop is the source baseline; the Unity work is a parallel C# comparison. Cross-engine parity, shared runtime, and complete replay are not established by those source trees alone.',
+        bullets: [
+          'An engine change must not silently create a disconnected world.',
+          'Do not claim that Godot and Unity share working saves, inventory, or runtime until tested.',
+          'Blender and other tools support production; they are not all game engines.'
+        ]
+      },
+      {
+        id: 'seed',
+        tag: 'PILLAR 03',
+        title: 'Images as World-Seed References',
+        subtitle: 'Source Image → Interpreted Design',
+        summary: 'A supplied image, artwork, or screenshot can provide source material for a designed world state. Preserve the original and separate visible evidence from inference. A picture alone does not automatically reveal every hidden surface, dimension, prior state, or executable behavior.',
+        bullets: [
+          'Keep source pixels and owner corrections ahead of guessed labels or substitutions.',
+          'Track provenance: owner-stated, owner-supplied, approved, proposed, inferred, and unverified.',
+          'Keep object, scene, and full-world claims distinct.'
+        ]
+      },
+      {
+        id: 'origami',
+        tag: 'PILLAR 04',
+        title: 'Modular Geometry & Construction',
+        subtitle: 'Vertex → Line → Face → Mesh',
+        summary: 'Geometric modules provide a reusable construction vocabulary for vertices, edges, faces, symmetry, connectivity, and growth. Atomic transfer is a design requirement for safe state changes, not a blanket claim that every proposed fold or transfer has been implemented and tested.',
+        bullets: [
+          'Keep geometry, identity, function, and decoration distinct.',
+          'A visible lattice or gold bond is not proof of a verified port, load path, or working connection.',
+          'A reference or render is not automatically a fabrication-ready mesh, rig, or collider.'
+        ]
+      },
+      {
+        id: 'ether',
+        tag: 'PILLAR 05',
+        title: 'Supply Chain, Matter & Ether',
+        subtitle: 'Story Logic + Verifiable Work',
+        summary: 'The Ether Current, mycelium, and the Gold Crab Vault belong to the fictional worldbuilding vocabulary. Manufacturing and logistics still need understandable materials, processes, power, storage, transport, and receipts. Actual crashes, lag, failed saves, and performance problems remain engineering issues to diagnose; they are not automatically in-world Ether events.',
+        bullets: [
+          'Story explanations never replace technical diagnosis.',
+          'Shared inventory and persistence are standards targets; current integration must be checked in the build record.',
+          'A resource description does not fabricate a part without a process and a valid supply path.'
+        ]
+      },
+      {
+        id: 'rules',
+        tag: 'PILLAR 06',
+        title: 'Four Governance Layers',
+        subtitle: 'Orbital · Gate · Workshop · WorldSeed',
+        summary: 'Each governance layer owns its own mechanism: orbital transport follows orbital mechanics; Gate transport uses the separate GERTECH pocket-connection system; the Workshop handles processing and fabrication; WorldSeed holds persistent spatial structure, entities, topology, and save history. Connections between layers do not make their mechanisms interchangeable.',
+        bullets: [
+          'The four governance layers are not the four engagement lenses: Fantasy, Science, Manufacturing, and Virtual.',
+          'Orbital movement and Gate travel remain distinct transport systems.',
+          'Use DESIGN ONLY, ACTIVE BUILD, HISTORICAL PROTOTYPE, and UNRESOLVED accurately.'
+        ]
+      }
+    ];
+    // ---------- Data: Crew, Anchors & NPCs ----------
+    const CREW_DATA = {
+      players: [
+        { badge: 'EXAMPLE VIEW 01', name: 'STORYBOOK VIEW', role: 'Knight / Choco-Boat Lens', desc: 'A storybook presentation of the same world coordinates. This is an illustrative lens, not a named player or identity assignment.', accent: 'text-gold' },
+        { badge: 'EXAMPLE VIEW 02', name: 'MYTHIC HISTORY', role: 'Fairy / Ancient-Lore Lens', desc: 'A mythic and historical presentation of the same world. It does not create a separate world seed or publish a real participant mapping.', accent: 'text-ether' },
+        { badge: 'EXAMPLE VIEW 03', name: 'HARD-SCIENCE FUTURE', role: 'Engineering Lens', desc: 'A technical presentation emphasizing orbital logistics, modular machines, and industrial construction.', accent: 'text-stellar' },
+        { badge: 'EXAMPLE VIEW 04', name: 'HEAVY WORKSHOP', role: 'Defense / Hauling Lens', desc: 'A heavy-machine presentation emphasizing protection, workshop logistics, and material transport.', accent: 'text-amber-300' },
+        { badge: 'PROPOSED SYNTHESIS', name: 'THE 5TH ANGLE', role: 'Evidence + Cinema View', desc: 'A proposed synthesis of viewpoints and recorded events. It must distinguish verified world state, causal interpretation, and cinematic dramatization; it is not a claim that a compiler is implemented.', accent: 'text-purple-300' }
+      ],
+      anchors: [
+        { badge: 'ANCHOR 01', name: 'DOG', role: 'Assemble', desc: 'The robotic builder (XPL-4L). Places modules, connects systems, and assembles structures from available parts.', accent: 'text-gold' },
+        { badge: 'ANCHOR 02', name: 'RAT', role: 'Recover', desc: 'Salvage and recovery specialist. Finds, retrieves, and returns usable material to the appropriate workstream.', accent: 'text-ether' },
+        { badge: 'ANCHOR 03', name: 'OX', role: 'Deploy Workshop', desc: 'Hauls the mobile workshop to the worksite, stops to operate it, and handles heavy forge and fabrication work.', accent: 'text-stellar' },
+        { badge: 'ANCHOR 04', name: 'HORSE', role: 'Courier', desc: 'Fast physical transport connecting outposts, gates, and supply depots across the map.', accent: 'text-amber-300' }
+      ],
+      npcs: [
+        { badge: 'LOGIC NPC', name: 'ALAN TURING (ANDROID)', role: 'Computation & State', desc: 'An android maker-lab NPC who believes he is Alan Turing—obsessed with state machines, tapes, and whether a machine can prove its own work.', accent: 'text-stellar' },
+        { badge: 'LOGIC NPC', name: 'GEORGE BOOLE (ANDROID)', role: 'Boolean & SAT Reasoning', desc: 'An android NPC who believes he is George Boole—constantly framing puzzles around truth tables and SAT satisfiability.', accent: 'text-ether' },
+        { badge: 'CIRCUIT TRIO', name: 'VOLT, OHM & AMP', role: 'Power Path Crew', desc: 'Three inseparable lab friends representing voltage, resistance, and current—keeping fuses, gates, and maker benches alive.', accent: 'text-gold' }
+      ]
+    };
+
+    // ---------- Data: TO DOG Psyche 16 (13 Chapters) ----------
+    const PSYCHE_CHAPTERS = [
+      { num: '01', title: 'Landing / Metal to the Horizon', beat: 'Robot DOG (XPL-4L) touches down on asteroid Psyche 16—an entire world of exposed planetary-core metal stretching to the horizon.' },
+      { num: '02', title: "The Orders / A Society's Cave", beat: 'DOG receives society construction orders: turn raw metallic terrain into the last-stage cave using a massive architectural drawing.' },
+      { num: '03', title: 'The First Anchor / Hold Before Reach', beat: 'Before expanding outward, DOG establishes physical ground anchors so every future build has a verified foundation.' },
+      { num: '04', title: 'The Power Path / The Fuse Still Matters', beat: 'Power cannot be hand-waved; DOG wires the first bench-to-door circuit where every fuse and junction carries real load.' },
+      { num: '05', title: 'Assay / Metal Is Not One Material', beat: 'Using Paper (Inspect), DOG discovers Psyche 16 contains distinct alloys—each requiring different heat and tooling.' },
+      { num: '06', title: 'The Furnace / OX Brings the Workshop', beat: 'OX hauls the mobile workshop to the site and stops to operate the heavy forge and thermal equipment.' },
+      { num: '07', title: 'The First Cave / Make an Interior', beat: 'From raw rock and alloy ribs, DOG carves the first enclosed interior—turning open vacuum into a shelter.' },
+      { num: '08', title: 'The Recovery Line / DOG, RAT, OX', beat: 'RAT joins the loop, recovering cut scrap and feeding it back to OX and DOG so zero material goes to waste.' },
+      { num: '09', title: 'Flow / Heat Must Go Somewhere', beat: 'Thermal physics kicks in: smelting inside a sealed cave demands controlled exhaust channels and heat sinks.' },
+      { num: '10', title: 'The Large Drawing / Build for Who Comes Next', beat: 'DOG compares the working cave against the full society blueprint—scaling the interior for future arrivals, not just one robot.' },
+      { num: '11', title: 'The Test / The Builder Must Come Back', beat: 'The Laika Rule in action: safety and return protocols are tested before any crew is cleared to inhabit the cave.' },
+      { num: '12', title: 'Light Inside the Metal / A Place for a Society', beat: 'Interior lighting activates across the forged ribs—proving a cold metal asteroid can hold a living community.' },
+      { num: '13', title: 'The Next Order / The Cave Is a Promise', beat: 'With the first cave stabilized, DOG logs the state and prepares for the next order in the TO WORLD chain.' }
+    ];
+
+    // ---------- Data: Social Links (Public repository + optional local previews) ----------
+    const DEFAULT_SOCIALS = {
+      tiktok: '',
+      youtube1: '',
+      youtube2: '',
+      instagram: '',
+      x: '',
+      facebook: ''
+    };
+
+    const SOCIAL_META = [
+      { key: 'tiktok', name: 'TikTok', role: 'Short-form AI & 9:16 Prototype Drops', badge: 'VIDEO SHORTS', color: 'border-pink-500/30' },
+      { key: 'youtube1', name: 'YouTube (Primary)', role: 'Full Dev Logs, Lore Films & Series Episodes', badge: 'LONG-FORM', color: 'border-red-500/30' },
+      { key: 'youtube2', name: 'YouTube (Secondary)', role: 'Archive Clips, Experiments & Extra Channels', badge: 'EXTRA CHANNEL', color: 'border-red-400/20' },
+      { key: 'instagram', name: 'Instagram', role: 'Visual Canon Sheets, Stills & Reels', badge: 'VISUAL GALLERY', color: 'border-fuchsia-500/30' },
+      { key: 'x', name: 'X (Twitter)', role: 'Live Build Updates & Creator Notes', badge: 'REAL-TIME FEED', color: 'border-sky-400/30' },
+      { key: 'facebook', name: 'Facebook', role: 'Community Threads & Project Discussions', badge: 'COMMUNITY', color: 'border-blue-500/30' }
+    ];
+
+    let state = {
+      canonId: 'fairy',
+      crewTab: 'players',
+      protoTab: 'gummy',
+      chapterIdx: 0,
+      bench: new Set(['1,2', '2,1', '2,2', '2,3', '3,2']),
+      socials: { ...DEFAULT_SOCIALS }
+    };
+
+    try {
+      const saved = localStorage.getItem('to_world_socials_v1');
+      if (saved) {
+        state.socials = { ...DEFAULT_SOCIALS, ...JSON.parse(saved) };
+      }
+    } catch (_) {}
+
+    // ---------- Toast Helper ----------
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    // ---------- Render: Canon Explorer ----------
+    function renderCanon() {
+      const tabsEl = document.getElementById('canon-tabs');
+      const detailEl = document.getElementById('canon-detail');
+      const active = CANON_PILLARS.find(p => p.id === state.canonId) || CANON_PILLARS[0];
+
+      tabsEl.innerHTML = CANON_PILLARS.map(p => {
+        const isActive = p.id === active.id;
+        return `
+          <button type="button" data-canon-id="${p.id}" class="canon-btn text-left p-4 rounded-xl transition ${isActive ? 'bg-panelAlt border border-gold gold-ring' : 'glass hover:border-slate-600'}">
+            <div class="font-mono text-[10px] ${isActive ? 'text-gold' : 'text-slate-400'}">${p.tag}</div>
+            <div class="mt-0.5 font-bold text-sm ${isActive ? 'text-white' : 'text-slate-200'}">${p.title}</div>
+          </button>
+        `;
+      }).join('');
+
+      detailEl.innerHTML = `
+        <div>
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-gold/10 border border-gold/30 font-mono text-[11px] text-gold">${active.tag} · ${active.subtitle}</div>
+          <h3 class="mt-4 text-2xl sm:text-3xl font-extrabold text-white">${active.title}</h3>
+          <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed">${active.summary}</p>
+          <ul class="mt-6 space-y-2.5">
+            ${active.bullets.map(b => `
+              <li class="flex items-start gap-2.5 text-sm text-slate-200">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-ether shrink-0"></span>
+                <span>${b}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
+          <span>Source: project records linked from the public repository</span>
+          <span class="text-gold">DESIGN SUMMARY</span>
+        </div>
+      `;
+
+      tabsEl.querySelectorAll('.canon-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.canonId = btn.dataset.canonId;
+          renderCanon();
+        });
+      });
+    }
+
+    // ---------- Render: Crew & Anchors ----------
+    function renderCrew() {
+      const grid = document.getElementById('crew-grid');
+      const items = CREW_DATA[state.crewTab] || CREW_DATA.players;
+
+      document.querySelectorAll('.crew-tab-btn').forEach(btn => {
+        const active = btn.dataset.crewTab === state.crewTab;
+        btn.className = `crew-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition ${active ? 'tab-active' : 'text-slate-300 hover:text-white'}`;
+      });
+
+      grid.innerHTML = items.map(item => `
+        <article class="glass rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="font-mono text-[10px] text-slate-400">${item.badge}</div>
+            <h3 class="mt-1.5 text-lg font-extrabold text-white">${item.name}</h3>
+            <div class="font-mono text-xs ${item.accent} mt-0.5">${item.role}</div>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ---------- Render: Gummy Bond Lab ----------
+    function renderBench() {
+      const grid = document.getElementById('maker-bench');
+      const modulesCountEl = document.getElementById('bench-modules-count');
+      const bondsCountEl = document.getElementById('bench-bonds-count');
+      const statusEl = document.getElementById('bench-status');
+
+      let bonds = 0;
+      const bondedCells = new Set();
+      state.bench.forEach(key => {
+        const [r, c] = key.split(',').map(Number);
+        const right = `${r},${c + 1}`;
+        const down = `${r + 1},${c}`;
+        if (state.bench.has(right)) {
+          bonds++;
+          bondedCells.add(key);
+          bondedCells.add(right);
+        }
+        if (state.bench.has(down)) {
+          bonds++;
+          bondedCells.add(key);
+          bondedCells.add(down);
+        }
+      });
+
+      modulesCountEl.textContent = String(state.bench.size);
+      bondsCountEl.textContent = String(bonds);
+      if (state.bench.size === 0) {
+        statusEl.textContent = 'Bench empty — tap cells to place crystal blocks.';
+      } else if (bonds >= 4) {
+        statusEl.textContent = `Grid connected: ${bonds} side-adjacency links across ${state.bench.size} modules.`;
+      } else {
+        statusEl.textContent = 'Place adjacent modules horizontally or vertically to mark side-adjacency links.';
+      }
+
+      const palette = [
+        'from-purple-500/80 to-indigo-700/90',
+        'from-teal-400/80 to-cyan-700/90',
+        'from-sky-400/80 to-blue-700/90',
+        'from-fuchsia-500/80 to-purple-800/90'
+      ];
+
+      let html = '';
+      for (let r = 0; r < 5; r++) {
+        for (let c = 0; c < 5; c++) {
+          const key = `${r},${c}`;
+          const filled = state.bench.has(key);
+          const bonded = bondedCells.has(key);
+          const colorClass = palette[(r * 5 + c) % palette.length];
+          html += `
+            <button type="button" data-cell="${key}" aria-label="Bench cell ${r + 1}, ${c + 1}" class="bench-cell rounded-xl transition duration-150 flex items-center justify-center font-mono text-[10px] ${
+              filled
+                ? `bg-gradient-to-br ${colorClass} text-white font-bold ${bonded ? 'border-2 border-gold bond-glow' : 'border border-white/25'}`
+                : 'bg-panel border border-slate-800 hover:border-slate-600 text-slate-600'
+            }">
+              ${filled ? (bonded ? 'GOLD' : 'MOD') : '+'}
+            </button>
+          `;
+        }
+      }
+      grid.innerHTML = html;
+
+      grid.querySelectorAll('.bench-cell').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const k = btn.dataset.cell;
+          if (state.bench.has(k)) state.bench.delete(k);
+          else state.bench.add(k);
+          renderBench();
+        });
+      });
+    }
+
+    // ---------- Render: Psyche 16 Chapter Reader ----------
+    function renderPsyche() {
+      const listEl = document.getElementById('chapter-list');
+      const viewEl = document.getElementById('chapter-viewer');
+      const ch = PSYCHE_CHAPTERS[state.chapterIdx];
+
+      listEl.innerHTML = PSYCHE_CHAPTERS.map((item, idx) => {
+        const active = idx === state.chapterIdx;
+        return `
+          <button type="button" data-ch-idx="${idx}" class="ch-btn text-left px-3 py-2.5 rounded-lg text-xs transition flex items-center gap-2.5 ${active ? 'bg-gold text-void font-bold' : 'bg-void/60 border border-slate-800 text-slate-300 hover:border-gold/50'}">
+            <span class="font-mono text-[11px] opacity-80">${item.num}</span>
+            <span class="truncate">${item.title}</span>
+          </button>
+        `;
+      }).join('');
+
+      const progressPct = Math.round(((state.chapterIdx + 1) / PSYCHE_CHAPTERS.length) * 100);
+      viewEl.innerHTML = `
+        <div>
+          <div class="flex items-center justify-between text-xs font-mono text-slate-400">
+            <span>CHAPTER ${ch.num} OF 13</span>
+            <span class="text-gold">READER POSITION ${progressPct}%</span>
+          </div>
+          <div class="mt-2 h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+            <div class="h-full bg-gradient-to-r from-gold to-ether transition-all duration-300" style="width:${progressPct}%"></div>
+          </div>
+
+          <!-- Minimal Vector Schematic -->
+          <div class="mt-5 rounded-xl bg-panel border border-slate-800 p-4 flex items-center justify-center">
+            <svg viewBox="0 0 360 110" class="w-full max-w-sm h-24" role="img" aria-label="Psyche 16 cave schematic">
+              <defs>
+                <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#334155" />
+                  <stop offset="100%" stop-color="#0f172a" />
+                </linearGradient>
+              </defs>
+              <rect x="8" y="10" width="344" height="90" rx="10" fill="url(#metalGrad)" stroke="#1e293b" />
+              <path d="M 24 84 Q 180 ${62 - state.chapterIdx * 2} 336 84" fill="none" stroke="#e8b04b" stroke-width="2" stroke-dasharray="4 4" />
+              <circle cx="${50 + state.chapterIdx * 21}" cy="64" r="9" fill="#e8b04b" />
+              <text x="${50 + state.chapterIdx * 21}" y="46" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="JetBrains Mono">DOG</text>
+              <rect x="286" y="48" width="44" height="28" rx="4" fill="#1e293b" stroke="#2dd4bf" stroke-width="1.5" />
+              <text x="308" y="65" text-anchor="middle" fill="#2dd4bf" font-size="8" font-family="JetBrains Mono">CAVE</text>
+            </svg>
+          </div>
+
+          <h4 class="mt-5 text-xl font-extrabold text-white">${ch.title}</h4>
+          <p class="mt-3 text-sm text-slate-300 leading-relaxed">${ch.beat}</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-slate-400">
+          <span>Roles: DOG (Assemble) · RAT (Recover) · OX (Furnace)</span>
+          <span class="text-amber-300">Verbs: Rock · Paper · Scissors · Void</span>
+        </div>
+      `;
+
+      listEl.querySelectorAll('.ch-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.chapterIdx = Number(btn.dataset.chIdx);
+          renderPsyche();
+        });
+      });
+    }
+
+    // ---------- Render: Social Cards ----------
+    function renderSocials() {
+      const grid = document.getElementById('social-grid');
+
+      const githubCard = `
+        <a href="https://github.com/IsekaiSensei/to-world-open-crew" target="_blank" rel="noopener noreferrer" class="glass rounded-2xl p-5 border border-stellar/40 hover:border-stellar transition flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-stellar/15 text-stellar">PUBLIC REPOSITORY</span>
+              <span class="text-slate-400 group-hover:text-white transition">↗</span>
+            </div>
+            <h3 class="mt-3 text-lg font-extrabold text-white">GitHub — TO WORLD Open Crew</h3>
+            <p class="mt-1 text-xs text-slate-400">Public source, project standards, design references, and current build records.</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-800 font-mono text-[11px] text-stellar truncate">github.com/IsekaiSensei/to-world-open-crew</div>
+        </a>
+      `;
+
+      const otherCards = SOCIAL_META.map(item => {
+        const url = (state.socials[item.key] || '').trim();
+        if (url && /^https?:\/\//i.test(url)) {
+          const cleanLabel = url.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
+          return `
+            <a href="${url}" target="_blank" rel="noopener noreferrer" class="glass rounded-2xl p-5 border ${item.color} hover:border-gold transition flex flex-col justify-between group">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-ether/15 text-ether">CONNECTED · ${item.badge}</span>
+                  <span class="text-slate-400 group-hover:text-gold transition">↗</span>
+                </div>
+                <h3 class="mt-3 text-lg font-extrabold text-white">${item.name}</h3>
+                <p class="mt-1 text-xs text-slate-400">${item.role}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-800 font-mono text-[11px] text-goldSoft truncate">${cleanLabel}</div>
+            </a>
+          `;
+        }
+        return `
+          <button type="button" data-open-social="${item.key}" class="social-slot-btn text-left glass rounded-2xl p-5 border border-dashed border-slate-700 hover:border-gold transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-[10px] px-2 py-0.5 rounded bg-amber-500/15 text-amber-300">LINK PENDING · ${item.badge}</span>
+                <span class="font-mono text-xs text-slate-400">+ Add</span>
+              </div>
+              <h3 class="mt-3 text-lg font-extrabold text-white">${item.name}</h3>
+              <p class="mt-1 text-xs text-slate-400">${item.role}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-800/80 font-mono text-[11px] text-slate-500">Click to paste your ${item.name} URL</div>
+          </button>
+        `;
+      }).join('');
+
+      grid.innerHTML = githubCard + otherCards;
+
+      grid.querySelectorAll('.social-slot-btn').forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn.dataset.openSocial));
+      });
+    }
+
+    // ---------- Modal Logic ----------
+    function openModal(focusKey) {
+      document.getElementById('input-tiktok').value = state.socials.tiktok || '';
+      document.getElementById('input-youtube1').value = state.socials.youtube1 || '';
+      document.getElementById('input-youtube2').value = state.socials.youtube2 || '';
+      document.getElementById('input-instagram').value = state.socials.instagram || '';
+      document.getElementById('input-x').value = state.socials.x || '';
+      document.getElementById('input-facebook').value = state.socials.facebook || '';
+      document.getElementById('links-modal').classList.remove('hidden');
+      if (focusKey) {
+        const target = document.getElementById('input-' + focusKey);
+        if (target) setTimeout(() => target.focus(), 50);
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('links-modal').classList.add('hidden');
+    }
+
+    // ---------- Torus Background Animation ----------
+    function startTorusCanvas() {
+      const canvas = document.getElementById('torus-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0;
+
+      function resize() {
+        const rect = canvas.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = rect.width;
+        h = rect.height;
+        canvas.width = Math.max(1, Math.floor(w * dpr));
+        canvas.height = Math.max(1, Math.floor(h * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      let t = 0;
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const cx = w * 0.78;
+        const cy = h * 0.5;
+        const R = Math.min(w, h) * 0.28;
+        const r = R * 0.42;
+
+        ctx.lineWidth = 1;
+        for (let i = 0; i < 20; i++) {
+          const u = (i / 20) * Math.PI * 2 + t * 0.35;
+          ctx.beginPath();
+          for (let j = 0; j <= 32; j++) {
+            const v = (j / 32) * Math.PI * 2;
+            const x3 = (R + r * Math.cos(v)) * Math.cos(u);
+            const y3 = (R + r * Math.cos(v)) * Math.sin(u) * 0.55 - r * Math.sin(v) * 0.75;
+            const px = cx + x3;
+            const py = cy + y3;
+            if (j === 0) ctx.moveTo(px, py);
+            else ctx.lineTo(px, py);
+          }
+          ctx.strokeStyle = i % 2 === 0 ? 'rgba(232, 176, 75, 0.22)' : 'rgba(45, 212, 191, 0.16)';
+          ctx.stroke();
+        }
+        t += 0.008;
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    }
+
+    // ---------- Event Wiring ----------
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCanon();
+      renderCrew();
+      renderBench();
+      renderPsyche();
+      renderSocials();
+      startTorusCanvas();
+
+      // Mobile menu
