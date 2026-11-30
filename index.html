@@ -998,3 +998,119 @@ STORY DRAFT · PUBLIC RELEASE PENDING OWNER SIGN-OFF
       startTorusCanvas();
 
       // Mobile menu
+      const mobileMenu = document.getElementById('mobile-menu');
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Crew tabs
+      document.querySelectorAll('.crew-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.crewTab = btn.dataset.crewTab;
+          renderCrew();
+        });
+      });
+
+      // Prototype tabs
+      document.querySelectorAll('.proto-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.protoTab = btn.dataset.protoTab;
+          document.querySelectorAll('.proto-tab-btn').forEach(b => {
+            b.className = `proto-tab-btn px-3.5 py-2 rounded-lg text-xs font-mono transition ${b.dataset.protoTab === state.protoTab ? 'tab-active' : 'text-slate-300 hover:text-white'}`;
+          });
+          document.getElementById('proto-gummy').classList.toggle('hidden', state.protoTab !== 'gummy');
+          document.getElementById('proto-psyche').classList.toggle('hidden', state.protoTab !== 'psyche');
+        });
+      });
+
+      // Bench controls
+      document.getElementById('bench-preset-btn').addEventListener('click', () => {
+        state.bench = new Set(['0,2', '1,1', '1,2', '1,3', '2,2', '3,1', '3,2', '3,3', '4,2']);
+        renderBench();
+        showToast('Loaded demo pattern.');
+      });
+      document.getElementById('bench-clear-btn').addEventListener('click', () => {
+        state.bench = new Set();
+        renderBench();
+      });
+
+      // Psyche chapter prev/next
+      document.getElementById('ch-prev-btn').addEventListener('click', () => {
+        state.chapterIdx = (state.chapterIdx - 1 + PSYCHE_CHAPTERS.length) % PSYCHE_CHAPTERS.length;
+        renderPsyche();
+      });
+      document.getElementById('ch-next-btn').addEventListener('click', () => {
+        state.chapterIdx = (state.chapterIdx + 1) % PSYCHE_CHAPTERS.length;
+        renderPsyche();
+      });
+
+      // Modal triggers
+      document.getElementById('open-links-btn').addEventListener('click', () => openModal());
+      document.getElementById('mobile-edit-links-btn').addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        openModal();
+      });
+      document.getElementById('social-config-btn').addEventListener('click', () => openModal());
+      document.getElementById('footer-config-btn').addEventListener('click', () => openModal());
+      document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+      document.getElementById('cancel-modal-btn').addEventListener('click', closeModal);
+
+      // Save links form
+      document.getElementById('links-form').addEventListener('submit', e => {
+        e.preventDefault();
+        state.socials = {
+          tiktok: document.getElementById('input-tiktok').value.trim(),
+          youtube1: document.getElementById('input-youtube1').value.trim(),
+          youtube2: document.getElementById('input-youtube2').value.trim(),
+          instagram: document.getElementById('input-instagram').value.trim(),
+          x: document.getElementById('input-x').value.trim(),
+          facebook: document.getElementById('input-facebook').value.trim()
+        };
+        try {
+          localStorage.setItem('to_world_socials_v1', JSON.stringify(state.socials));
+        } catch (_) {}
+        renderSocials();
+        closeModal();
+        showToast('Local preview updated in this browser only.');
+      });
+
+      // Copy config JSON
+      document.getElementById('copy-config-btn').addEventListener('click', () => {
+        const payload = JSON.stringify({
+          tiktok: document.getElementById('input-tiktok').value.trim(),
+          youtube1: document.getElementById('input-youtube1').value.trim(),
+          youtube2: document.getElementById('input-youtube2').value.trim(),
+          instagram: document.getElementById('input-instagram').value.trim(),
+          x: document.getElementById('input-x').value.trim(),
+          facebook: document.getElementById('input-facebook').value.trim()
+        }, null, 2);
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(payload).then(() => showToast('Copied social links JSON.')).catch(() => fallbackCopy(payload));
+        } else {
+          fallbackCopy(payload);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('Copied social links JSON.');
+        } catch (_) {
+          showToast('Copy unavailable in this browser.');
+        }
+        document.body.removeChild(ta);
+      }
+    });
+  </script>
+</body>
+</html>
