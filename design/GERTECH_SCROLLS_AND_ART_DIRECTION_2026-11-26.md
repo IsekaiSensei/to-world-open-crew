@@ -43,6 +43,8 @@ Track the practical state of each asset: reference found, pixels inspected, Scro
 
 
 ## 7. Shared voxel world — cross-platform spatial language
+
+**Spawner/Leyline mapping status: Design direction — not yet implemented in WorldSeed.**
 Voxels are the shared spatial language for the cross-platform WorldSeed. TO FAIRY Spawners and Leylines belong to that shared voxel world and are encountered, seen and interacted with through the POV / third-person presentation system.
 
 The distinction for every art, design and engineering team:
@@ -51,6 +53,8 @@ The distinction for every art, design and engineering team:
 - **Spawner / Leyline:** recognizable world infrastructure with its own identity, extent, connections, state and behavior. It may occupy or influence many voxels; do not reduce an entire Spawner or Leyline to one cell.
 - **POV / third-person system:** a presentation and interaction perspective over the shared seed. It renders and exposes the same underlying spatial facts; it does not define a separate world.
 - **Platform renderers:** may differ in camera, visual style, resolution, controls and interaction details while remaining aligned to the same shared spatial facts and persistent state.
+
+**SVO proposal status: Design direction — not yet implemented in WorldSeed.**
 
 **Spatial hierarchy and implementation distinction:** Sparse Voxel Octrees (SVOs) are a candidate data structure for organizing sparse voxel space hierarchically, supporting spatial queries and different levels of detail. An SVO is not the WorldSeed itself, not the construction Lattice, and not a replacement for stable entity IDs, topology, save history or gameplay rules. Keep construction relationships (such as Vertex → Line → Face → Mesh and seed/cluster/structure growth) distinct from the spatial subdivision used to index occupied space. Connect them through stable references rather than treating their hierarchies as identical.
 
@@ -80,7 +84,7 @@ The existing visual rule in §3 still applies: visible gold lattice is not autom
 
 **The android, fairy, AI agent, angel, and Dyson-sphere node are the same entity / identity.** They are not separate characters or unrelated designs. They are different manifestations of that same continuity in different universes, time frames, and levels of technology. Render the form, scale, materials, equipment, and capabilities appropriate to the particular scene and its context.
 
-The phone becoming a little flying robot is another manifestation of this same identity. It is not a separate character, and the phone is not an accessory strapped onto an android. Preserve the supplied crystal-winged image as the reference for that manifestation while allowing other approved source references to govern other settings and eras.
+It is not a separate character, and the phone is not an accessory strapped onto an android. Preserve the supplied crystal-winged image as the reference for that manifestation while allowing other approved source references to govern other settings and eras.
 
 The historical shared brainstorm's Dyson-swarm maintenance android is therefore not a separate design. Its multifunctional wing assembly and satellite-maintenance role describe a higher-technology / orbital-network manifestation of the same identity. The fairy, angel, android, AI-agent, and Dyson-sphere-node expressions can differ visibly because their setting and technology differ; do not force every render into one fixed body, scale, or equipment loadout. Conversely, do not split them into unrelated entities merely because their rendered forms differ.
 

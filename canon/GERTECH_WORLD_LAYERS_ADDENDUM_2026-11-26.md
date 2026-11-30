@@ -11,6 +11,8 @@ TO WORLD maintains four distinguishable layers:
 3. **Workshop layer:** material processing, making, fabrication, assembly, repair and manufacturing receipts.
 4. **WorldSeed layer:** persistent spatial structure, entities, IDs, topology, inventory state and save history.
 
+These four governance layers are distinct from the four engagement lenses — **Fantasy, Science, Manufacturing, Virtual**. The lenses describe ways of engaging with the same underlying mesh; the governance layers assign ownership to distinct mechanisms. See the [Mesh / Four Lenses / Spawner Recovery](../recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md) for the separate lens framing.
+
 **Each layer governs its own mechanism. Connections between layers do not make mechanisms interchangeable.**
 
 ## Two transport systems must not be collapsed
@@ -47,9 +49,11 @@ This is a change in the hand's working scale, not merely a camera zoom, cursor m
 ### Gulliver reference: simultaneous nested realms
 
 
+**OWNER-STATED / VERBATIM — Ryan. Source: chat(20261105-164350).txt.**
+
 > “This is a Titan of functioning societies where the user, if they are looking close enough, are witnessing Gulliver's travels in three stages all at once. There is a man piloting a giant woman being ran by a microscopic realm being ran by a quantum realm behind an ether realm.”
 
-Preserve its original wording, including “being ran”; do not silently normalize the dictation. Preserve the simultaneity and nested relationship when using this reference. The five terms often extracted from that statement — **human operator, giant living organism, microscopic realm, quantum realm, ether realm** — are a useful working index to its named elements, **not a replacement for the four governance layers above** and not yet a separate finalized technical taxonomy. Do not flatten these into sequential destinations or assume the ordering supplies a fully specified causal/engineering model.
+**ASSISTANT CONNECTIVE NOTE — not part of Ryan's quotation:** Preserve its original wording, including “being ran”; do not silently normalize the dictation. Preserve the simultaneity and nested relationship when using this reference. The five terms often extracted from that statement — **human operator, giant living organism, microscopic realm, quantum realm, ether realm** — are a useful working index to its named elements, **not a replacement for the four governance layers above** and not yet a separate finalized technical taxonomy. Do not flatten these into sequential destinations or assume the ordering supplies a fully specified causal/engineering model.
 
 ### Relationship to the Man in the Pocket
 The **science-side Quantum Table** is the multi-scale hand instrument described above. The **Man in the Pocket** has a magical counterpart/expression tied to gamer inventory spaces: a bag, backpack, inventory square or equipment slot can provide access to the persistent pocket-dimension service and its workers. The pocket is the reached environment; the Quantum Table/workshop is where received objects are examined or worked on. Keep this magical inventory access distinct from the science-side Table's hand-scaling function. Their relationship is conceptual/worldbuilding correspondence, not proof that their mechanisms are identical.
