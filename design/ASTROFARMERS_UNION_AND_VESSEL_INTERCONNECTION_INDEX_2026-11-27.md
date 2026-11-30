@@ -10,15 +10,15 @@ The governing approach is: **connect compatible systems through explicit interfa
 
 ### 2.1 Dragon — capital-ship / host architecture
 
-The Dragon has its own place. The Dragon has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
+The Dragon has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
 
 Working interpretation:
 - Treat the Dragon as a **host architecture or vessel-space**, not automatically as the combined identity of every vessel it carries.
 - Its interior or modular capacity can house, connect, shelter, transport, or support other systems and vessels.
-- The Dragon may assume different configurations according to the needs of a particular game.
+- The host vessel may assume different configurations according to the needs of a particular game.
 - Combining components should add capabilities while preserving their separate identities and usefulness.
 
-**OPEN:** Whether the Dragon physically carries the Behemoth Leviathan, docks it, surrounds it, or represents a separate capital-scale configuration remains open.
+**OPEN:** Whether it physically carries the Behemoth Leviathan, docks it, surrounds it, or represents a separate capital-scale configuration remains open.
 
 ### 2.2 Behemoth Leviathan — world-colony ship
 
