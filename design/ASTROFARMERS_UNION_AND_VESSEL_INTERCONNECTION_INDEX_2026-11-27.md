@@ -8,12 +8,12 @@ The governing approach is: **connect compatible systems through explicit interfa
 
 ## 2. Connected vessel architecture
 
-### 2.1 Dragon — capital-ship / host architecture
+### 2.1 Capital-ship host architecture (working name: Dragon)
 
-The Dragon has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
+The host vessel has its own place: somewhat empty, but able to house everything else, initially conceived through a capital-ship configuration.
 
 Working interpretation:
-- Treat the Dragon as a **host architecture or vessel-space**, not automatically as the combined identity of every vessel it carries.
+- Treat this as a **host architecture or vessel-space**, not automatically as the combined identity of every vessel it carries.
 - Its interior or modular capacity can house, connect, shelter, transport, or support other systems and vessels.
 - The host vessel may assume different configurations according to the needs of a particular game.
 - Combining components should add capabilities while preserving their separate identities and usefulness.
@@ -24,9 +24,9 @@ Working interpretation:
 
 The player begins with a **Behemoth Leviathan**, described as a world-colony ship.
 
-Its defining identity in this record is the colony/world-ship role. It is a starting asset, not another name for the Dragon and not merely a shuttle.
+Its defining identity in this record is the colony/world-ship role. It is a starting asset, not another name for the host vessel and not merely a shuttle.
 
-**OPEN:** Internal habitats, population scale, propulsion, colony deployment, and exact relationship to the Dragon remain unspecified.
+**OPEN:** Internal habitats, population scale, propulsion, colony deployment, and exact relationship to the host vessel remain unspecified.
 
 ### 2.3 Fairy Ship — shuttle and nested-scale vessel
 
@@ -138,7 +138,7 @@ It remains its own project rather than becoming a ship subsystem or an Astrofarm
 ### Keep separate
 - The universal backpack data system is not the same thing as a physical backpack object.
 - The previously documented **Players Backpacks** are a future buildable item/equipment family for making worlds ready to host Players. Keep that concept distinct from Backpack Forge.
-- Backpack Forge is not automatically part of the Behemoth, Fairy Ship, Dragon, or Astrofarmers Union.
+- Backpack Forge is not automatically part of the Behemoth, Fairy Ship, host vessel, or Astrofarmers Union.
 - A more detailed physical feature list for Backpack Forge is not canonized by this index. Its project-specific design remains to be developed.
 
 ## 6. Independent / not-yet-connected index
@@ -146,16 +146,16 @@ It remains its own project rather than becoming a ship subsystem or an Astrofarm
 The following records or ideas have nearby names or themes but must not be merged without an explicit defined relationship:
 
 1. **TO FAIRY World Seed:** its low-poly fantasy realm, constructible 3D rooms, Platonic solids, fabrication, and persistence rules are a separate game/design lane. The shared word “Fairy” does not make the TO FAIRY World Seed the Fairy Ship, the Fairy crew, or the winged-biped body plan.
-2. **TO DOG solar Dragon / Dragon power-station imagery:** the November 11 handoff records a solar-winged android riding a Dragon power station. It is related visual/design history, but it does not establish that the power station, the capital-ship Dragon, and any Dragon body are the same entity or configuration.
+2. **TO DOG solar-winged android / power-station imagery:** the November 11 handoff records a solar-winged android riding a power station. It is related visual/design history, but it does not establish that the power station, the capital-ship host vessel, and any separate vessel body are the same entity or configuration.
 3. **Universal backpack vs. Players Backpacks vs. Backpack Forge:** software inventory, a manufactured player-entry artifact, and the new Backpack Forge project are three separate indexed concepts.
-4. **Dragon vs. Behemoth Leviathan:** the Dragon is the described capital-ship/host architecture; the Leviathan is the described world-colony ship. Their exact physical relationship is open.
+4. **Host vessel vs. Behemoth Leviathan:** the host vessel is the described capital-ship/host architecture; the Leviathan is the described world-colony ship. Their exact physical relationship is open.
 5. **A shield vs. shielding:** related defensive ideas, but separate design families.
 6. **Orbital travel vs. Gate travel:** connected at the world-system level, but governed by separate mechanisms.
 7. **Body-plan forms:** turtle, crab, winged biped/Fairy, and other specialized forms may coexist. No accepted Shell → Crab → Shield → Fairy → Integrated era sequence is established.
 
 ## 7. Open design questions — retain as open, do not fill by inference
 
-- Does the Dragon carry, house, dock with, or otherwise interface with the Behemoth Leviathan?
+- Does the host vessel carry, house, dock with, or otherwise interface with the Behemoth Leviathan?
 - Is the Fairy Ship a colony ship by origin, by internal world, by scale relative to its crew, or by all of these?
 - What exactly is the extraction condition involving Gertrude and the Fairy Ship?
 - What interfaces allow vessels to connect, combine, separate, and remain independently useful?
