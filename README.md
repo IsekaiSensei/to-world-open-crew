@@ -1,10 +1,16 @@
 # TO WORLD — ONE SHARED WORLD
 
+**Current repository authority:** This README is the single current entry point for TO WORLD engineering in this repository. When older project notes overlap with this file, this README controls current repository orientation and implementation rules. Original owner source, approved canon, and item-specific instructions retain their own scope and are not silently rewritten.
+
+**Core data references:** [GAME_STANDARDS.md](GAME_STANDARDS.md) defines the shared portable item, inventory, spawning, transition, and persistence rules. [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json) defines their machine-readable data shape; [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json) is an example, not runtime proof. These files are incorporated by reference, not competing entry points.
+
+**Historical context:** [PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md](PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md) is retained for historical project context and links. It is superseded by this README wherever the two overlap. It is not a second current authority.
+
 **Vision:** an interconnected gaming system that connects with movies and film.
 
 **TO WORLD is the shared world seed. READY MAKER ONE is the MMORPG / film project and recognizable entry point into that world.** They are related, not interchangeable names and not a folder hierarchy.
 
-This repository is for building the connected game system. The current code is not accepted as an integrated implementation merely because it exists in this repository. The framework below is the target against which code must be rebuilt and tested.
+This repository is for building the connected game system. Existing working functionality is preserved. A feature is integrated only when it connects to the shared world contracts and passes the relevant tests; unverified status is not permission to discard or replace working code.
 
 ---
 
@@ -57,7 +63,7 @@ Tetris and Bejeweled retain their established applications. Those applications a
 
 ### The first playable milestone is deliberately small
 
-The owner-stated starting point in [issue #22](https://github.com/IsekaiSensei/chat.work.open.ai/issues/22) is a **turn-based 4D game that produces a 2D map**.
+The owner-stated starting point is a **turn-based 4D game that produces a persistent 2D map**. The earlier issue reference is **[UNVERIFIED / LINK REMOVED]**.
 
 - Players take turns in the 4D action/creation space.
 - Their lines and actions contribute to the shared 2D map.
@@ -69,7 +75,7 @@ The owner-stated starting point in [issue #22](https://github.com/IsekaiSensei/c
 
 Build this turn-based version first. Do not begin with live multiplayer, a new telemetry system, or every long-term feature at once.
 
-The larger clarification in [issue #23](https://github.com/IsekaiSensei/chat.work.open.ai/issues/23) defines how different minigames and devices eventually contribute to one shared world. It does not enlarge the first prototype's scope.
+The earlier issue reference for the broader minigame clarification is **[UNVERIFIED / LINK REMOVED]**. The governing direction remains that minigames and devices contribute through shared-world interfaces; this does not enlarge the first milestone's scope.
 
 ---
 
@@ -87,9 +93,22 @@ This rule exists because the repeated failures came from assistant liberties tak
 
 ---
 
+### Existing implementation baselines
+
+- **Godot Aqua Workshop:** the existing Godot 4.7 Aqua Workshop / Forge Loft source contains the Tetris / Forge Foundry minigame. Its project handoff calls the minigame **TETRAFORGE**. The Godot runtime remains **UNVERIFIED**. See [Godot current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md).
+- **Roblox/Luau TETRAFORGE port:** a separate Roblox/Luau implementation, not the Godot Aqua Workshop baseline. Its runtime remains **UNVERIFIED**. The current `main` tree of this repository contains no Roblox/Luau project path, so no in-repository source location is claimed.
+- **Inventory integration:** the Aqua Workshop's local WorldSeed inventory and the universal portable backpack remain **OPEN / UNRESOLVED**. Do not duplicate inventory, assume an adapter, or migrate saves without an explicit versioned bridge and preservation tests.
+
 ## 2. The shared technical model
 
-The following is the proposed engineering structure for implementing the owner-stated design. It is not a claim that these systems already exist or have been approved as detailed schemas.
+The modular-node rule below governs implementation. For portable items, inventory, spawn points, spawners, transitions, and per-game saved runtime state, `UNIVERSAL_GAME_SCHEMA.json` and `GAME_STANDARDS.md` are the authoritative shared data contract. They describe specified data structures, not proof that every engine port has implemented them. Geometry, component connections, and richer world history remain separate implementation concerns until their exact fields are defined and validated.
+
+### Locked Modular Node Architecture
+
+1. **One shared world:** all interfaces and engines contribute to one connected underlying world and its shared identity/state.
+2. **Modular nodes:** every new feature is a modular node that plugs into shared interfaces for geometry, identity, state, and data. Portable inventory, spawn, transition, and persistence data use `UNIVERSAL_GAME_SCHEMA.json` and `GAME_STANDARDS.md`.
+3. **No competing authorities:** no node may create a competing game, inventory, save system, world seed, or project hierarchy.
+4. **Preserve working functionality:** existing working behavior stays intact. No engine is locked; Godot, Unity, Roblox, and Blender remain open as tools/representations, subject to the same shared contracts and verification.
 
 ### One world record
 
@@ -104,7 +123,7 @@ The world record must be able to preserve, at minimum:
 - Relevant item, resource, equipment, and construction state.
 - History sufficient to reopen the world and retain the identity and consequences of prior work.
 
-The exact field names and schema are not established here. Do not fabricate an inventory table, resource key, fourth-axis meaning, recipe, or conversion formula to fill a gap.
+Do not duplicate or replace the portable inventory/save structures defined in `UNIVERSAL_GAME_SCHEMA.json`. That schema does not yet define a complete modular geometry/connection graph or the first milestone's 4D action/map contribution payload. Do not fabricate those missing fields or decide the fourth-axis meaning.
 
 ### One modular component model
 
@@ -158,7 +177,7 @@ The owner described four ways the game connects to real-world outputs. They are 
 
 These are design targets, not completed capabilities. Each bridge must preserve the identity, geometry, and relevant relationships of its source. An export must not silently substitute a newly invented object.
 
-ATLAS is a separate post-read of the camera and movement material the game already generates and collects. Its stated input includes existing clips, markers, and matrix frames. Do not turn ATLAS into a new capture pipeline or claim the required data path exists until it is located and verified. See [issue #24](https://github.com/IsekaiSensei/chat.work.open.ai/issues/24).
+ATLAS is a separate post-read of the camera and movement material the game already generates and collects. Its stated input includes existing clips, markers, and matrix frames. Do not turn ATLAS into a new capture pipeline or claim the required data path exists until it is located and verified. The earlier issue reference is **[UNVERIFIED / LINK REMOVED]**.
 
 ---
 
@@ -209,7 +228,7 @@ The turn-based system is the initial proof. Live play, cross-device concurrency,
 
 ## 6. Repository rules
 
-The repository must become smaller and more direct, not gain another layer of paperwork.
+The repository should remain direct. `README.md` is the single current repository entry point. The project compass is retained as historical context, not a competing current authority.
 
 Target layout:
 
@@ -223,9 +242,11 @@ Target layout:
 
 No folder per minigame, no separate world seed per interface, no duplicate engine game, and no new design/recovery/status folder for every correction.
 
-- The first playable implementation should use the existing owner preference for Godot 2D/2.5D work. Unity is not a second independent game; any later Unity presentation must use the same world data and pass the same integration tests.
-- Do not treat the current Godot, Unity, or World Seed prototype folders as connected or canonical simply because they are present.
-- Existing code is disposable if it cannot satisfy this framework. Reuse is earned by passing integration tests, not by the age or quantity of files.
+- No engine is locked. Godot, Unity, Roblox, and Blender may serve as tools or interfaces, but none may create a competing world, inventory, or save authority.
+- The Godot Aqua Workshop baseline is the existing Tetris / Forge Foundry implementation named TETRAFORGE in its project handoff; its Godot runtime is **UNVERIFIED**.
+- The Roblox/Luau TETRAFORGE port is a separate engine implementation, not the Godot Aqua Workshop project. Its runtime is also **UNVERIFIED**. No Roblox/Luau project path is present in this repository's current `main` tree, so this README does not claim the port is stored here.
+- The Aqua Workshop local WorldSeed inventory and the universal backpack integration remain **OPEN / UNRESOLVED**. Do not create a second inventory ledger, infer an adapter, or silently migrate existing saves.
+- Existing working functionality stays intact. Extend it through modular nodes and shared interfaces; do not replace it merely because integration work remains.
 - Do not copy an isolated prototype into the active runtime and call it integrated.
 - Keep original art, video, audio, and private production masters in their authorized storage. Do not put art binaries in Git.
 - Keep source code and the technical data needed to build the game here.
@@ -255,6 +276,6 @@ A passing unit test for an isolated prototype is not a passing integration test.
 
 The existing tree contains separate Godot, Unity, and World Seed implementations and many design, recovery, handoff, and status directories. Their presence does not establish that they share one world, one component identity model, or one persistence path.
 
-**Current status: the integrated game described here is not yet verified in code.** The current code is not a foundation that must be preserved. Treat it as unaccepted experimental material until it can demonstrate the acceptance tests above.
+**Current status: the complete integrated game described here is not yet verified in code.** Existing engine projects and working functionality remain distinct implementation baselines. Their integration status must be tested against the shared contracts; unverified integration does not make existing functionality disposable.
 
 The next code work is not another standalone game, another inventory, another World Seed, or another architecture document. It is the smallest shared-world implementation that proves the first milestone and establishes the same modular-node foundation for everything that follows.
