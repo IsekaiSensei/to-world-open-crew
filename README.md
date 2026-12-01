@@ -73,7 +73,7 @@ The owner-stated starting point is a **turn-based 4D game that produces a persis
 
 **The fourth dimension is intentionally unspecified. Do not decide that it means time or any other axis without Ryan's direction.**
 
-Build this turn-based version first. Do not begin with live multiplayer, a new telemetry system, or every long-term feature at once.
+This turn-based milestone is a modular feature within the existing shared-world system, not a separate app, repository, runtime, or competing game. Build it within the connected system first. Do not begin with live multiplayer, a new telemetry system, or every long-term feature at once.
 
 The earlier issue reference for the broader minigame clarification is **[UNVERIFIED / LINK REMOVED]**. The governing direction remains that minigames and devices contribute through shared-world interfaces; this does not enlarge the first milestone's scope.
 
@@ -278,4 +278,4 @@ The existing tree contains separate Godot, Unity, and World Seed implementations
 
 **Current status: the complete integrated game described here is not yet verified in code.** Existing engine projects and working functionality remain distinct implementation baselines. Their integration status must be tested against the shared contracts; unverified integration does not make existing functionality disposable.
 
-The next code work is not another standalone game, another inventory, another World Seed, or another architecture document. It is the smallest shared-world implementation that proves the first milestone and establishes the same modular-node foundation for everything that follows.
+The next code work is not a separate game, another inventory, another World Seed, or another architecture document. It is the smallest modular node within the shared-world system that proves the first milestone and uses the existing shared contracts.
