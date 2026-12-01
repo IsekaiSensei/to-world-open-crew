@@ -1,6 +1,6 @@
-# TO WORLD — PROJECT COMPASS, READY MAKER ONE, FILM / SERIES, AND CROSS-PLATFORM MMORPG
-**Project reference · updated 1 December 2026**  
-**Status:** Working project compass and source index. Existing canon is linked, not replaced. Section 8 is a proposed planning sequence, not an implementation order.
+# TO WORLD — HISTORICAL PROJECT COMPASS, READY MAKER ONE, FILM / SERIES, AND CROSS-PLATFORM MMORPG
+**Historical project reference · updated 1 December 2026**  
+**Status:** HISTORICAL / SUPERSEDED WHERE OVERLAPPING. The repository's single current entry point is [README.md](README.md). This file is retained as historical context and source-link index only. If any project framing, current implementation direction, or engineering rule here conflicts with README.md, README.md controls. Do not use this file as a parallel authority or update it to compete with the README. Section 8 remains historical planning context, not an implementation order.
 
 > **Overall vision:** an interconnected gaming system that connects with movies and film.  
 > **READY MAKER ONE:** the recognizable film/MMORPG project and organizing objective that makes the larger system understandable.  
@@ -10,11 +10,11 @@ Use this page as a map of the project. Open the current reference relevant to th
 
 ---
 
-## 1. Start here
+## 1. Historical navigation
 
-1. Use this compass to understand the relationship between TO WORLD, READY MAKER ONE, the connected projects, and the film/series.
-2. Read [READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md) for the central long-term objective.
-3. Use the [repository README](README.md) to locate the current game source, standards, and task register.
+1. Start with the current [repository README](README.md). It is the single current entry point and controls wherever this historical compass overlaps it.
+2. Read [READY MAKER ONE — The Living World Becomes Cinema](PROJECT_OBJECTIVE.md) for the long-term objective, subject to the current README and owner-approved canon.
+3. The remaining links in this compass are retained as historical/source navigation. They do not create competing current engineering instructions.
 4. Use the current [World Bible](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit), [World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit), and [Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit) when working on world details or names.
 5. Use the current [series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit) and [film router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit) for film work.
 6. Use the [Godot current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md) and [game task register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) for current implementation work.
