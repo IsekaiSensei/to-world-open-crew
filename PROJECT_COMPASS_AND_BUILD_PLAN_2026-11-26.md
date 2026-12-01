@@ -1,5 +1,5 @@
 # TO WORLD — PROJECT COMPASS, READY MAKER ONE, FILM / SERIES, AND CROSS-PLATFORM MMORPG
-**Project reference · updated 29 November 2026**  
+**Project reference · updated 1 December 2026**  
 **Status:** Working project compass and source index. Existing canon is linked, not replaced. Section 8 is a proposed planning sequence, not an implementation order.
 
 > **Overall vision:** an interconnected gaming system that connects with movies and film.  
@@ -18,6 +18,7 @@ Use this page as a map of the project. Open the current reference relevant to th
 4. Use the current [World Bible](https://docs.google.com/document/d/1wiIjBtDvhunHwL7XHHaK-IFejjtd4SeIq-0z6vG7ofE/edit), [World Bible Index](https://docs.google.com/document/d/1EuFMWGdQtLO_6wIx-gGMaVrYtYLYFI4yFuWYCLiFBLY/edit), and [Controlled Glossary](https://docs.google.com/document/d/17_ZTRj0XPgmXc0cl85F9IMNoKXYsXO4vXFm3Pc7oL84/edit) when working on world details or names.
 5. Use the current [series continuity master](https://docs.google.com/document/d/17cAA3tVQmbDiUUtUQ9p21yV6EBFfe0nZk0pCHxf0y1Y/edit) and [film router](https://docs.google.com/document/d/1JNQmXdWkaHTYkpcnsr7OC7lbLrGqf4OrsN-9QFQIcT4/edit) for film work.
 6. Use the [Godot current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md) and [game task register](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md) for current implementation work.
+7. Use the [TO WORLD cosmology foundation](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md) for the founding lore entry and AI-collaboration priority.
 
 Older recovery records remain historical references. Use the current project file and selected task for active work.
 ---
@@ -104,6 +105,12 @@ The target experience is a persistent, modular, player-created MMORPG that can b
 - Game environments, androids, modular parts, assembly processes, inventory concepts, avatars, animation rigs, cameras, and scene data can be reused in cinematic production.
 - Godot, Unity, Roblox, and Unreal implementations remain separate implementations. Shared canon or a common data contract does not prove that cross-play or engine-to-engine save compatibility has been built.
 - The long-term direction includes AR/VR/AI participation and a life-scale interactive layer. This is a design horizon, not a claim that current devices or AI agents already provide the complete experience.
+
+## Civilization Maintenance Loop (MMORPG Extension)
+
+* **Core Loop:** Maintaining, operating, repairing, and expanding the interconnected world is the ongoing MMORPG gameplay. It extends—rather than replaces—READY MAKER ONE's objective, generating the player-driven history that the studio turns into cinema.
+* **Infrastructure Progression:** Player activity scales along a continuous industrial ladder: local machine → workshop → habitat → vessel → orbital infrastructure → modular Solar Power Satellite (SPS) arrays → long-horizon Dyson-scale collector network. The SPS and Dyson-scale stages remain design-horizon infrastructure, not current implementation claims.
+* **Proposed Extension (Separate Lane):** Mapping player strengths from other genres (sports strategy, racing, city-building, tactical, construction, simulation) to coordinated robot-team roles remains a separate proposed design lane, not an active implementation commitment or real-world hardware program.
 
 ### Physical-world and AI integration direction
 
