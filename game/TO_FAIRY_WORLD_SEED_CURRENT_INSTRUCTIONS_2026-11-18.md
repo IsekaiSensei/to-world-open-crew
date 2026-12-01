@@ -7,7 +7,11 @@ The TO FAIRY low-poly fantasy realm and a modular spacecraft are two presentatio
 ## Current executable foundation direction
 A single initial WORKSHOP can physically fabricate/attach further 3D room modules and more buildable solids without a predetermined end; the world accumulates. Low-poly/cartoon physics are the feasible visual/gameplay abstraction for planetary/solar-system engineering, not a reason to remove construction consequences. The five Platonic solids require actual closed meshes, collision, distinct IDs, transforms, and meaningful ports. Graph data is subordinate support, never the only artifact. Detachable rooms, propulsion and spawner relocation are progression, not powers present on Day 1.
 
-A SEPARATE source-only draft 'GERTECH_Pocket_Gertrude_WorldSeed_v2_UNVERIFIED.zip' was created from the Day 01 connected room source in the 18 Nov 2026 chat. It contains 3D room floors/walls/door collision, powered links, a fabrication workbench that places any of five volumetric solids, an expandable room registry and v2 persistence. Geometry-math and static checks passed. **The Godot engine has NOT run it; it is not a playable implementation.** The previous Day 01 2D ZIP and 82-file GERTECH_Aqua_Workshop are unchanged.
+## Structural Grammar & Asymmetric Play
+
+* **Unified Structural Grammar:** The placeable Platonic solid is not a decorative prop placed inside a separately built room. It is the environment's own structural vocabulary—the same unit forms both the traversable architecture and the constructible modules.
+* **Asymmetric Simultaneous Interaction:** One participant may rearrange, detach, or reconfigure spatial geometry while other participants simultaneously inhabit and navigate the resulting structure.
+* **Runtime Requirements Preserved:** All existing requirements for closed meshes, collision, distinct IDs, transforms, meaningful ports, topology validation, and passability remain mandatory.
 
 ## The SAVE FILE is the memory
 Preserve original file bytes and stable world/entity/room/solid/spawner/part IDs; transforms, ports, topology, inventory, power/circuits, player/discovery state and events. Each feature is a real durable state transition; new events must never fabricate prior history. Before any rewrite import the last accepted build/save and perform versioned, reversible migrations. Never silently reset progress or overwrite user://pocket_gertrude_day01.json, user://gertech_worldseed_v1.json, or user://gertech_workshop.cfg.
