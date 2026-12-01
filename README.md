@@ -73,6 +73,20 @@ The larger clarification in [issue #23](https://github.com/IsekaiSensei/chat.wor
 
 ---
 
+## Prompt and scope integrity
+
+This rule exists because the repeated failures came from assistant liberties taken after misunderstanding an individual instruction.
+
+- The owner's original prompt is the instruction. Do not rewrite its meaning, target, scope, output, names, or constraints to fit an assistant's preferred interpretation.
+- A request about one part, render, script, component, or scene is not permission to redesign the whole game or modify neighboring work.
+- Make only the change the prompt asks for. Do not silently add features, remove constraints, rename things, change formats, or “improve” unrelated material.
+- Preserve original prompt text. When a rewrite is explicitly requested, provide it as a separate version and leave the original intact.
+- If a material ambiguity blocks the requested work, preserve the source and identify the one unresolved point. Do not fill it with an invented rule.
+- An assistant explanation, summary, or proposed architecture never becomes owner direction merely because it was repeated or copied into another file.
+- When an error is found, correct the specific error at its source. Do not use it as permission to reinterpret the rest of the project.
+
+---
+
 ## 2. The shared technical model
 
 The following is the proposed engineering structure for implementing the owner-stated design. It is not a claim that these systems already exist or have been approved as detailed schemas.
