@@ -11,6 +11,12 @@ Build an open-contribution, modular, persistent, multi-level, holographic MMORPG
 
 **Identity:** **READY MAKER ONE** is the established fan-fiction sequel concept to *Ready Player One*: *The LEGO Movie* meets *Wreck-It Ralph* for real, with holograms and levels. The world creator is an in-world player and difficult-to-find boss. Finding him may yield unusual rewards. Favoritism and nepotism are intentional fictional social dynamics. Preserve named concepts and their boundaries: a verified connection to TO WORLD / GERTECH is permitted, but do not silently collapse separately established stories into one.
 
+## Civilization Maintenance Loop (MMORPG Extension)
+
+* **Core Loop:** Maintaining, operating, repairing, and expanding the interconnected world is the ongoing MMORPG gameplay. It extends—rather than replaces—READY MAKER ONE's objective, generating the player-driven history that the studio turns into cinema.
+* **Infrastructure Progression:** Player activity scales along a continuous industrial ladder: local machine → workshop → habitat → vessel → orbital infrastructure → modular Solar Power Satellite (SPS) arrays → long-horizon Dyson-scale collector network. The SPS and Dyson-scale stages remain design-horizon infrastructure, not current implementation claims.
+* **Proposed Extension (Separate Lane):** Mapping player strengths from other genres (sports strategy, racing, city-building, tactical, construction, simulation) to coordinated robot-team roles remains a separate proposed design lane, not an active implementation commitment or real-world hardware program.
+
 ## The players make the world
 
 - The public GitHub repository and modular engine are designed to let real players/creators contribute functioning worlds, maps, mechanics, machines, quests and performances. This expands the *StarCraft* map-maker model: community creations can be officially promoted, including a recurring map/content-of-the-month.
