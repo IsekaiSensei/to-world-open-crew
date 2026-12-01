@@ -48,7 +48,6 @@ This is a change in the hand's working scale, not merely a camera zoom, cursor m
 
 ### Gulliver reference: simultaneous nested realms
 
-
 **OWNER-STATED / VERBATIM — Ryan. Source: chat(20261105-164350).txt.**
 
 > “This is a Titan of functioning societies where the user, if they are looking close enough, are witnessing Gulliver's travels in three stages all at once. There is a man piloting a giant woman being ran by a microscopic realm being ran by a quantum realm behind an ether realm.”
@@ -62,3 +61,9 @@ The four governance layers remain distinct and retain their existing mechanism o
 
 ### Open engineering question
 **HOW the Quantum Table changes the hand's effective working scale is UNRESOLVED / OPEN.** Do not invent or canonize a projector, hologram, quantum-entanglement device, reality-warping artifact, actuator architecture, or other mechanism. Do not claim working real-world technology or current-game implementation. Record only the specified function until the engineering mechanism is supplied or approved.
+
+## Multi-Scale Cross-Reference (Quantum Table & Operating Scales)
+
+* **Shared WorldSeed State:** The Quantum Table's multi-scale operation (NANO to GLOBAL) and the Orbital Network's operating scales (MICRO / MESO / MACRO) act upon the same authoritative WorldSeed state without forking the underlying world. This is a design-level cross-reference, not evidence that cross-scale runtime integration is implemented or tested.
+* **Distinct Mechanisms Preserved:** Cross-referencing these scales does not merge their mechanics. The physical mechanism enabling the Quantum Table remains unresolved, and the Quantum Table (instrument/workshop) remains distinct from Man in the Pocket (pocket-dimension access via inventory spaces).
+* **Layer Boundaries Preserved:** Orbital, Gate, Workshop, and WorldSeed remain four separate governing layers.
