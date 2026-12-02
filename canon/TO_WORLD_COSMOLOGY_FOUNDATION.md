@@ -36,6 +36,36 @@ The design premise is breadth of service through one android product identity: p
 
 The specific means by which the same android performs different tasks, changes tools or configuration, scales its operation, or coordinates multiple units has not yet been defined here. Do not invent a mechanism or claim implementation. Keep the stated product principle intact while those details are developed.
 
+### Existing construction stories and their shared-world connections
+
+These are existing source strands with useful base-building material. Their relationships must be preserved without merging separate scripts, designs, or assets into one unverified production.
+
+**TESTA / The Man in the Moon — factory, rooms and logistics relay**
+
+The 31 October 2026, 30-minute treatment presents the Man in the Moon moving continuously through a refolding lunar cave, workshop, TESTA factory and library. TESTA's visible manufacturing sequence is frame assembly, synthetic-material application, curing, mechanical activation, identity synchronization, quality check and release. The ZIPPER/GERTECH delivery sequence is request → source collection → small source-side intake → send control → destination result → intake closure. Ordinary material delivery is distinct from the explicitly named PORTAL exception, where a separate destination doorway remains open. The treatment's distant-world glimpses include the World Turtle, a dog crossing the spawn network, modular geometric chambers and stellar fairies, all sharing the same seed.
+
+This provides documented construction and operations material for a connected workshop/factory/relay base: rooms, production stations, tools, material sources, intake points, controls, inspection, release, and network access. Preserve the treatment's 30-minute format and the separate 74 × 7-second ZIPPER master; do not silently combine, retime or replace them.
+
+**Crystal Block Dragon — one seed, twelve functional forms**
+
+The Zodiac Companion sources describe a progressive construction story beginning with the Rat's first brick, then load-bearing structure, angled brackets, interlocking logic, dragon identity/ornament, curved spine, movement and the remaining Zodiac functions. The separately catalogued WORLD1 154–164 approved appendix explicitly records **one companion, twelve forms**, with the Dragon as the combined result and the Dragon Dyson relay as the integrated construction. The Dragon is not twelve unrelated pets. Its build material includes a foundation, structural frame, functional components, connection/continuity checks, power and receiver checks, and an integrated relay acceptance check.
+
+This is directly relevant to base-building because the narrative teaches construction through the sequence of actual parts and functional stages. The zodiac blueprint is a design/story reference; it does not, by itself, prove a physical bill of materials, runtime system or completed installation. The uncut 001–164 recovery file separately warns that its 101–164 material contains AI-authored material under audit. Do not promote that entire recovery range to owner-approved canon; use the separately identified approved 154–164 appendix for its own stated scope.
+
+**Aurora Blossom — modular vessel and combined habitat form**
+
+The Aurora Blossom visual source shows individual floral vessels, docking/configuration stages, and a combined blossom form, with open and closed hull presentations and a central living/core chamber. Source labels use ovary-engine, fallopian-tube and uterus-core analogies as biomorphic design language. Preserve these as the source's design vocabulary; do not turn them into literal anatomy, separate characters, or claims about real biological propulsion. This is a distinct modular-vessel construction example that can inform base/habitat construction, docking, assembly and transformation. Its exact place inside the *Man in the Moon* film sequence is not established by that treatment and must not be inserted without source or owner direction.
+
+**Sensei / the Maker — identity reference, not a build subsystem**
+
+The *Man in the Moon* treatment identifies Isekai Ryan / Nikola Tesla / the Man in the Moon as one fictional role performed by one actor, and states that the selected Sensei character sheet controls face and body. It describes the maker as a teacher, mechanic, relay maintainer and workshop wanderer. The treatment also says the exact active actor-sheet and 16-hair-grid file IDs were not uniquely established there. Treat a matching workshop/character atlas as a source lead only until the actual owner-selected reference is verified; do not substitute a similar-looking sheet or promote an uncertain file to the character lock.
+
+**Cross-story relationship and limits**
+
+The DeepSeek comparison is useful as a discovery aid: it recognizes the Crystal Block Dragon, the Man in the Moon / TESTA relay, the Maker reference and Aurora Blossom as related TO WORLD material. Source verification supports a shared-world relationship and several common construction languages. It does **not** establish that the Dragon is an on-screen character in the 30-minute Man in the Moon treatment, that Aurora Blossom appears in that film's story map, or that every artifact depicts the same physical object. Keep those exact plot/asset placements UNRESOLVED until the controlling screenplay, production orders or owner explicitly establish them.
+
+**Base-building extraction rule:** when a source depicts something being made, record the actual source object, parts, materials, tools, connections, construction order, labor/agent actions, energy/data routes, inspection, failure/recovery, and final function. A base may be a workshop, habitat, factory, relay, docking hub, command space or connected set of rooms. Do not reduce these different structures to a generic building prefab. Keep the shared construction grammar—Geometry → Connection → Material → Function → Assembly → Transformation—and preserve stable identity and world continuity across each representation.
+
 ### Earlier source anchors
 
 * **26 October 2026:** Owner requested the five Stellar Cuddlers and accepted the five-color set: Blue, White, Yellow, Orange, Red.
