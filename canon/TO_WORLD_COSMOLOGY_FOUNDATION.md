@@ -66,6 +66,114 @@ The DeepSeek comparison is useful as a discovery aid: it recognizes the Crystal 
 
 **Base-building extraction rule:** when a source depicts something being made, record the actual source object, parts, materials, tools, connections, construction order, labor/agent actions, energy/data routes, inspection, failure/recovery, and final function. A base may be a workshop, habitat, factory, relay, docking hub, command space or connected set of rooms. Do not reduce these different structures to a generic building prefab. Keep the shared construction grammar—Geometry → Connection → Material → Function → Assembly → Transformation—and preserve stable identity and world continuity across each representation.
 
+
+### Crystal Block Dragon fable ↔ TESTA — micro-to-macro story bridge
+
+**Provenance:** OWNER-SUPPLIED development brief derived from a DeepSeek-generated master prompt, supplied by Ryan on 2 December 2026.  
+**Status:** STORY DEVELOPMENT INPUT. The premise below is retained as supplied; proposed explanations and scene material are not automatically owner-approved canon.
+
+#### The supplied micro-story premise
+
+The prompt describes a man working aboard a space station with an extremely advanced quantum robot. A hatch door drifts away. The robot is too over-engineered to perform the simple retrieval task. The man consults an older construction code based on the Chinese Zodiac and uses it to print the Crystal Block Dragon, a modular companion.
+
+This is the micro-story the supplied prompt wants connected to the TESTA / Man in the Moon macro-story. The complete original fable manuscript or screenplay has not yet been located in the source material available for this review. Do not claim that this premise is already a scene in the 30-minute *Man in the Moon* treatment; that treatment does not name the Crystal Block Dragon.
+
+#### Verified construction anchors for the bridge
+
+The existing Crystal Block Dragon / Zodiac visual sources describe **one living companion** built progressively through twelve Zodiac chapters, not twelve unrelated pets. The construction language already recorded on those sources is:
+
+1. **Rat — The First Brick:** foundation, origin, precise placement.
+2. **Ox — Load-Bearing Walls:** body core, stability, endurance.
+3. **Tiger — Angled Brackets:** joints, articulation, force transfer.
+4. **Rabbit — Interlocking Bond:** hidden interlocks, wiring/logic-node integration, fluid movement.
+5. **Dragon — Ornamental Stonework:** identity, expression and signature form.
+6. **Snake — Curved Spine & Tail:** flexibility, flow and connection.
+7. **Horse — Motion & Momentum:** locomotion and purposeful movement.
+8. **Goat — Flush Stretchers:** balance and structural harmony.
+9. **Monkey — Modular Variations:** adaptation and changing forms.
+10. **Rooster — Mortar & Joints:** finishing, precise joints and expressive detail.
+11. **Dog — The Loyal Guardian:** protection, partnership and exploration.
+12. **Pig — Completed Temple:** home, completion and a new beginning.
+
+The separately identified WORLD1 154–164 approved appendix records one companion, twelve functional stages/forms, and the integrated Dragon Dyson relay. Its final stages include continuity/frame checks, power and receiver checks, routing selection and integrated acceptance. Keep the **Crystal Block Dragon companion** distinct from the **Dragon Dyson relay infrastructure**: the companion is not automatically the whole station or relay.
+
+The existing ZIPPER sequence also contains two directly relevant seven-second source scenes:
+- **ZIPPER 038 — THE FAIRY'S BASE:** a D12 seed, a 154-node lattice assembled before the outer surface, a crystal membrane, energy veins following real connections, and activation.
+- **ZIPPER 039 — THE FIRST BRICK:** a Rat-pattern seed wakes at the mason's bench; an Earth Fairy seats one brick into an interlocking bracket; a small zipper opens beside the tools; the module passes through and the first load-bearing brick locks into the companion foundation.
+
+These are existing source scenes, not permission to rewrite their dialogue, timing, or continuity.
+
+#### 1. The Old Code / Zodiac Seed — what is supported and what remains open
+
+**Supported:** the Zodiac is an existing twelve-stage construction sequence for the Crystal Block Dragon. Its visual blueprint maps the stages to foundation, load-bearing structure, brackets, interlocks, expression, flexibility, motion, adaptation, finishing, guardianship and completion. This supports an in-universe explanation of the Zodiac as a mnemonic for constructing one modular living-geometry companion from a seed.
+
+**Not yet verified:** the claim that the Chinese Zodiac is the foundational architecture of “Asian Sector” quantum computers, or that Sensei originally encoded all twelve layers into the TESTA factory's World Seed. The supplied prompt asks these questions; the available sources do not establish those answers as fact.
+
+**Story proposal for owner review:** TESTA's Old Code can be presented as a recovered construction grammar preserved in the World Seed. Sensei did not encode twelve separate animals to be printed as separate pets. He preserved twelve ways of building and testing one evolving companion. This gives the fable a mythic origin without turning the Zodiac into an unsupported claim about real-world computer architecture. The “Asian Sector quantum computer” connection remains an optional setting idea pending owner approval.
+
+#### 2. The station's place in the network
+
+The supplied premise places the maker and the Crystal Block Dragon at a space station. The 30-minute Man in the Moon treatment establishes the larger TESTA / GERTECH relay network, the lunar factory, source-side zipper deliveries, Dyson habitats, starships, spawn points and connected worlds.
+
+**Unresolved:** the station's exact location, name and network classification. It has not been established whether it is a TESTA relay hub, GERTECH research laboratory, or remote outpost. A remote work outpost connected to the TESTA / GERTECH network is a possible bridge proposal, not a confirmed designation.
+
+The film's zipper physics must remain intact: an ordinary material delivery uses a small gold seam with visible brass teeth at the source, directly beside or above the gathered item. The material passes through the intake after the send control is actuated; the result arrives at the specified destination; the source-side intake closes after delivery. Do not replace this with a giant sky portal or add an extra receiving portal. The separate PORTAL exception remains distinct.
+
+Whether the Crystal Block Dragon personally inspects, repairs or maintains zipper seams is not established. Sensei's separately recorded specializations as Robot Fleet Coordinator and Space Habitat Maintainer provide relevant role context, but they do not assign those duties to the Dragon.
+
+#### 3. The Dragon's work and material sources
+
+The source blueprints support a single companion with a modular, articulated body: a foundation, body core, joints, interlocking structure, curved spine and tail, movement, adaptive forms, finishing and guardian function. The fable prompt's “Stretch, Curl, Fly, Light Form” are useful proposed action labels, but are not yet verified as a locked Dragon ability list. Any specific use of the Dragon to retrieve the drifting hatch, operate station machinery or service the relay remains a proposed story action.
+
+The Man in the Moon treatment names collection/delivery sources including the Sun, ocean/dock, thundercloud, comet, jet stream, asteroid, starbeam, technical rack, crystal tree and planting bench. A separate ZIPPER 042 source scene places a luminous Sea of Mana between a merging nebula and a black-hole boundary and shows a Fairy collecting and delivering a current of it.
+
+**Not established:** mining from inside black holes, harvesting specific black-hole materials, or a catalog of matter collected from galaxies. The Sea of Mana scene supports a current near a black-hole boundary, not black-hole mining. Do not invent exotic ores or cargo types and present them as existing canon.
+
+#### 4. Aurora Blossom and the station
+
+The Aurora Blossom source document establishes:
+- individual floral ships for exploration, research and support;
+- closed and open configurations;
+- a central core chamber with research and living spaces;
+- autonomous docking and synchronization;
+- a Blossom Union in which multiple ships combine into a larger research, habitat or defense platform;
+- source terminology for the Ovary Engine Pod, Uterus Core and Fallopian Tube Structure as biomorphic design language.
+
+This makes Aurora Blossom a grounded modular-vessel and habitat construction strand. It could plausibly provide mobile research/support, docking, habitat expansion or transport between construction sites.
+
+**Unresolved:** whether an Aurora Blossom vessel docks at this particular station, whether it transports the Dragon's crystal blocks or gold-alloy nodes, and whether it is part of the Man in the Moon film's 30-minute story map. Those exact plot and cargo relationships are proposals until an owner source or explicit approval establishes them.
+
+#### Proposed bridge scene — not inserted into an existing locked script
+
+**Working title: “THE FIRST COMPANION / WELCOME TO THE NETWORK”**
+
+At the station's unfinished companion bay, a hatch panel has drifted beyond the robot's reach. The quantum robot projects a detailed retrieval solution, but its elaborate apparatus cannot complete the plain physical task. The maker turns to the Old Code.
+
+The camera stays with the same seed as the twelve construction stages accumulate. Rat seats the first brick. Ox establishes the load-bearing core. Tiger's angled joints transfer force. Rabbit's interlocks close the gaps. The remaining Zodiac stages add the companion's spine, movement, adaptation, finishing and guardian functions. Nothing is replaced by a sudden transformation: each connection remains visible as the same Crystal Block Dragon takes shape.
+
+The Dragon extends its segmented body across the bay, curls around the loose hatch panel and guides it back to the station's waiting frame. The proposed action uses the source blueprint's flexible spine and articulated construction; the exact movement rig remains to be designed and tested.
+
+At the Moon-side TESTA facility, Sensei receives the station's new relay signal. He places a requested replacement fitting beside a small source-side zipper intake, actuates SEND, and the fitting travels through the brass-toothed seam to the specified station work point. No giant portal opens; no second receiving portal is added. The station crew installs and tests the fitting.
+
+**SENSEI (proposed dialogue):** “One seed. Twelve layers. A companion built to work. Welcome to TO WORLD, Crystal Block Dragon.”
+
+The scene closes on the repaired hatch, the Dragon beside the workstation, and the relay remaining active.
+
+**Production boundary:** this is a separate bridge-scene proposal for the micro-story. It is not silently inserted into the 30-minute *Man in the Moon* treatment or the canonical 74-scene / 8:38 ZIPPER master. Its exact timing, station identity, Aurora Blossom appearance, Dragon abilities and Sensei dialogue require owner approval before being treated as production canon.
+
+#### Decisions still required before this bridge can become locked story
+
+- Original fable manuscript/source and exact station scene.
+- Station name, location and TESTA / GERTECH network role.
+- Whether “Asian Sector” quantum computers and Sensei's World Seed encoding are canon, proposal or rejected.
+- The Dragon's approved movement forms and first station task.
+- Whether the Dragon performs any relay-maintenance work.
+- Whether the Aurora Blossom docks at this station and what it carries.
+- Which material or component is used for the proposed Sensei ZIPPER delivery.
+- Whether and where the bridge scene belongs in the wider film/series continuity.
+
+Keep these open items visible. Do not turn a question in the DeepSeek prompt, a proposed scene, or an assistant's explanation into an owner-approved fact.
+
 ### Earlier source anchors
 
 * **26 October 2026:** Owner requested the five Stellar Cuddlers and accepted the five-color set: Blue, White, Yellow, Orange, Red.
