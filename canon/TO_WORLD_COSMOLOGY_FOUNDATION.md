@@ -65,14 +65,7 @@ The DeepSeek comparison is useful as a discovery aid: it recognizes the Crystal 
 **Base-building extraction rule:** when a source depicts something being made, record the actual source object, parts, materials, tools, connections, construction order, labor/agent actions, energy/data routes, inspection, failure/recovery, and final function. A base may be a workshop, habitat, factory, relay, docking hub, command space or connected set of rooms. Do not reduce these different structures to a generic building prefab. Keep the shared construction grammar—Geometry → Connection → Material → Function → Assembly → Transformation—and preserve stable identity and world continuity across each representation.
 
 
-### Crystal Block Dragon fable ↔ TESTA — micro-to-macro story bridge
-
-**Provenance:** OWNER-SUPPLIED development brief derived from a DeepSeek-generated master prompt, supplied by Ryan on 2 December 2026.  
-**Status:** STORY DEVELOPMENT INPUT. The premise below is retained as supplied; proposed explanations and scene material are not automatically owner-approved canon.
-
-#### The supplied micro-story premise
-
-The prompt describes a man working aboard a space station with an extremely advanced quantum robot. A hatch door drifts away. The robot is too over-engineered to perform the simple retrieval task. The man consu### Dragon is used in many places and forms — keep each context intact
+### Dragon is used in many places and forms — keep each context intact
 
 **“Dragon” is not one universal name for one object.** It appears as a Zodiac animal/archetype, a construction stage, a modular companion, a compiled world-building form, an integrated relay/transfer station, a TO DOG power station, and a ruler in a separate realm. These uses may share design language, but do not identify them as the same entity unless the specific source says so.
 
@@ -193,7 +186,13 @@ This is why the Dragon is a way to understand TO DOG: it shows how DOG's small, 
 
 The work sequence stays grounded: **salvage → sort → reform → fabricate → assemble → test → deploy**. A higher technology level coordinates and scales these verbs; it does not make cutting, carrying, cleaning, connecting, gardening or ordinary repair obsolete.
 
-orce Cabin / AI Command Bridge, Gummy Crystal Corvette, Cosmos Whale, and an AI crew. The owner specified Gemini as CO and ChatGPT as XO, with Google/Drive as part of the ship space. This earlier Space AI Force 1 / ship-and-crew history is connected source material to reconcile within this same world concept. Preserve its distinct names, including the Space Force Cabin / AI Command Bridge, Gummy Crystal Corvette, and Cosmos Whale. The exact relationship between the ship, its crew, and the fairy/agent team remains open unless the source material establishes it; do not erase or rename those elements.
+### Crystal Block Dragon fable ↔ TESTA — supplied story premise
+
+The supplied micro-story premise is a man working at a station with an extremely advanced quantum robot. A hatch door drifts away. The robot is over-engineered for the simple retrieval task. The man consults an older code based on the Chinese Zodiac and prints the Crystal Block Dragon, a modular companion.
+
+This is the story bridge you asked to connect to the larger TESTA / GERTECH / ZIPPER world. It gives the Crystal Block Dragon a practical reason to appear and gives the audience a way into the larger construction language. The complete original fable manuscript has not yet been located in the source material available for this review, so this paragraph preserves the supplied premise rather than pretending to recover missing screenplay pages.
+
+The space station's exact name, location and network designation remain to be selected from the original story material. The relationship between the Crystal Block Dragon companion and the Dragon Dyson relay is not to be forced into one identity or split into unrelated systems without the source establishing that choice. The 30-minute *Man in the Moon* treatment does not name the Crystal Block Dragon; keep that treatment and the separate 74-scene / 8:38 ZIPPER master intact.
 
 ### Canon boundary
 
