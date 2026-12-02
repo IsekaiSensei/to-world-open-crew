@@ -14,6 +14,33 @@ This repository is for building the connected game system. Existing working func
 
 ---
 
+
+## Repository role within the TO WORLD collaboration
+
+**This is the active public game design and code repository for collaborators.** GitHub is an intentional shared collaboration surface, not merely a public snapshot destination. Its job here is to hold versioned, source-traceable project records and the technical/design work needed to build the connected game system: code, schemas, standards, implementation notes, design specifications, build handoffs, tests, and verified project decisions. Public visibility is intentional so collaborators can inspect the game work and contribute. The privacy boundary is to keep personal/private information and private working material out of public repositories, not to hide the game.
+
+### Keep the platform roles distinct
+
+- **`to-world-open-crew` (this repository):** active public game design and code collaboration for TO WORLD. This README is the single current engineering entry point for this repository. Keep relevant design, technical records, source, schemas, tests, and status here in their existing locations. Do not treat the repository as a dump for every conversation, raw transcript, temporary handoff, or unrelated production file.
+- **`chat.work.open.ai`:** the public-facing doorway and approved agent `.md` reference profiles, with cross-links to relevant live sources where appropriate. Its narrower website/profile role does not limit this separate game design/code repository.
+- **Google Drive — TO WORLD:** Gemini-managed private and working source library for original artwork, photographs, video, audio, native creative-production material, production masters, source assets, and the controlling World Bible. Drive is not an automatic mirror of GitHub. ChatGPT does not operate Drive.
+- **GitHub ↔ Drive handoff:** when Ryan explicitly requests a synchronization, ChatGPT reads the available source material and writes the relevant, source-checked project/canon update to the appropriate GitHub file; Gemini then reads that GitHub update and reconciles the corresponding existing Drive master. This is a deliberate, scoped handoff, not automatic bidirectional synchronization and not a rule that GitHub replaces Drive as the home for original media or production masters.
+- **ChatGPT conversations / Library:** source-recovery and working-history material. They can supply original statements, corrections, and context, but are not a second project database. Durable project decisions belong in the appropriate project record with provenance.
+- **Memory:** a lean operating instruction set, not a duplicate of GitHub project documentation.
+
+### Publication and preservation boundaries
+
+- Keep original artwork, photographs, video, audio, and other media binaries out of this public repository. Use source links and provenance records where they help collaborators locate approved originals. Do not put code in Google Drive.
+- Do not publish private personal information, private inventories, credentials, private conversation dumps, or unapproved source material.
+- Distinguish OWNER-STATED / OWNER-SUPPLIED / OWNER-APPROVED from ASSISTANT-PROPOSED, INFERENCE, UNVERIFIED, and SUPERSEDED material. A file's presence in GitHub proves that it exists, not that it is approved, implemented, tested, or current.
+- Preserve working code, established project structure, frozen baselines, and original prompts. Make only the change Ryan specifically authorizes; no unrelated redesign, cleanup, renaming, migration, deletion, or replacement.
+- Treat each repository's instructions as scoped to that repository. Do not carry an instruction from `chat.work.open.ai`, `to-dog-shared-room`, `to-dog-ops`, or another repository across to this one without checking its source and scope. Protected `ORDERS.md` / `AGENTS.md` files in their owning repositories retain their protection requirements; do not modify them as a side effect of work here.
+
+### Authority note for resolving older GitHub descriptions
+
+The 23 November rebuild plan was explicitly a working proposal, not an adopted order. Its “GitHub public snapshot only” description must not be generalized into the current role of this repository. A later owner-supplied 30 November execution instruction explicitly preserves the shared GitHub collaboration model and identifies `IsekaiSensei/to-world-open-crew` as the active public game design and code repository for collaborators. The 29 November website-and-agent-profile limitation applies to the separate public doorway/profile surface; it is not a blanket restriction on this repository. When dated records disagree, prefer the later, more specific owner instruction and retain the older record as history rather than silently rewriting it.
+
+
 ## 1. The owner-stated foundation
 
 ### One world, many ways to interact
