@@ -24,6 +24,18 @@ These names and activities belong to one connected world concept. Do not split t
 * **Building the base:** The first base-building material belongs to this same system-reveal exercise. It is not a separate generic fantasy-fort storyline. Build and show the underlying system as it becomes the fairy forest, preserving each part's functional relationship. The exact physical layout and production sequence should follow the selected Raspberry Pi/breadboard source rather than an invented base design.
 * **The digital packet made visible:** The packet is one of the processes the audience must be able to follow through the forest. Show its passage, handoffs, processing and resulting action in correspondence with the actual digital system being represented. Do not turn packet activity into decorative magic or invent packet fields, routing protocols or processing behavior before the chosen system has been examined.
 
+### Red Dwarf Toaster — one company, one android
+
+**Owner-stated direction · 2 December 2026**
+
+The company makes **one android product**. It does not make a separate specialized robot for every occupation or industry. That same android is intended to fill and fulfill every niche and task humanity needs, spanning from **personal massage to stellar collections**.
+
+The design premise is breadth of service through one android product identity: personal-scale needs and work extending to stellar-scale activity belong to the same product's capability range. Do not split this into unrelated android product families or assume that each task requires a different species or model.
+
+**“Red Dwarf Toaster”** is the owner's supplied reference phrase. Preserve it. Its exact naming role—company name, android/product name, or tonal reference—has not yet been specified. Do not silently assign it to one of those roles.
+
+The specific means by which the same android performs different tasks, changes tools or configuration, scales its operation, or coordinates multiple units has not yet been defined here. Do not invent a mechanism or claim implementation. Keep the stated product principle intact while those details are developed.
+
 ### Earlier source anchors
 
 * **26 October 2026:** Owner requested the five Stellar Cuddlers and accepted the five-color set: Blue, White, Yellow, Orange, Red.
