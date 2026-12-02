@@ -27,6 +27,16 @@ Use the already-published [GERTECH Aqua Workshop source](../../godot/GERTECH_Aqu
 
 This is the newest accessible candidate found in the required records, not a claim to have discovered every newer private build. Original package and original assets remain unchanged.
 
+## Dragon reference — this TO DOG meaning stays specific
+
+In this handoff, **the Dragon is the metal power station** in the solar-wing / mine-energy design. The functional chain is:
+
+**Solar-winged android collects sunlight → physical docking connection transfers available electricity to the Dragon station → Dragon manages generation/storage → directed beam reaches an exposed mine receiver → receiver converts the beam to electricity → cables distribute power underground to Rabbit digging equipment, pumps and charging points.**
+
+The beam does not pass through opaque rock. The Dragon is working energy infrastructure in this TO DOG design, not a decorative mount and not a magic generator.
+
+Keep this use of “Dragon” distinct from the Zodiac DRAGON archetype / Compile role, the CF-DRG-001 Crystal Block Dragon companion, the integrated Dragon Dyson relay, the CIV4 world-building Dragon, and the Dragon ruler in its separate realm. The shared word does not establish that these are one object or identity. See the [TO WORLD Dragon context and Zodiac construction record](../../canon/TO_WORLD_COSMOLOGY_FOUNDATION.md#dragon-is-used-in-many-places-and-forms--keep-each-context-intact).
+
 ## Related design context
 
 | Topic | Actual output / status | Relevance to the current game |
