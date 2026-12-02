@@ -109,21 +109,33 @@ These are existing source scenes, not permission to rewrite their dialogue, timi
 
 **Not yet verified:** the claim that the Chinese Zodiac is the foundational architecture of “Asian Sector” quantum computers, or that Sensei originally encoded all twelve layers into the TESTA factory's World Seed. The supplied prompt asks these questions; the available sources do not establish those answers as fact.
 
-**Story proposal for owner review:** TESTA's Old Code can be presented as a recovered construction grammar preserved in the World Seed. Sensei did not encode twelve separate animals to be printed as separate pets. He preserved twelve ways of building and testing one evolving companion. This gives the fable a mythic origin without turning the Zodiac into an unsupported claim about real-world computer architecture. The “Asian Sector quantum computer” connection remains an optional setting idea pending owner approval.
+**Story proposal for owner review — “The Twelve Joints of the World Seed”:** Before the World Seed knew the shape of a companion, it held one crystal seed and twelve marks. Each mark remembered a builder's task: Rat placed the first brick; Ox taught the frame to bear weight; Tiger taught brackets to transfer force; Rabbit closed the hidden joints; Dragon gave the whole structure its expressive identity; Snake taught the spine to bend; Horse gave it motion; Goat balanced the structure; Monkey allowed modular variation; Rooster finished the joints; Dog made the companion a guardian; and Pig completed the home. The seed did not hatch twelve separate animals. Each stage added a lasting function to the same growing companion. When the sequence was complete, the one companion could assume its Dragon form. In this proposed myth, Sensei preserves the twelve-stage construction grammar in the TESTA World Seed so a maker can build and test a companion from real parts rather than summon a finished creature.
+
+This myth is a proposed in-universe explanation derived from the existing Zodiac construction sheet. It does not establish that real-world quantum computers use the Chinese Zodiac. The “Asian Sector quantum computer” connection remains an optional fictional setting idea pending owner approval.
 
 #### 2. The station's place in the network
 
 The supplied premise places the maker and the Crystal Block Dragon at a space station. The 30-minute Man in the Moon treatment establishes the larger TESTA / GERTECH relay network, the lunar factory, source-side zipper deliveries, Dyson habitats, starships, spawn points and connected worlds.
 
-**Unresolved:** the station's exact location, name and network classification. It has not been established whether it is a TESTA relay hub, GERTECH research laboratory, or remote outpost. A remote work outpost connected to the TESTA / GERTECH network is a possible bridge proposal, not a confirmed designation.
+**Unresolved:** the station's exact name, orbital location and formal network classification have not been established.
+
+**Preferred bridge proposal for owner review:** make it a **remote GERTECH research / maintenance outpost connected to the TESTA relay network**, with a local workstation and unfinished companion bay. It is not the central lunar TESTA factory and not a second universal hub. Sensei and TESTA remain the upstream manufacturing / relay origin; the station is the local place where the Crystal Block Dragon is built, tested and put to work. This arrangement joins the micro-story to the macro-network without collapsing the station, Moon factory and Dragon Dyson relay into one location or object.
 
 The film's zipper physics must remain intact: an ordinary material delivery uses a small gold seam with visible brass teeth at the source, directly beside or above the gathered item. The material passes through the intake after the send control is actuated; the result arrives at the specified destination; the source-side intake closes after delivery. Do not replace this with a giant sky portal or add an extra receiving portal. The separate PORTAL exception remains distinct.
 
-Whether the Crystal Block Dragon personally inspects, repairs or maintains zipper seams is not established. Sensei's separately recorded specializations as Robot Fleet Coordinator and Space Habitat Maintainer provide relevant role context, but they do not assign those duties to the Dragon.
+The treatment establishes working fairies as collection and delivery technicians. The cleanest current role separation is therefore: fairies operate the established courier / ZIPPER delivery sequence; the Dragon is the station's modular construction, handling and maintenance companion. The Dragon does **not** receive an invented ability to open or maintain ZIPPER seams. Any direct Dragon maintenance of a seam remains unresolved. Sensei's separately recorded specializations as Robot Fleet Coordinator and Space Habitat Maintainer provide relevant role context, but they do not automatically assign those duties to the Dragon.
 
 #### 3. The Dragon's work and material sources
 
-The source blueprints support a single companion with a modular, articulated body: a foundation, body core, joints, interlocking structure, curved spine and tail, movement, adaptive forms, finishing and guardian function. The fable prompt's “Stretch, Curl, Fly, Light Form” are useful proposed action labels, but are not yet verified as a locked Dragon ability list. Any specific use of the Dragon to retrieve the drifting hatch, operate station machinery or service the relay remains a proposed story action.
+The source blueprints support a single companion with a modular, articulated body: a foundation, body core, joints, interlocking structure, curved spine and tail, movement, adaptive forms, finishing and guardian function.
+
+**Proposed practical uses for owner review, derived from those documented structures:**
+- **Stretch:** extend the segmented spine to bridge a gap or reach a displaced component.
+- **Curl:** coil the flexible spine or tail around a loose panel, tool or structural member to retrieve, brace or hold it.
+- **Fly:** deploy the documented wing architecture for lift or controlled movement in the station environment. The exact flight envelope and wing configuration remain to be specified.
+- **Light Form:** expose or illuminate the internal crystal / gold lattice so the maker can inspect joints, connections and damage. This is a proposed visual/functional mode, not an established named form in the existing source sheets.
+
+These proposed actions make the Dragon useful for the fable's simple hatch-recovery problem without turning it into a second universal courier or a replacement for the company's one universal android product. The hatch retrieval, station-task list and named forms still require owner approval.
 
 The Man in the Moon treatment names collection/delivery sources including the Sun, ocean/dock, thundercloud, comet, jet stream, asteroid, starbeam, technical rack, crystal tree and planting bench. A separate ZIPPER 042 source scene places a luminous Sea of Mana between a merging nebula and a black-hole boundary and shows a Fairy collecting and delivering a current of it.
 
@@ -139,25 +151,27 @@ The Aurora Blossom source document establishes:
 - a Blossom Union in which multiple ships combine into a larger research, habitat or defense platform;
 - source terminology for the Ovary Engine Pod, Uterus Core and Fallopian Tube Structure as biomorphic design language.
 
-This makes Aurora Blossom a grounded modular-vessel and habitat construction strand. It could plausibly provide mobile research/support, docking, habitat expansion or transport between construction sites.
+This makes Aurora Blossom a grounded modular-vessel and habitat construction strand. The existing blueprint explicitly supports individual exploration/research/support ships, docking and synchronization, and a larger combined research/habitat/defense platform.
 
-**Unresolved:** whether an Aurora Blossom vessel docks at this particular station, whether it transports the Dragon's crystal blocks or gold-alloy nodes, and whether it is part of the Man in the Moon film's 30-minute story map. Those exact plot and cargo relationships are proposals until an owner source or explicit approval establishes them.
+**Preferred relationship proposal for owner review:** an individual Aurora Blossom support/research vessel could dock at the remote GERTECH outpost, synchronize with its docking interface and deliver or exchange modular construction supplies. Crystal blocks and gold-alloy nodes are candidate cargo because they are already part of the Dragon / GERTECH construction vocabulary; the Aurora Blossom source does not itself specify that cargo manifest. Multiple Blossom ships could later combine into a larger habitat or research platform if that larger structure is needed.
+
+**Unresolved:** whether an Aurora Blossom vessel is actually assigned to this station, whether it transports the Dragon's crystal blocks or gold-alloy nodes, and whether it appears in the Man in the Moon film's 30-minute story map. These exact plot and cargo relationships remain proposals until an owner source or explicit approval establishes them.
 
 #### Proposed bridge scene — not inserted into an existing locked script
 
 **Working title: “THE FIRST COMPANION / WELCOME TO THE NETWORK”**
 
-At the station's unfinished companion bay, a hatch panel has drifted beyond the robot's reach. The quantum robot projects a detailed retrieval solution, but its elaborate apparatus cannot complete the plain physical task. The maker turns to the Old Code.
+At the remote station's unfinished companion bay, a hatch panel has drifted beyond the robot's reach. The quantum robot projects a detailed retrieval solution, but its elaborate apparatus cannot complete the plain physical task. The maker turns to the Old Code.
 
 The camera stays with the same seed as the twelve construction stages accumulate. Rat seats the first brick. Ox establishes the load-bearing core. Tiger's angled joints transfer force. Rabbit's interlocks close the gaps. The remaining Zodiac stages add the companion's spine, movement, adaptation, finishing and guardian functions. Nothing is replaced by a sudden transformation: each connection remains visible as the same Crystal Block Dragon takes shape.
 
-The Dragon extends its segmented body across the bay, curls around the loose hatch panel and guides it back to the station's waiting frame. The proposed action uses the source blueprint's flexible spine and articulated construction; the exact movement rig remains to be designed and tested.
+The Dragon extends its segmented body across the bay, curls around the loose hatch panel and guides it back to the station's waiting frame. Its body braces the panel while the maker aligns and fastens the real hinges. The proposed action uses the source blueprint's flexible spine and articulated construction; the exact movement rig remains to be designed and tested.
 
-At the Moon-side TESTA facility, Sensei receives the station's new relay signal. He places a requested replacement fitting beside a small source-side zipper intake, actuates SEND, and the fitting travels through the brass-toothed seam to the specified station work point. No giant portal opens; no second receiving portal is added. The station crew installs and tests the fitting.
+At the Moon-side TESTA facility, Sensei receives the station's new relay request. He places a needed replacement fitting beside a small source-side zipper intake, actuates SEND, and the fitting travels through the brass-toothed seam to the specified station work point. No giant portal opens; no second receiving portal is added. The station crew installs and tests the fitting. The Dragon holds the assembly steady while the connection is checked.
 
-**SENSEI (proposed dialogue):** “One seed. Twelve layers. A companion built to work. Welcome to TO WORLD, Crystal Block Dragon.”
+**SENSEI (proposed dialogue, delivered as part of this proposed bridge):** “One seed. Twelve layers. A companion built to work. Welcome to TO WORLD, Crystal Block Dragon.”
 
-The scene closes on the repaired hatch, the Dragon beside the workstation, and the relay remaining active.
+The scene closes on the repaired hatch, the Dragon beside the workstation, and the relay remaining active. An individual Aurora Blossom vessel may be introduced in a later shot as a visiting research/support ship only if its docking relationship is approved; it is not required to make this first bridge work.
 
 **Production boundary:** this is a separate bridge-scene proposal for the micro-story. It is not silently inserted into the 30-minute *Man in the Moon* treatment or the canonical 74-scene / 8:38 ZIPPER master. Its exact timing, station identity, Aurora Blossom appearance, Dragon abilities and Sensei dialogue require owner approval before being treated as production canon.
 
