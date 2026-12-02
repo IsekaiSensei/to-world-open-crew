@@ -46,11 +46,9 @@ The 31 October 2026, 30-minute treatment presents the Man in the Moon moving con
 
 This provides documented construction and operations material for a connected workshop/factory/relay base: rooms, production stations, tools, material sources, intake points, controls, inspection, release, and network access. Preserve the treatment's 30-minute format and the separate 74 × 7-second ZIPPER master; do not silently combine, retime or replace them.
 
-**Crystal Block Dragon — one seed, twelve functional forms**
+**Dragon / Zodiac / TO DOG — multiple uses, one connected design language**
 
-The Zodiac Companion sources describe a progressive construction story beginning with the Rat's first brick, then load-bearing structure, angled brackets, interlocking logic, dragon identity/ornament, curved spine, movement and the remaining Zodiac functions. The separately catalogued WORLD1 154–164 approved appendix explicitly records **one companion, twelve forms**, with the Dragon as the combined result and the Dragon Dyson relay as the integrated construction. The Dragon is not twelve unrelated pets. Its build material includes a foundation, structural frame, functional components, connection/continuity checks, power and receiver checks, and an integrated relay acceptance check.
-
-This is directly relevant to base-building because the narrative teaches construction through the sequence of actual parts and functional stages. The zodiac blueprint is a design/story reference; it does not, by itself, prove a physical bill of materials, runtime system or completed installation. The uncut 001–164 recovery file separately warns that its 101–164 material contains AI-authored material under audit. Do not promote that entire recovery range to owner-approved canon; use the separately identified approved 154–164 appendix for its own stated scope.
+“Dragon” is used in several places and forms. Do not collapse every use into one creature, job, machine, ruler, companion or station. The twelve Zodiac archetypes, the Crystal Block Dragon companion, the Dragon construction stage, the Dragon Dyson relay, the TO DOG power-station Dragon, the CIV4 world-building Dragon, and the Dragon in its own realm must each be read in their own context. The established connecting phrases are: **“ONE SEED • TWELVE LAYERS • INFINITE FORMS,” “The Dragon is the whole we made,”** and **“Every animal earned its trade.”** The detailed distinctions and modular parts are recorded below.
 
 **Aurora Blossom — modular vessel and combined habitat form**
 
@@ -74,126 +72,128 @@ The DeepSeek comparison is useful as a discovery aid: it recognizes the Crystal 
 
 #### The supplied micro-story premise
 
-The prompt describes a man working aboard a space station with an extremely advanced quantum robot. A hatch door drifts away. The robot is too over-engineered to perform the simple retrieval task. The man consults an older construction code based on the Chinese Zodiac and uses it to print the Crystal Block Dragon, a modular companion.
+The prompt describes a man working aboard a space station with an extremely advanced quantum robot. A hatch door drifts away. The robot is too over-engineered to perform the simple retrieval task. The man consu### Dragon is used in many places and forms — keep each context intact
 
-This is the micro-story the supplied prompt wants connected to the TESTA / Man in the Moon macro-story. The complete original fable manuscript or screenplay has not yet been located in the source material available for this review. Do not claim that this premise is already a scene in the 30-minute *Man in the Moon* treatment; that treatment does not name the Crystal Block Dragon.
+**“Dragon” is not one universal name for one object.** It appears as a Zodiac animal/archetype, a construction stage, a modular companion, a compiled world-building form, an integrated relay/transfer station, a TO DOG power station, and a ruler in a separate realm. These uses may share design language, but do not identify them as the same entity unless the specific source says so.
 
-#### Verified construction anchors for the bridge
+#### 1. The twelve Zodiac animals — each has its own work
 
-The existing Crystal Block Dragon / Zodiac visual sources describe **one living companion** built progressively through twelve Zodiac chapters, not twelve unrelated pets. The construction language already recorded on those sources is:
+The twelve are **Dog, Pig, Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey and Rooster**. These are functional animal archetypes, not twelve costumes for one character. Their established work is:
 
-1. **Rat — The First Brick:** foundation, origin, precise placement.
-2. **Ox — Load-Bearing Walls:** body core, stability, endurance.
-3. **Tiger — Angled Brackets:** joints, articulation, force transfer.
-4. **Rabbit — Interlocking Bond:** hidden interlocks, wiring/logic-node integration, fluid movement.
-5. **Dragon — Ornamental Stonework:** identity, expression and signature form.
-6. **Snake — Curved Spine & Tail:** flexibility, flow and connection.
-7. **Horse — Motion & Momentum:** locomotion and purposeful movement.
-8. **Goat — Flush Stretchers:** balance and structural harmony.
-9. **Monkey — Modular Variations:** adaptation and changing forms.
-10. **Rooster — Mortar & Joints:** finishing, precise joints and expressive detail.
-11. **Dog — The Loyal Guardian:** protection, partnership and exploration.
-12. **Pig — Completed Temple:** home, completion and a new beginning.
+| Animal | Established work | What the work means |
+|---|---|---|
+| **DOG** | **Assemble** | Builder, maintainer, repairer and pack coordinator. DOG is the hands and eyes that inspect, fit, connect and put parts to work. |
+| **PIG** | **Digest** | Civilization-scale material metabolism: sorting, crushing, grinding, wetting, heating, fermentation, inoculation and waste recovery. Compactors prepare streams for the next processable state; Pig is not magic that digests every substance. |
+| **RAT** | **Recover** | Salvage, access, disassembly, tunnels, retrieval and hidden infrastructure. Nest-to-chest, access routes and tiny-part recovery belong to this thread. Mouse can help retrieve tiny parts or bullets; Mouse is not automatically a thirteenth Zodiac animal. |
+| **OX** | **Bear** | Traction, heavy carrying, foundations and mobile workshop. OX carries the workshop but cannot move and operate stationary heavy equipment at the same time. First OX brings furnace, power hammer and welding capacity; DOG plus OX later opens glass and molding work. |
+| **TIGER** | **Cut** | Cutting, breaching, machining, thermal processing and controlled destructive force. |
+| **RABBIT** | **Preserve** | Rescue, medicine, evacuation, propagation, genetics and ecosystem continuity. |
+| **DRAGON** | **Compile** | Compiler and world builder. Plans and contributions become connected, inhabited structures and infrastructure. This is the Dragon's established work in the TO DOG archetype / command framework, not a definition that replaces every other Dragon use. |
+| **SNAKE** | **Water / Scissors position; general work definition remains open** | Its place in the command matrix is established. Do not invent a universal profession from the companion blueprint's Snake construction stage. |
+| **HORSE** | **Courier** | Materials, messages, parts and structures move along actual routes. |
+| **GOAT** | **Air / Rock position; general work definition remains open** | Its place in the command matrix is established. Do not invent a universal profession from the companion blueprint's Goat construction stage. |
+| **MONKEY** | **Modkey** | Moderator of keys and commands. The player suggests; the moderator handles command state. Gremlins arise from bad command states. |
+| **ROOSTER** | **Air / Paper position; general work definition remains open** | Its place in the command matrix is established. Do not invent a universal profession from the companion blueprint's Rooster construction stage. |
 
-The separately identified WORLD1 154–164 approved appendix records one companion, twelve functional stages/forms, and the integrated Dragon Dyson relay. Its final stages include continuity/frame checks, power and receiver checks, routing selection and integrated acceptance. Keep the **Crystal Block Dragon companion** distinct from the **Dragon Dyson relay infrastructure**: the companion is not automatically the whole station or relay.
+**Other crew roles do not add extra Zodiac animals:** Phoenix governs body reclaim / rebirth; Chickens dispense and distribute parts; Wolf is used in scout/recon material; Mouse has a micro-recovery thread. Keep these where their own source material places them. Do not silently insert them into the twelve or use them to replace one of the twelve.
 
-The existing ZIPPER sequence also contains two directly relevant seven-second source scenes:
-- **ZIPPER 038 — THE FAIRY'S BASE:** a D12 seed, a 154-node lattice assembled before the outer surface, a crystal membrane, energy veins following real connections, and activation.
-- **ZIPPER 039 — THE FIRST BRICK:** a Rat-pattern seed wakes at the mason's bench; an Earth Fairy seats one brick into an interlocking bracket; a small zipper opens beside the tools; the module passes through and the first load-bearing brick locks into the companion foundation.
+#### 2. The Zodiac command matrix is a separate view of the same twelve
 
-These are existing source scenes, not permission to rewrite their dialogue, timing, or continuity.
+The command framework pairs three action roots with four physical domains. It is not the same thing as the companion's twelve build stages, the Five Elements, the five Starforge module types, or the material families.
 
-#### 1. The Old Code / Zodiac Seed — what is supported and what remains open
+| Command root | Earth / Mass | Air / Motion | Fire / Heat-Energy | Water / Fluid |
+|---|---|---|---|---|
+| **Paper / Inspect** | DOG | ROOSTER | DRAGON | PIG |
+| **Scissors / Develop-Remove** | RAT | MONKEY | TIGER | SNAKE |
+| **Rock / Place** | OX | GOAT | HORSE | RABBIT |
 
-**Supported:** the Zodiac is an existing twelve-stage construction sequence for the Crystal Block Dragon. Its visual blueprint maps the stages to foundation, load-bearing structure, brackets, interlocks, expression, flexibility, motion, adaptation, finishing, guardianship and completion. This supports an in-universe explanation of the Zodiac as a mnemonic for constructing one modular living-geometry companion from a seed.
+**Void** means Cancel, Wait, Clear or Preserve. Void is not Remove. The input pipeline remains: **device → semantic verb → physical domain → target state → tool/settings → acting body**.
 
-**Not yet verified:** the claim that the Chinese Zodiac is the foundational architecture of “Asian Sector” quantum computers, or that Sensei originally encoded all twelve layers into the TESTA factory's World Seed. The supplied prompt asks these questions; the available sources do not establish those answers as fact.
+#### 3. The Crystal Block Dragon — one modular companion
 
-**Story proposal for owner review — “The Twelve Joints of the World Seed”:** Before the World Seed knew the shape of a companion, it held one crystal seed and twelve marks. Each mark remembered a builder's task: Rat placed the first brick; Ox taught the frame to bear weight; Tiger taught brackets to transfer force; Rabbit closed the hidden joints; Dragon gave the whole structure its expressive identity; Snake taught the spine to bend; Horse gave it motion; Goat balanced the structure; Monkey allowed modular variation; Rooster finished the joints; Dog made the companion a guardian; and Pig completed the home. The seed did not hatch twelve separate animals. Each stage added a lasting function to the same growing companion. When the sequence was complete, the one companion could assume its Dragon form. In this proposed myth, Sensei preserves the twelve-stage construction grammar in the TESTA World Seed so a maker can build and test a companion from real parts rather than summon a finished creature.
+The **GERTECH LAB — CRYSTAL BLOCK DRAGON / CF-DRG-001** sheet describes a **“MODULAR • LIVING COMPANION”** for **Play • Learn • Explore • To World**. Its words are: **“ONE SEED • TWELVE LAYERS • INFINITE FORMS”** and **“COLOR IS WHAT / SHAPE IS WHAT IT DOES.”**
 
-This myth is a proposed in-universe explanation derived from the existing Zodiac construction sheet. It does not establish that real-world quantum computers use the Chinese Zodiac. The “Asian Sector quantum computer” connection remains an optional fictional setting idea pending owner approval.
+The blueprint's own specifications and parts language:
+- **Class:** modular living construct; **Role:** companion / explorer.
+- **Blueprint dimensions:** 350 mm sitting / 480 mm standing; 600 mm body / 850 mm with tail extended.
+- **Materials and joints:** translucent crystal blocks and gold-alloy / gold-harmonic connectors.
+- **Named component vocabulary:** base block / angle-lock, curve block, joint node, head module, spine nodes, leg module, foot nodes, tail block, spine block, wing block and special block.
+- **Wings:** optional configurations, not an automatic requirement for every form.
+- **Functions on the sheet:** play, learn, explore and assist; the sheet describes its AI manner as simple, friendly and curious.
+- **Expression:** neutral, happy, curious, excited, playful and sleepy face references.
+- **Reconfiguration cues:** compact form, unfold, extend body, deploy tail and active form; the sheet also shows **Stretch** and **Curl** poses.
+- **Named example forms:** Forest Dragon, Fire Dragon and Galaxy Dragon. These are forms shown in this companion design, not new Zodiac animals.
+- **Color:** adaptive / rainbow. Color is not a fixed animal job or a permanent element assignment.
 
-#### 2. The station's place in the network
+The companion sheet gives an actual modular vocabulary. It is not permission to claim every block fits every socket, that every part is independently powered, or that a specific animation/rig has already been implemented.
 
-The supplied premise places the maker and the Crystal Block Dragon at a space station. The 30-minute Man in the Moon treatment establishes the larger TESTA / GERTECH relay network, the lunar factory, source-side zipper deliveries, Dyson habitats, starships, spawn points and connected worlds.
+#### 4. The twelve Zodiac construction stages on the Crystal Block Dragon sheet
 
-**Unresolved:** the station's exact name, orbital location and formal network classification have not been established.
+The companion blueprint uses the twelve animal names as a **build sequence**. That sequence is not the same table as the animals' general TO DOG work roles. In particular, the blueprint's **Dragon stage** is ornamental stonework, identity, expression and soul; the general Zodiac archetype's **DRAGON — Compile** remains a different functional view. Keep both.
 
-**Preferred bridge proposal for owner review:** make it a **remote GERTECH research / maintenance outpost connected to the TESTA relay network**, with a local workstation and unfinished companion bay. It is not the central lunar TESTA factory and not a second universal hub. Sensei and TESTA remain the upstream manufacturing / relay origin; the station is the local place where the Crystal Block Dragon is built, tested and put to work. This arrangement joins the micro-story to the macro-network without collapsing the station, Moon factory and Dragon Dyson relay into one location or object.
+| Build stage | Blueprint contribution |
+|---|---|
+| **1. Rat** | The first crystal block / first brick; precise placement and the spark of the companion. |
+| **2. Ox** | Load-bearing walls; stability and endurance. |
+| **3. Tiger** | Angled brackets; joints and structural force transfer. |
+| **4. Rabbit** | Interlocking bond; hidden interlocks and connection. |
+| **5. Dragon** | Ornamental stonework; identity, expression and soul. The blueprint's “Dragon Wall” reference is a construction/identity stage, not the whole Dragon Dyson relay. |
+| **6. Snake** | Curved spine and tail; flow, flexibility and connection. |
+| **7. Horse** | Dynamic motion; momentum, exploration and purposeful movement. |
+| **8. Goat** | Flush stretchers; harmony, balance and exterior form. |
+| **9. Monkey** | Modular variations; adaptability, playfulness and multi-form use. |
+| **10. Rooster** | Mortar and joints; detail, order, precision and completion. |
+| **11. Dog** | Loyal guardian; protection, loyalty and partnership. |
+| **12. Pig** | Completed temple; abundance, home and new worlds. |
 
-The film's zipper physics must remain intact: an ordinary material delivery uses a small gold seam with visible brass teeth at the source, directly beside or above the gathered item. The material passes through the intake after the send control is actuated; the result arrives at the specified destination; the source-side intake closes after delivery. Do not replace this with a giant sky portal or add an extra receiving portal. The separate PORTAL exception remains distinct.
+This sheet therefore gives Snake, Goat and Rooster specific **contributions inside this companion's construction sequence**, even though their general Zodiac professions remain open in the wider TO DOG role table. Do not erase either statement or turn a build-stage contribution into a universal profession.
 
-The treatment establishes working fairies as collection and delivery technicians. The cleanest current role separation is therefore: fairies operate the established courier / ZIPPER delivery sequence; the Dragon is the station's modular construction, handling and maintenance companion. The Dragon does **not** receive an invented ability to open or maintain ZIPPER seams. Any direct Dragon maintenance of a seam remains unresolved. Sensei's separately recorded specializations as Robot Fleet Coordinator and Space Habitat Maintainer provide relevant role context, but they do not automatically assign those duties to the Dragon.
+#### 5. The assembled Dragon / Dragon Dyson relay — the twelve functions together
 
-#### 3. The Dragon's work and material sources
+The approved **WORLD1-154–164** sequence uses another Dragon expression. Its language is explicit:
 
-The source blueprints support a single companion with a modular, articulated body: a foundation, body core, joints, interlocking structure, curved spine and tail, movement, adaptive forms, finishing and guardian function.
+- “Twelve jobs are counted in this frame.”
+- “Not twelve new pets with twelve new names.”
+- “The Dragon is the whole we made.”
+- “Every animal earned its trade.”
+- “One seed → twelve functional forms → Dragon Dyson relay.”
 
-**Proposed practical uses for owner review, derived from those documented structures:**
-- **Stretch:** extend the segmented spine to bridge a gap or reach a displaced component.
-- **Curl:** coil the flexible spine or tail around a loose panel, tool or structural member to retrieve, brace or hold it.
-- **Fly:** deploy the documented wing architecture for lift or controlled movement in the station environment. The exact flight envelope and wing configuration remain to be specified.
-- **Light Form:** expose or illuminate the internal crystal / gold lattice so the maker can inspect joints, connections and damage. This is a proposed visual/functional mode, not an established named form in the existing source sheets.
+WORLD1-157 counts the twelve function-stage stations on the **same assembled form**; WORLD1-158 checks continuous electrical and mechanical coupling; WORLD1-159 tightens the final coupling that makes one integrated Dragon relay assembly. Its end-state calls this **“ONE integrated multi-tier transfer station, not a 13th beast.”**
 
-These proposed actions make the Dragon useful for the fable's simple hatch-recovery problem without turning it into a second universal courier or a replacement for the company's one universal android product. The hatch retrieval, station-task list and named forms still require owner approval.
+The relay sequence also records its own working systems:
+- Protected input power and an approved test load.
+- Four-output routing: **microwave, plasma, laser and heat**. The source says to choose by task and recipient; this routing law is **not animal-specific**.
+- The conductor / semiconductor / conductor hierarchy.
+- Receiver placement and measured load pacing.
+- Continuity and frame-test instruments.
+- One connected system with all twelve functional roles accounted for.
 
-The Man in the Moon treatment names collection/delivery sources including the Sun, ocean/dock, thundercloud, comet, jet stream, asteroid, starbeam, technical rack, crystal tree and planting bench. A separate ZIPPER 042 source scene places a luminous Sea of Mana between a merging nebula and a black-hole boundary and shows a Fairy collecting and delivering a current of it.
+This is the integrated whole made by all the animal work. It does not mean that the Zodiac Dragon archetype alone performs all twelve jobs. It does not mean twelve new pets, twelve unique fusion machines or an extra thirteenth beast. The exact physical relationship between the small Crystal Block Dragon companion and the large Dragon Dyson relay is not to be forced into one identity or split into unrelated systems without the relevant source/owner decision. The shared one-seed / modular / connected-function language is explicit; the scale and artifact identity must be read from the scene.
 
-**Not established:** mining from inside black holes, harvesting specific black-hole materials, or a catalog of matter collected from galaxies. The Sea of Mana scene supports a current near a black-hole boundary, not black-hole mining. Do not invent exotic ores or cargo types and present them as existing canon.
+#### 6. Other Dragon appearances that must stay in their own settings
 
-#### 4. Aurora Blossom and the station
+- **TO DOG solar power-station Dragon:** the November 8 TO DOG lead concept has a metal android with working solar wings riding a metal Dragon power station. The wings collect sunlight; docking transfers electricity to the Dragon's power system and storage; the Dragon aims a beam to an exposed mine receiver; cables carry the received electricity underground to Rabbit digging equipment, pumps and chargers. The beam does not pass through opaque rock. This is the TO DOG solar-power path, not automatically the Crystal Block Dragon companion or the Dragon Dyson relay.
+- **GERTECH CIV4 world-building Dragon:** the rainbow construction reference shows a huge gold/steel segmented Dragon with blue illumination above a multi-ring world structure, with a Fairy reading a technical book. This is the civilizational-scale Dragon / Compile world-building expression. The image does not define every individual Zodiac mount or prove all rings, power paths or mechanisms.
+- **Dragon's realm ruler:** the TO DOG World Book describes a Dragon with a Zeus-like role in its own realm. Apparent golden coins there are living golden crab attendants. That realm's Dragon is not automatically the Zodiac DRAGON — Compile, the Dragon Dyson relay, the solar power station or the Crystal Block companion.
+- **Dovahcrab / Cody:** Dovahcrab is Cody's persona. Finding “the dovah” in that story means Cody; it is not finding the Zodiac Dragon.
+- **General dragon forms and other story uses:** keep the actual title, realm, machine, animal, mount, companion or scene attached to the word. Shared word or visual resemblance does not establish shared identity. GERTRON, the living turtle, is not automatically any Dragon.
 
-The Aurora Blossom source document establishes:
-- individual floral ships for exploration, research and support;
-- closed and open configurations;
-- a central core chamber with research and living spaces;
-- autonomous docking and synchronization;
-- a Blossom Union in which multiple ships combine into a larger research, habitat or defense platform;
-- source terminology for the Ovary Engine Pod, Uterus Core and Fallopian Tube Structure as biomorphic design language.
+#### 7. Parallel modular systems — keep their counts and jobs separate
 
-This makes Aurora Blossom a grounded modular-vessel and habitat construction strand. The existing blueprint explicitly supports individual exploration/research/support ships, docking and synchronization, and a larger combined research/habitat/defense platform.
+- The saved **Wood Rat Fairy Evolution Tree** describes a different progression: Spark → Quartz Seed → Lattice → Fairy, with Solid / Crystal / Pure Light branches, and a 12-animal × 5-element set of 60 combinations (Wood, Fire, Earth, Metal and Water). Keep this as its own Fairy/elemental design reference. It is not the Crystal Block Dragon's twelve construction layers, not the TO DOG's 3×4 command matrix and not the five RPSV/domain or Starforge module systems.
+- The **Starforge** module vocabulary is Sucker, Thruster, Inhabitor, Frame and Power. Tiger, Bull, Dragon, Rabbit, Turtle and Ship are shown as possible forms in that modular platform image. A Dragon form here is a configuration made from modules, not a Zodiac role assignment.
+- **F1–F4** material families and the five-fold Time / Thought / Matter / Energy / Void cosmology are separate records. Do not add their counts to the Zodiac or treat the cosmological Void as automatically identical to the RPSV command.
+- Role mergers may produce teams and specialties. Exact team membership, team sizes, fusion-machine names, recipes and far-future assemblies remain open. Do not invent twelve unique fusions just because there are twelve Zodiac archetypes.
 
-**Preferred relationship proposal for owner review:** an individual Aurora Blossom support/research vessel could dock at the remote GERTECH outpost, synchronize with its docking interface and deliver or exchange modular construction supplies. Crystal blocks and gold-alloy nodes are candidate cargo because they are already part of the Dragon / GERTECH construction vocabulary; the Aurora Blossom source does not itself specify that cargo manifest. Multiple Blossom ships could later combine into a larger habitat or research platform if that larger structure is needed.
+#### 8. How this helps explain TO DOG
 
-**Unresolved:** whether an Aurora Blossom vessel is actually assigned to this station, whether it transports the Dragon's crystal blocks or gold-alloy nodes, and whether it appears in the Man in the Moon film's 30-minute story map. These exact plot and cargo relationships remain proposals until an owner source or explicit approval establishes them.
+**TO DOG IS TO BUILD.** DOG is the assembler, maintainer and coordinator: the physical hands and eyes doing the local work. The other animal functions make the larger work possible: recovering material, bearing and moving heavy equipment, cutting and processing, preserving living systems, carrying supplies and moderating commands. Dragon/Compile makes the connected result legible as a world or infrastructure rather than leaving the player with isolated jobs and machines.
 
-#### Proposed bridge scene — not inserted into an existing locked script
+This is why the Dragon is a way to understand TO DOG: it shows how DOG's small, practical actions connect to the work of the whole crew and can scale into a functioning world. It does **not** replace DOG, collapse the twelve roles into one animal, or imply that the player starts with the whole civilization. TO DOG's opening, accessible parts, physical work and earned capabilities still matter.
 
-**Working title: “THE FIRST COMPANION / WELCOME TO THE NETWORK”**
+The work sequence stays grounded: **salvage → sort → reform → fabricate → assemble → test → deploy**. A higher technology level coordinates and scales these verbs; it does not make cutting, carrying, cleaning, connecting, gardening or ordinary repair obsolete.
 
-At the remote station's unfinished companion bay, a hatch panel has drifted beyond the robot's reach. The quantum robot projects a detailed retrieval solution, but its elaborate apparatus cannot complete the plain physical task. The maker turns to the Old Code.
-
-The camera stays with the same seed as the twelve construction stages accumulate. Rat seats the first brick. Ox establishes the load-bearing core. Tiger's angled joints transfer force. Rabbit's interlocks close the gaps. The remaining Zodiac stages add the companion's spine, movement, adaptation, finishing and guardian functions. Nothing is replaced by a sudden transformation: each connection remains visible as the same Crystal Block Dragon takes shape.
-
-The Dragon extends its segmented body across the bay, curls around the loose hatch panel and guides it back to the station's waiting frame. Its body braces the panel while the maker aligns and fastens the real hinges. The proposed action uses the source blueprint's flexible spine and articulated construction; the exact movement rig remains to be designed and tested.
-
-At the Moon-side TESTA facility, Sensei receives the station's new relay request. He places a needed replacement fitting beside a small source-side zipper intake, actuates SEND, and the fitting travels through the brass-toothed seam to the specified station work point. No giant portal opens; no second receiving portal is added. The station crew installs and tests the fitting. The Dragon holds the assembly steady while the connection is checked.
-
-**SENSEI (proposed dialogue, delivered as part of this proposed bridge):** “One seed. Twelve layers. A companion built to work. Welcome to TO WORLD, Crystal Block Dragon.”
-
-The scene closes on the repaired hatch, the Dragon beside the workstation, and the relay remaining active. An individual Aurora Blossom vessel may be introduced in a later shot as a visiting research/support ship only if its docking relationship is approved; it is not required to make this first bridge work.
-
-**Production boundary:** this is a separate bridge-scene proposal for the micro-story. It is not silently inserted into the 30-minute *Man in the Moon* treatment or the canonical 74-scene / 8:38 ZIPPER master. Its exact timing, station identity, Aurora Blossom appearance, Dragon abilities and Sensei dialogue require owner approval before being treated as production canon.
-
-#### Decisions still required before this bridge can become locked story
-
-- Original fable manuscript/source and exact station scene.
-- Station name, location and TESTA / GERTECH network role.
-- Whether “Asian Sector” quantum computers and Sensei's World Seed encoding are canon, proposal or rejected.
-- The Dragon's approved movement forms and first station task.
-- Whether the Dragon performs any relay-maintenance work.
-- Whether the Aurora Blossom docks at this station and what it carries.
-- Which material or component is used for the proposed Sensei ZIPPER delivery.
-- Whether and where the bridge scene belongs in the wider film/series continuity.
-
-Keep these open items visible. Do not turn a question in the DeepSeek prompt, a proposed scene, or an assistant's explanation into an owner-approved fact.
-
-### Earlier source anchors
-
-* **26 October 2026:** Owner requested the five Stellar Cuddlers and accepted the five-color set: Blue, White, Yellow, Orange, Red.
-* **29 October 2026:** Owner stated, “the fairies are stellar cuddlers.” Related owner-stated lore connected fairies, Dyson nodes, satellites that appear as angels, and cooperative living-system traits.
-* **3 November 2026:** Owner identified the preferred exotic visual direction as the look they had been trying to achieve for the Stellar Cuddlers.
-* **22 November 2026:** Owner resumed “building Space AI Force 1”; the surrounding direction included a Space Force Cabin / AI Command Bridge, Gummy Crystal Corvette, Cosmos Whale, and an AI crew. The owner specified Gemini as CO and ChatGPT as XO, with Google/Drive as part of the ship space. This earlier Space AI Force 1 / ship-and-crew history is connected source material to reconcile within this same world concept. Preserve its distinct names, including the Space Force Cabin / AI Command Bridge, Gummy Crystal Corvette, and Cosmos Whale. The exact relationship between the ship, its crew, and the fairy/agent team remains open unless the source material establishes it; do not erase or rename those elements.
+orce Cabin / AI Command Bridge, Gummy Crystal Corvette, Cosmos Whale, and an AI crew. The owner specified Gemini as CO and ChatGPT as XO, with Google/Drive as part of the ship space. This earlier Space AI Force 1 / ship-and-crew history is connected source material to reconcile within this same world concept. Preserve its distinct names, including the Space Force Cabin / AI Command Bridge, Gummy Crystal Corvette, and Cosmos Whale. The exact relationship between the ship, its crew, and the fairy/agent team remains open unless the source material establishes it; do not erase or rename those elements.
 
 ### Canon boundary
 
