@@ -1,0 +1,22 @@
+{
+  "id": "mesh-four-lenses",
+  "title": "TO WORLD Mesh & Four Lenses",
+  "summary": "One underlying mesh and four ways to engage with it.",
+  "status": "Owner Reconstruction",
+  "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+  "categories": [
+    "world-foundations",
+    "gertech-engineering"
+  ],
+  "tags": [
+    "mesh",
+    "Fantasy",
+    "Science",
+    "Manufacturing",
+    "Virtual",
+    "spawner"
+  ],
+  "source_path": "recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md"
+}
