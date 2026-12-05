@@ -119,6 +119,19 @@
       related:["grok-bot-geometry","world-bible"]
     },
     {
+      id:"dryad-node", title:"Dryad Field Node", type:"Field-guide node",
+      status:"PUBLIC-RELAY-PENDING",
+      summary:"An interactive field-guide node reserved for a source-verified Dryad entry. No lore or artwork is invented here.",
+      tags:["Dryad","field guide","node","lore"],
+      body:[
+        "This entry reserves a stable, accessible node in the field guide. In the complete World Book, the node will reveal a short lore preview on pointer hover, tap and keyboard focus, then link to the complete source-verified entry.",
+        "The original handoff requires approved artwork to be displayed with a semantic image element, useful alternative text and a retrievable public asset URL. That image and the full lore packet have not been added to this public branch.",
+        "Until those sources are provided, the field node stays text-only and explicitly pending. This prevents a decorative placeholder from being mistaken for an approved character or canon entry."
+      ],
+      sourceIds:[],
+      related:["world-bible","gold-crab-vault"]
+    },
+    {
       id:"control-group-assay", title:"Control-Group Assay Reconstruction · 13 November", type:"Source record",
       status:"PUBLIC-RELAY-PENDING",
       summary:"The working record is maintained outside this public index. A public-safe relay has not been provided.",
