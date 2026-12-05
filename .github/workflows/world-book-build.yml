@@ -1,0 +1,65 @@
+name: TO WORLD Wiki Build
+
+on:
+  pull_request:
+    paths:
+      - "world-book/**"
+      - "index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build wiki index
+        run: python world-book/build_index.py
+
+      - name: Check browser JavaScript syntax
+        run: node --check world-book/assets/app.js
+
+      - name: Validate content records and search index
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("world-book")
+          index = json.loads((root / "data/index.json").read_text(encoding="utf-8"))
+          chapters = json.loads((root / "data/world-bible-chapters.json").read_text(encoding="utf-8"))
+          assert len(index["articles"]) >= 16, "Expected source-backed and ready-to-populate article records"
+          assert len(index["categories"]) == 8, "Expected eight browse categories"
+          assert len(chapters["chapters"]) == 37, "World Bible index must preserve all 37 catalog entries"
+          statuses = {"Canon", "Owner Reconstruction", "Proposal", "Open Question"}
+          assert all(a.get("status") in statuses for a in index["articles"]), "Unknown visible article status"
+          assert all("provenance" in a for a in index["articles"]), "Provenance must remain separate"
+          fulltext = " ".join(a.get("search_text", "") for a in index["articles"]).lower()
+          assert "holobionet" in fulltext, "Full-text search index is missing Holobionet"
+          assert "chalk" in fulltext, "Full-text search index is missing Chalk"
+          assert any(not c["article_ids"] for c in index["categories"]), "Empty category shelves must be supported"
+          assert len(index.get("gallery", [])) >= 1, "Gallery needs at least the owner-supplied cover record"
+          print(f"Validated {len(index['articles'])} articles, {len(index['categories'])} categories, {len(index['gallery'])} gallery records, {len(chapters['chapters'])} World Bible chapters.")
+          PY
+
+      - name: Upload reviewable static site
+        uses: actions/upload-artifact@v4
+        with:
+          name: to-world-wiki-preview
+          path: world-book/
+          if-no-files-found: error
+          retention-days: 14
