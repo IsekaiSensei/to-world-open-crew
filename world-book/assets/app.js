@@ -97,8 +97,8 @@ function recent(){
  const cards=el("div","cards");db.articles.filter(a=>a.history_url).forEach(a=>{const card=el("section","card");card.append(el("strong","",a.title),metaLink("View page history ↗",a.history_url));cards.append(card)});sec.append(cards);view.append(sec);history.replaceState({route:"recent"},"","#/recent");
 }
 function inline(s){
- return s.replace(/\\[([^\\]]+)\\]\\((https?:[^)]+)\\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
- .replace(/\\*\\*([^*]+)\\*\\*/g,"<strong>$1</strong>")
+ return s.replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
+ .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
  .replace(/\\`([^\\`]+)\\`/g,"<code>$1</code>");
 }
 function markdown(md){
@@ -108,10 +108,10 @@ function markdown(md){
   if(line.startsWith("```")){flush();if(code){out.push("<pre><code>"+esc(codeLines.join("\n"))+"</code></pre>");codeLines=[];code=false}else code=true;continue}
   if(code){codeLines.push(line);continue}
   if(!line.trim()){flush();continue}
-  const h=line.match(/^(#{1,4})\\s+(.+)$/);
+  const h=line.match(/^(#{1,4})\s+(.+)$/);
   if(h){flush();let lvl=Math.max(2,h[1].length);out.push("<h"+lvl+">"+inline(esc(h[2]))+"</h"+lvl+">");continue}
-  if(/^\\s*[-*+]\\s+/.test(line)){if(!list)list={type:"ul",items:[]};para.length&&flush();list.items.push(line.replace(/^\\s*[-*+]\\s+/,""));continue}
-  if(/^\\s*\\d+\\.\\s+/.test(line)){if(!list)list={type:"ol",items:[]};para.length&&flush();list.items.push(line.replace(/^\\s*\\d+\\.\\s+/,""));continue}
+  if(/^\s*[-*+]\s+/.test(line)){if(!list)list={type:"ul",items:[]};para.length&&flush();list.items.push(line.replace(/^\s*[-*+]\s+/,""));continue}
+  if(/^\s*\d+\.\s+/.test(line)){if(!list)list={type:"ol",items:[]};para.length&&flush();list.items.push(line.replace(/^\s*\d+\.\s+/,""));continue}
   if(line.startsWith(">")){flush();out.push("<blockquote>"+inline(esc(line.slice(1).trim()))+"</blockquote>");continue}
   para.push(line.trim());
  }
@@ -172,7 +172,7 @@ function renderSearch(q){
 }
 function articleCard(a){const card=el("a","card","");card.href="#/article/"+a.id;card.append(el("strong","",a.title),el("p","",a.summary),statusTag(a.status));return card}
 function route(){
- const path=decodeURIComponent(location.hash.replace(/^#\\/?/,""));
+ const path=decodeURIComponent(location.hash.replace(/^#\/?/,""));
  if(!path)return renderHome();
  if(path==="all")return allPages();
  if(path==="categories")return categories();
