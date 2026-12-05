@@ -1,0 +1,20 @@
+{
+  "id": "ready-maker-one",
+  "title": "READY MAKER ONE: The Living World Becomes Cinema",
+  "summary": "The MMORPG / film objective and recognizable entry point into TO WORLD.",
+  "status": "Canon",
+  "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+  "categories": [
+    "stories-film"
+  ],
+  "tags": [
+    "MMORPG",
+    "film",
+    "cinema",
+    "persistent world"
+  ],
+  "source_path": "PROJECT_OBJECTIVE.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/PROJECT_OBJECTIVE.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/PROJECT_OBJECTIVE.md",
+  "featured": true
+}
