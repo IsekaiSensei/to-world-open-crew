@@ -159,6 +159,13 @@ async function articlePage(id){
  meta.append(el("p","", "Source path: "+(a.source_path||"Not recorded")));
  lower.append(toc,meta);sec.append(lower);
  const cats=el("p","");cats.append(document.createTextNode("Categories: "));catsFor(a).forEach(c=>cats.append(link(c.title,"#/category/"+c.id,"tag")));sec.append(cats);
+ if(a.related?.length){
+  const related=el("section","panel");
+  related.append(el("h2","","Related articles"));
+  const cards=el("div","cards");
+  a.related.map(findArticle).filter(Boolean).forEach(target=>cards.append(articleCard(target)));
+  related.append(cards);sec.append(related);
+ }
  view.replaceChildren(sec);history.replaceState({route:"article",id},"","#/article/"+id);
 }
 function renderSearch(q){
