@@ -299,8 +299,8 @@
     return "";
   }
 
-  function buildToc() {
-    const headings=[...content.querySelectorAll(".article-body h2,.article-body h3,.article-body h4")];
+  function buildToc(root) {
+    const headings=[...(root || content).querySelectorAll(".article-body h2,.article-body h3,.article-body h4")];
     if(!headings.length) return null;
     const box=document.createElement("section");
     box.className="contents-box";
@@ -367,9 +367,10 @@
     }
     article.append(body);
 
+    content.replaceChildren(article);
     const lower=document.createElement("div");
     lower.className="article-lower";
-    const toc=buildToc();
+    const toc=buildToc(article);
     if(toc) lower.append(toc);
     else lower.append(safeText("div","contents-box","This article has no section headings."));
     const meta=document.createElement("section");
