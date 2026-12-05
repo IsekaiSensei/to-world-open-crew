@@ -1,0 +1,21 @@
+{
+  "id": "game-standards",
+  "title": "Universal Game Standards",
+  "summary": "Shared data-driven standards for inventory, items, spawners, transitions and persistence.",
+  "status": "Canon",
+  "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+  "categories": [
+    "games-systems"
+  ],
+  "tags": [
+    "inventory",
+    "backpack",
+    "items",
+    "spawn points",
+    "save/load",
+    "transitions"
+  ],
+  "source_path": "GAME_STANDARDS.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/GAME_STANDARDS.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/GAME_STANDARDS.md"
+}
