@@ -1,0 +1,327 @@
+[
+  {
+    "id": "to-world",
+    "title": "TO WORLD",
+    "summary": "The shared world seed and connected creative universe.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "world-foundations"
+    ],
+    "tags": [
+      "shared world",
+      "world seed",
+      "interconnected gaming system",
+      "games",
+      "film"
+    ],
+    "source_path": "README.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/README.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/README.md",
+    "featured": true
+  },
+  {
+    "id": "ready-maker-one",
+    "title": "READY MAKER ONE: The Living World Becomes Cinema",
+    "summary": "The MMORPG / film objective and recognizable entry point into TO WORLD.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "stories-film"
+    ],
+    "tags": [
+      "MMORPG",
+      "film",
+      "cinema",
+      "persistent world"
+    ],
+    "source_path": "PROJECT_OBJECTIVE.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/PROJECT_OBJECTIVE.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/PROJECT_OBJECTIVE.md",
+    "featured": true
+  },
+  {
+    "id": "cosmology-foundation",
+    "title": "TO WORLD Cosmology Foundation",
+    "summary": "Owner-stated cosmological foundation and connected lore strands.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "cosmology-lore"
+    ],
+    "tags": [
+      "cosmology",
+      "origins",
+      "Holobionet",
+      "Providence",
+      "primordial races",
+      "unified agency"
+    ],
+    "source_path": "canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "featured": true
+  },
+  {
+    "id": "providence-holobionet",
+    "title": "PROVIDENCE / HOLOBIONET",
+    "summary": "Providence is the convergence; Holobionet names the integrated living network that emerges.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "cosmology-lore"
+    ],
+    "tags": [
+      "PROVIDENCE",
+      "HOLOBIONET",
+      "convergence",
+      "living network"
+    ],
+    "source_path": "canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "featured": true
+  },
+  {
+    "id": "gertech-world-layers",
+    "title": "GERTECH World Layers",
+    "summary": "The orbital, Gate, Workshop and WorldSeed governance layers.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "world-foundations",
+      "gertech-engineering"
+    ],
+    "tags": [
+      "orbital layer",
+      "Gate layer",
+      "Workshop layer",
+      "WorldSeed layer",
+      "four lenses"
+    ],
+    "source_path": "canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/GERTECH_WORLD_LAYERS_ADDENDUM_2026-11-26.md"
+  },
+  {
+    "id": "game-standards",
+    "title": "Universal Game Standards",
+    "summary": "Shared data-driven standards for inventory, items, spawners, transitions and persistence.",
+    "status": "Canon",
+    "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+    "categories": [
+      "games-systems"
+    ],
+    "tags": [
+      "inventory",
+      "backpack",
+      "items",
+      "spawn points",
+      "save/load",
+      "transitions"
+    ],
+    "source_path": "GAME_STANDARDS.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/GAME_STANDARDS.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/GAME_STANDARDS.md"
+  },
+  {
+    "id": "universal-game-schema",
+    "title": "Universal Game Schema",
+    "summary": "Machine-readable data contract for portable inventory, spawning, transitions and game state.",
+    "status": "Canon",
+    "provenance": "OWNER-SUPPLIED / PUBLIC-SOURCE",
+    "categories": [
+      "games-systems"
+    ],
+    "tags": [
+      "JSON",
+      "schema",
+      "machine-readable",
+      "game state"
+    ],
+    "source_path": "UNIVERSAL_GAME_SCHEMA.json",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/UNIVERSAL_GAME_SCHEMA.json",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/UNIVERSAL_GAME_SCHEMA.json"
+  },
+  {
+    "id": "game-task-register",
+    "title": "GERTECH Game Task Register",
+    "summary": "Current verification lane, separate design backlog and historical prototypes.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "games-systems",
+      "gertech-engineering"
+    ],
+    "tags": [
+      "task register",
+      "verification",
+      "build baseline",
+      "backlog"
+    ],
+    "source_path": "game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md"
+  },
+  {
+    "id": "to-dog-flow",
+    "title": "TO DOG: Play Flow & Projects",
+    "summary": "The existing TO DOG player flow and separately scoped build projects.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "games-systems"
+    ],
+    "tags": [
+      "TO DOG",
+      "Godot",
+      "player flow",
+      "projects",
+      "salvage",
+      "repair"
+    ],
+    "source_path": "game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md"
+  },
+  {
+    "id": "to-fairy-seed",
+    "title": "TO FAIRY: World Seed Instructions",
+    "summary": "The current TO FAIRY modular World Seed and save-memory direction.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "games-systems",
+      "world-foundations"
+    ],
+    "tags": [
+      "TO FAIRY",
+      "World Seed",
+      "modular construction",
+      "save file"
+    ],
+    "source_path": "game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md"
+  },
+  {
+    "id": "mesh-four-lenses",
+    "title": "TO WORLD Mesh & Four Lenses",
+    "summary": "One underlying mesh and four ways to engage with it.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "world-foundations",
+      "gertech-engineering"
+    ],
+    "tags": [
+      "mesh",
+      "Fantasy",
+      "Science",
+      "Manufacturing",
+      "Virtual",
+      "spawner"
+    ],
+    "source_path": "recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/recovery/TO_WORLD_MESH_FOUR_LENSES_SPAWNER_RECOVERY_2026-11-26.md"
+  },
+  {
+    "id": "orbital-network",
+    "title": "GERTECH Orbital Network Design",
+    "summary": "Orbital mechanics, orbital aggregation and vessel architecture interfaces.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "gertech-engineering"
+    ],
+    "tags": [
+      "orbital mechanics",
+      "vessels",
+      "solar power satellite",
+      "rendezvous"
+    ],
+    "source_path": "design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md"
+  },
+  {
+    "id": "scrolls-art-direction",
+    "title": "GERTECH Scrolls & Art Direction",
+    "summary": "Visual reference language, source geometry and functional art communication.",
+    "status": "Owner Reconstruction",
+    "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+    "categories": [
+      "art-field-guide",
+      "gertech-engineering"
+    ],
+    "tags": [
+      "Scrolls",
+      "art direction",
+      "reference system",
+      "geometry",
+      "assets"
+    ],
+    "source_path": "design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md"
+  },
+  {
+    "id": "chalk-biomineralization",
+    "title": "Chalk & Biomineralization",
+    "summary": "A surviving source strand names chalk, calcium carbonate, biomineralization and biological growth. The originating conversation is unrecovered.",
+    "status": "Open Question",
+    "provenance": "OWNER-STATED STRAND / ORIGINAL SOURCE UNRECOVERED",
+    "categories": [
+      "cosmology-lore",
+      "gertech-engineering"
+    ],
+    "tags": [
+      "Chalk",
+      "calcium carbonate",
+      "biomineralization",
+      "biological growth",
+      "recovery"
+    ],
+    "source_path": "canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+    "note": "Do not invent the missing wording, mechanism, sequence, or source attribution."
+  },
+  {
+    "id": "world-bible-index",
+    "title": "Shared Universe World Bible: 37-Chapter Index",
+    "summary": "The 37 chapter titles and source IDs, preserving catalog order. Chapter text stays in the owner-controlled World Bible.",
+    "status": "Owner Reconstruction",
+    "provenance": "OWNER-SUPPLIED CATALOG / PRIVATE SOURCE",
+    "categories": [
+      "world-foundations",
+      "cosmology-lore"
+    ],
+    "tags": [
+      "World Bible",
+      "37 chapters",
+      "Contents",
+      "source index"
+    ],
+    "source_path": "",
+    "source_url": "https://docs.google.com/document/d/1SRhJER-_9cWLGmtAYpVF3J3S4y0TyyMB/edit?usp=drivesdk",
+    "history_url": ""
+  },
+  {
+    "id": "assistant-agent-geometry",
+    "title": "Agent Geometry",
+    "summary": "A dedicated shelf for approved agent identities, roles and geometric records. No unverified mapping is assigned.",
+    "status": "Proposal",
+    "provenance": "PROPOSAL / AWAITING SOURCE RECORDS",
+    "categories": [
+      "agents-and-geometry"
+    ],
+    "tags": [
+      "agents",
+      "geometry",
+      "identities",
+      "seven gems"
+    ]
+  }
+]
