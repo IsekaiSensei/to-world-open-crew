@@ -16,5 +16,9 @@
   "source_path": "UNIVERSAL_GAME_SCHEMA.json",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/UNIVERSAL_GAME_SCHEMA.json",
   "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/UNIVERSAL_GAME_SCHEMA.json",
-  "format": "json"
+  "format": "json",
+  "related": [
+    "game-standards",
+    "to-dog-flow"
+  ]
 }
