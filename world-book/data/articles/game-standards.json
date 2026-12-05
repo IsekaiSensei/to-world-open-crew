@@ -17,5 +17,10 @@
   ],
   "source_path": "GAME_STANDARDS.md",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/GAME_STANDARDS.md",
-  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/GAME_STANDARDS.md"
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/GAME_STANDARDS.md",
+  "related": [
+    "universal-game-schema",
+    "to-dog-flow",
+    "to-fairy-seed"
+  ]
 }
