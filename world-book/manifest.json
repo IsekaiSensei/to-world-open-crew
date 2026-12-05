@@ -57,6 +57,13 @@
       "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/UNIVERSAL_GAME_SCHEMA.json",
       "kind": "public-schema",
       "status": "PUBLIC-SOURCE"
+    },
+    {
+      "id": "src-providence-holobionet",
+      "title": "TO WORLD Cosmology Foundation · Holobionet and Providence",
+      "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+      "kind": "public-canon-source",
+      "status": "PUBLIC-SOURCE"
     }
   ],
   "entries": [
@@ -124,21 +131,32 @@
       "source_ids": []
     },
     {
-      "id": "providence-holobionet",
-      "title": "PROVIDENCE / HOLOBIONET master",
-      "type": "source-record",
-      "status": "PUBLIC-RELAY-PENDING",
-      "path": "index.html#providence-holobionet",
-      "summary": "A public-safe Drive relay has not yet been supplied. No reconstructed or inferred content is shown here.",
-      "source_ids": []
-    },
-    {
       "id": "control-group-assay",
       "title": "Control-Group Assay reconstruction · 13 November",
       "type": "source-record",
       "status": "PUBLIC-RELAY-PENDING",
       "path": "index.html#control-group-assay",
       "summary": "A public-safe Drive relay has not yet been supplied. No reconstruction details are inferred in this index.",
+      "source_ids": []
+    },
+    {
+      "id": "providence-holobionet",
+      "title": "PROVIDENCE and HOLOBIONET",
+      "type": "entry",
+      "status": "OWNER-STATED",
+      "path": "index.html#providence-holobionet",
+      "summary": "Providence names the convergence; Holobionet names the integrated living network that emerges.",
+      "source_ids": [
+        "src-providence-holobionet"
+      ]
+    },
+    {
+      "id": "control-group-assay",
+      "title": "Control-Group Assay Reconstruction · 13 November",
+      "type": "source-record",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#control-group-assay",
+      "summary": "A public-safe relay has not yet been provided. The public index does not reconstruct the source.",
       "source_ids": []
     }
   ]
