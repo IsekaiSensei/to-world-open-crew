@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "title": "TO WORLD World Book",
+  "description": "Public-safe, source-linked reader index for TO WORLD. Draft authoring is local to the visitor's browser and does not publish canon.",
+  "updated": "2026-12-05",
+  "provenance_legend": [
+    {
+      "status": "OWNER-STATED",
+      "meaning": "Direct owner statement recorded in an accessible source."
+    },
+    {
+      "status": "OWNER-APPROVED",
+      "meaning": "Owner explicitly approved this material for the stated scope."
+    },
+    {
+      "status": "PUBLIC-SOURCE",
+      "meaning": "Linked public repository source; read the source for full detail."
+    },
+    {
+      "status": "PROPOSAL",
+      "meaning": "Idea or extension not promoted to canon."
+    },
+    {
+      "status": "UNVERIFIED",
+      "meaning": "Source, status, implementation or public-release state not yet verified."
+    },
+    {
+      "status": "PUBLIC-RELAY-PENDING",
+      "meaning": "Known working source exists outside this public index; public-safe relay has not been supplied."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cosmology-foundation",
+      "title": "TO WORLD Cosmology Foundation",
+      "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+      "kind": "public-canon-source",
+      "status": "PUBLIC-SOURCE"
+    },
+    {
+      "id": "src-project-compass",
+      "title": "Project Compass and Build Plan · 26 November 2026",
+      "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md",
+      "kind": "public-project-reference",
+      "status": "PUBLIC-SOURCE"
+    },
+    {
+      "id": "src-game-standards",
+      "title": "Game Standards",
+      "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/GAME_STANDARDS.md",
+      "kind": "public-technical-reference",
+      "status": "PUBLIC-SOURCE"
+    },
+    {
+      "id": "src-game-schema",
+      "title": "Universal Game Schema",
+      "url": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/UNIVERSAL_GAME_SCHEMA.json",
+      "kind": "public-schema",
+      "status": "PUBLIC-SOURCE"
+    }
+  ],
+  "entries": [
+    {
+      "id": "world-tree-atlas",
+      "title": "World Tree / Atlas",
+      "type": "chapter",
+      "status": "OWNER-STATED",
+      "path": "index.html#world-tree-atlas",
+      "summary": "TO WORLD is the shared world foundation; individual game and media branches are connected expressions of that world.",
+      "source_ids": [
+        "src-project-compass",
+        "src-cosmology-foundation"
+      ]
+    },
+    {
+      "id": "player-guide",
+      "title": "Old-School Player's Guide",
+      "type": "chapter",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#player-guide",
+      "summary": "A reader-first guide chapter. Controls and walkthroughs must be tied to current, verified game records.",
+      "source_ids": [
+        "src-game-standards"
+      ]
+    },
+    {
+      "id": "world-bible",
+      "title": "World Bible",
+      "type": "chapter",
+      "status": "PUBLIC-SOURCE",
+      "path": "index.html#world-bible",
+      "summary": "Public canon entries, source lineage and explicit truth-state boundaries.",
+      "source_ids": [
+        "src-cosmology-foundation"
+      ]
+    },
+    {
+      "id": "holobionet-foundation",
+      "title": "Primordial Races and the Holobionet",
+      "type": "entry",
+      "status": "OWNER-STATED",
+      "path": "index.html#holobionet-foundation",
+      "summary": "Distinct primordial constituents and their integration are not interchangeable with the separate material-family classification.",
+      "source_ids": [
+        "src-cosmology-foundation"
+      ]
+    },
+    {
+      "id": "grok-bot-geometry",
+      "title": "Grok Bot Geometry",
+      "type": "chapter",
+      "status": "PROPOSAL",
+      "path": "index.html#grok-bot-geometry",
+      "summary": "A structured place for bot identity and geometric roles. Unconfirmed assignments remain proposals.",
+      "source_ids": []
+    },
+    {
+      "id": "gold-crab-vault",
+      "title": "Gold Crab Vault / Art Reference Gallery",
+      "type": "chapter",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#gold-crab-vault",
+      "summary": "Public gallery index for approved art only. Private production masters and unapproved assets do not appear here.",
+      "source_ids": []
+    },
+    {
+      "id": "providence-holobionet",
+      "title": "PROVIDENCE / HOLOBIONET master",
+      "type": "source-record",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#providence-holobionet",
+      "summary": "A public-safe Drive relay has not yet been supplied. No reconstructed or inferred content is shown here.",
+      "source_ids": []
+    },
+    {
+      "id": "control-group-assay",
+      "title": "Control-Group Assay reconstruction · 13 November",
+      "type": "source-record",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#control-group-assay",
+      "summary": "A public-safe Drive relay has not yet been supplied. No reconstruction details are inferred in this index.",
+      "source_ids": []
+    }
+  ]
+}
