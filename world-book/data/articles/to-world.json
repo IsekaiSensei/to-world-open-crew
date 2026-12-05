@@ -17,5 +17,11 @@
   "source_path": "README.md",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/README.md",
   "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/README.md",
-  "featured": true
+  "featured": true,
+  "related": [
+    "ready-maker-one",
+    "cosmology-foundation",
+    "game-standards",
+    "world-bible-index"
+  ]
 }
