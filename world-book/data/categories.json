@@ -1,0 +1,42 @@
+[
+  {
+    "id": "world-foundations",
+    "title": "World Foundations",
+    "description": "The shared world, its governing layers and structural foundations."
+  },
+  {
+    "id": "cosmology-lore",
+    "title": "Cosmology & Lore",
+    "description": "Origins, agency, primordial life, Providence and the Holobionet."
+  },
+  {
+    "id": "games-systems",
+    "title": "Games & Systems",
+    "description": "Playable branches, player flow, universal rules and data contracts."
+  },
+  {
+    "id": "gertech-engineering",
+    "title": "GERTECH & Engineering",
+    "description": "Orbital systems, layers, fabrication and construction."
+  },
+  {
+    "id": "stories-film",
+    "title": "Stories & Film",
+    "description": "The MMORPG, cinematic production and connected stories."
+  },
+  {
+    "id": "art-field-guide",
+    "title": "Art & Field Guide",
+    "description": "Artwork, assets, creatures, materials and field-guide entries."
+  },
+  {
+    "id": "agents-and-geometry",
+    "title": "Agents & Geometry",
+    "description": "Agent identity and geometric records. This shelf is ready for entries."
+  },
+  {
+    "id": "characters-and-creatures",
+    "title": "Characters & Creatures",
+    "description": "Character and creature encyclopedia. This shelf is ready for entries."
+  }
+]
