@@ -24,18 +24,27 @@ gallery=read_records(DATA/"gallery")
 ids=[x["id"] for x in articles]
 if len(ids)!=len(set(ids)): raise ValueError("Duplicate article IDs")
 cat_ids={x["id"] for x in categories}
+article_ids=set(ids)
 for article in articles:
     missing=set(article.get("categories",[]))-cat_ids
     if missing: raise ValueError(f"{article['id']}: unknown categories {sorted(missing)}")
+    missing_related=set(article.get("related",[]))-article_ids
+    if missing_related: raise ValueError(f"{article['id']}: unknown related article IDs {sorted(missing_related)}")
     source_text=""
     source_path=article.get("source_path","")
     if source_path:
         source_file=ROOT/source_path
         if source_file.exists() and source_file.is_file():
             source_text=source_file.read_text(encoding="utf-8",errors="replace")
+    chapter_text=""
+    if article.get("body")=="chapter-index":
+        chapter_file=DATA/"world-bible-chapters.json"
+        if chapter_file.exists():
+            chapter_data=json.loads(chapter_file.read_text(encoding="utf-8"))
+            chapter_text=" ".join(ch.get("title","") for ch in chapter_data.get("chapters",[]))
     article["search_text"]=" ".join([
         article.get("title",""),article.get("summary",""),article.get("body",""),
-        source_path," ".join(article.get("tags",[])),source_text
+        source_path," ".join(article.get("tags",[])),source_text,chapter_text
     ])
 for category in categories:
     category["article_ids"]=[a["id"] for a in articles if category["id"] in a.get("categories",[])]
