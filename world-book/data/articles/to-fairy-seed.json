@@ -1,0 +1,20 @@
+{
+  "id": "to-fairy-seed",
+  "title": "TO FAIRY: World Seed Instructions",
+  "summary": "The current TO FAIRY modular World Seed and save-memory direction.",
+  "status": "Owner Reconstruction",
+  "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+  "categories": [
+    "games-systems",
+    "world-foundations"
+  ],
+  "tags": [
+    "TO FAIRY",
+    "World Seed",
+    "modular construction",
+    "save file"
+  ],
+  "source_path": "game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md"
+}
