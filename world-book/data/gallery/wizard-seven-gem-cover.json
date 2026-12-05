@@ -2,7 +2,7 @@
   "id": "wizard-seven-gem-cover",
   "title": "Wizard on the couch · Seven-gem cover",
   "description": "Owner-supplied World Book cover. The local preview package contains the image. The public repository keeps the artwork outside Git until its approved public asset URL is connected.",
-  "status": "Owner Supplied",
+  "status": "Owner Reconstruction",
   "provenance": "OWNER-SUPPLIED / PUBLIC-RELEASE-ASSET-URL-PENDING",
   "image_url": null,
   "source_sha256": "6854f2d069af9c332fbd988105995b7591a050e9d0f81829c3688dc0207d1206",
