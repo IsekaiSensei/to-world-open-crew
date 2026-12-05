@@ -15,5 +15,9 @@
   ],
   "source_path": "design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
-  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md"
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
+  "related": [
+    "gertech-world-layers",
+    "mesh-four-lenses"
+  ]
 }
