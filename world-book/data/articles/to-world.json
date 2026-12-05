@@ -1,0 +1,21 @@
+{
+  "id": "to-world",
+  "title": "TO WORLD",
+  "summary": "The shared world seed and connected creative universe.",
+  "status": "Canon",
+  "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+  "categories": [
+    "world-foundations"
+  ],
+  "tags": [
+    "shared world",
+    "world seed",
+    "interconnected gaming system",
+    "games",
+    "film"
+  ],
+  "source_path": "README.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/README.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/README.md",
+  "featured": true
+}
