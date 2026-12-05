@@ -1,0 +1,19 @@
+{
+  "id": "orbital-network",
+  "title": "GERTECH Orbital Network Design",
+  "summary": "Orbital mechanics, orbital aggregation and vessel architecture interfaces.",
+  "status": "Owner Reconstruction",
+  "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+  "categories": [
+    "gertech-engineering"
+  ],
+  "tags": [
+    "orbital mechanics",
+    "vessels",
+    "solar power satellite",
+    "rendezvous"
+  ],
+  "source_path": "design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/design/GERTECH_ORBITAL_NETWORK_DESIGN.md"
+}
