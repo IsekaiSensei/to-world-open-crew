@@ -1,0 +1,20 @@
+{
+  "id": "universal-game-schema",
+  "title": "Universal Game Schema",
+  "summary": "Machine-readable data contract for portable inventory, spawning, transitions and game state.",
+  "status": "Canon",
+  "provenance": "OWNER-SUPPLIED / PUBLIC-SOURCE",
+  "categories": [
+    "games-systems"
+  ],
+  "tags": [
+    "JSON",
+    "schema",
+    "machine-readable",
+    "game state"
+  ],
+  "source_path": "UNIVERSAL_GAME_SCHEMA.json",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/UNIVERSAL_GAME_SCHEMA.json",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/UNIVERSAL_GAME_SCHEMA.json",
+  "format": "json"
+}
