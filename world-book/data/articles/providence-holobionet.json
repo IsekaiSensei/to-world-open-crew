@@ -16,5 +16,9 @@
   "source_path": "canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
   "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
-  "featured": true
+  "featured": true,
+  "related": [
+    "cosmology-foundation",
+    "chalk-biomineralization"
+  ]
 }
