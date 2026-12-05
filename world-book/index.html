@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#192b39">
+<meta name="description" content="TO WORLD Wiki: a searchable, source-linked encyclopedia for the shared world.">
+<title>TO WORLD Wiki</title>
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#article">Skip to content</a>
+<header class="masthead">
+  <a class="logo" href="#/" aria-label="TO WORLD Wiki home"><span class="sigil">✧</span><span><b>TO WORLD</b><small>THE WORLD WIKI</small></span></a>
+  <nav aria-label="Primary navigation">
+    <a href="#/">Main page</a><a href="#/all">All pages</a><a href="#/categories">Categories</a>
+    <a href="#/gallery">Gallery</a><a href="#/recent">Recent changes</a>
+  </nav>
+</header>
+<div class="searchbar">
+  <form id="search-form" role="search">
+    <label class="sr-only" for="search-input">Search the World Wiki</label>
+    <span aria-hidden="true" class="search-mark">⌕</span>
+    <input id="search-input" type="search" placeholder="Search TO WORLD…" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <div id="search-suggestions" class="suggestions" hidden></div>
+</div>
+<div class="layout">
+  <aside class="left-rail">
+    <section><h2>Navigation</h2><a href="#/">Main page</a><a href="#/all">All pages</a><a href="#/categories">Categories</a><a href="#/gallery">Art gallery</a><a href="#/recent">Recent changes</a></section>
+    <section><h2>Categories</h2><div id="category-nav"></div></section>
+    <section><h2>World Book</h2><a href="#/source-status">Source status guide</a><a href="data/index.json">Machine-readable index ↗</a></section>
+  </aside>
+  <main id="article" tabindex="-1">
+    <div id="breadcrumbs" class="breadcrumbs">TO WORLD Wiki</div>
+    <div id="view"><div class="loading">Loading the World Wiki…</div></div>
+  </main>
+  <aside class="right-rail">
+    <section class="side-card"><h2>About this wiki</h2><p>One shared world. Connected stories, games, systems and productions. Browse the records, follow their sources, and discover the connections.</p></section>
+    <section class="side-card"><h2>How it's maintained</h2><p>Articles are data records. Their source documents remain the authority. New entries can be added without redesigning the site.</p><a href="README.md">Populate the wiki ↗</a></section>
+    <section class="side-card"><h2>For AI agents</h2><p>Stable IDs, categories, source paths, tags and article text are exposed in the JSON index.</p><a href="data/index.json">Read data index ↗</a></section>
+  </aside>
+</div>
+<footer><span>TO WORLD Wiki</span><span>Source-linked public encyclopedia</span><a href="https://github.com/IsekaiSensei/to-world-open-crew">Repository ↗</a></footer>
+</body></html>
