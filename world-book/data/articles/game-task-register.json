@@ -1,0 +1,20 @@
+{
+  "id": "game-task-register",
+  "title": "GERTECH Game Task Register",
+  "summary": "Current verification lane, separate design backlog and historical prototypes.",
+  "status": "Owner Reconstruction",
+  "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+  "categories": [
+    "games-systems",
+    "gertech-engineering"
+  ],
+  "tags": [
+    "task register",
+    "verification",
+    "build baseline",
+    "backlog"
+  ],
+  "source_path": "game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md"
+}
