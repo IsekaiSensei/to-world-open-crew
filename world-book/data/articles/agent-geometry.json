@@ -1,0 +1,16 @@
+{
+  "id": "agent-geometry",
+  "title": "Agent Geometry",
+  "summary": "A dedicated shelf for approved agent identities, roles and geometric records. No unverified mapping is assigned.",
+  "status": "Proposal",
+  "provenance": "PROPOSAL / AWAITING SOURCE RECORDS",
+  "categories": [
+    "agents-and-geometry"
+  ],
+  "tags": [
+    "agents",
+    "geometry",
+    "identities",
+    "seven gems"
+  ]
+}
