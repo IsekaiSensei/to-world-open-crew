@@ -151,15 +151,6 @@
       ]
     },
     {
-      "id": "control-group-assay",
-      "title": "Control-Group Assay Reconstruction · 13 November",
-      "type": "source-record",
-      "status": "PUBLIC-RELAY-PENDING",
-      "path": "index.html#control-group-assay",
-      "summary": "A public-safe relay has not yet been provided. The public index does not reconstruct the source.",
-      "source_ids": []
-    },
-    {
       "id": "dryad-node",
       "title": "Dryad Field Node",
       "type": "field-guide-node",
@@ -168,5 +159,11 @@
       "summary": "Accessible field-guide node reserved for source-verified lore and approved artwork.",
       "source_ids": []
     }
-  ]
+  ],
+  "cover": {
+    "title": "Wizard on the couch · seven-gem World Book cover",
+    "status": "OWNER-CONFIRMED_SOURCE_URL_PENDING",
+    "source_policy": "Use the existing owner-confirmed public artwork without editing or replacing it. Do not embed artwork in this repository; use its stable public HTTPS image URL when available.",
+    "public_asset_url": null
+  }
 }
