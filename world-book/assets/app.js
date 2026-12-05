@@ -99,7 +99,7 @@ function recent(){
 function inline(s){
  return s.replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
  .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
- .replace(/\\`([^\\`]+)\\`/g,"<code>$1</code>");
+ .replace(new RegExp(String.fromCharCode(96)+"([^"+String.fromCharCode(96)+"]+)"+String.fromCharCode(96),"g"),"<code>$1</code>");
 }
 function markdown(md){
  let out=[],para=[],list=null,code=false,codeLines=[];
