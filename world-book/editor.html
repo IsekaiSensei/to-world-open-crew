@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172837">
+<meta name="description" content="Local-only authoring desk for drafting TO WORLD Pages, assembling Scrolls and collecting Books.">
+<title>TO WORLD · Page Desk</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="editor.css">
+<script defer src="editor.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#desk">Skip to the Page Desk</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✧</span><span>TO WORLD</span><small>PAGE DESK</small></a>
+  <nav class="top-actions" aria-label="Main navigation">
+    <a href="index.html">World Book reader</a>
+    <a href="#draft-list">Your drafts</a>
+    <a href="#source-rules">Provenance rules</a>
+  </nav>
+</header>
+<main id="desk">
+  <section class="desk-intro">
+    <p class="eyebrow">Local authoring workspace</p>
+    <h1>Make a Page.<br>Build a Scroll. Gather a Book.</h1>
+    <p class="lead">This desk helps organize new material before review. Everything you create here stays in this browser until you export it. Nothing is sent to GitHub, Google Drive, or the public World Book.</p>
+    <div class="local-warning" role="status"><strong>LOCAL ONLY</strong><span>Drafts are stored in this browser's local storage. Export a JSON backup before clearing browser data or switching devices.</span></div>
+  </section>
+
+  <section class="desk-grid">
+    <form id="draft-form" class="draft-form">
+      <div class="form-heading">
+        <div><p class="eyebrow">Draft editor</p><h2 id="form-title">New Page</h2></div>
+        <button type="button" id="new-draft" class="button secondary">New draft</button>
+      </div>
+      <input type="hidden" id="draft-id">
+      <label>Material type
+        <select id="draft-type">
+          <option value="Page">Page · knowledge fragment</option>
+          <option value="Scroll">Scroll · connected instructions or assembly</option>
+          <option value="Book">Book · organized collection</option>
+        </select>
+      </label>
+      <label>Title
+        <input id="draft-title" required maxlength="140" placeholder="Give this material a clear title">
+      </label>
+      <label>Provenance / review state
+        <select id="draft-status">
+          <option value="ASSISTANT-PROPOSED">ASSISTANT-PROPOSED</option>
+          <option value="OWNER-STATED">OWNER-STATED</option>
+          <option value="OWNER-SUPPLIED">OWNER-SUPPLIED</option>
+          <option value="OWNER-APPROVED">OWNER-APPROVED</option>
+          <option value="INFERENCE">INFERENCE</option>
+          <option value="UNVERIFIED">UNVERIFIED</option>
+          <option value="SUPERSEDED">SUPERSEDED</option>
+        </select>
+      </label>
+      <label>Source URL or source location
+        <input id="draft-source" type="url" placeholder="https://… (optional for private sources)">
+      </label>
+      <label>Exact source excerpt / provenance note
+        <textarea id="draft-excerpt" rows="3" placeholder="Record the exact statement, source name, date, and scope. Do not label silence or repetition as approval."></textarea>
+      </label>
+      <label>Content
+        <textarea id="draft-content" rows="9" required placeholder="Write the material here. Separate source facts from proposals and questions."></textarea>
+      </label>
+      <label>Connections (stable IDs, one per line)
+        <textarea id="draft-links" rows="2" placeholder="world-tree-atlas&#10;holobionet-foundation"></textarea>
+      </label>
+      <div class="form-actions">
+        <button class="button primary" type="submit">Save draft locally</button>
+        <button class="button secondary" type="button" id="delete-draft" disabled>Delete draft</button>
+      </div>
+      <p id="form-status" class="form-status" role="status" aria-live="polite">No draft selected.</p>
+    </form>
+
+    <aside class="draft-library">
+      <div class="form-heading">
+        <div><p class="eyebrow">Your collection</p><h2>Pages, Scrolls, Books</h2></div>
+        <span id="draft-count" class="count-pill">0 drafts</span>
+      </div>
+      <div class="export-actions">
+        <button class="button secondary" type="button" id="export-json">Export JSON backup</button>
+        <label class="button secondary import-button" for="import-json">Import JSON backup</label>
+        <input class="visually-hidden" type="file" id="import-json" accept="application/json,.json">
+      </div>
+      <div id="draft-list" class="draft-list">
+        <div class="empty-state">No local drafts yet. Start with a Page, then connect it to a Scroll or Book.</div>
+      </div>
+      <div class="assembly-note">
+        <h3>How the pieces connect</h3>
+        <p><strong>Page:</strong> a source-linked knowledge fragment.</p>
+        <p><strong>Scroll:</strong> a connected set of Pages, with its own purpose or procedure.</p>
+        <p><strong>Book:</strong> an organized collection of Pages and Scrolls, with a history and source trail.</p>
+        <p class="micro-note">Stable IDs connect drafts. This local desk does not validate canon or publish content.</p>
+      </div>
+    </aside>
+  </section>
+
+  <section id="source-rules" class="source-rules">
+    <div><p class="eyebrow">Before publishing</p><h2>Provenance comes first</h2><p>Keep who said it, where it came from, whether it was approved, and which scope it applies to. An assistant summary is not evidence of an owner statement.</p></div>
+    <div class="status-legend">
+      <div class="legend-item"><strong>OWNER-STATED</strong><span>Direct owner statement with source and scope.</span></div>
+      <div class="legend-item"><strong>OWNER-SUPPLIED</strong><span>Material supplied by the owner; approval for publication is separate.</span></div>
+      <div class="legend-item"><strong>OWNER-APPROVED</strong><span>Explicit approval for the stated item and publication scope.</span></div>
+      <div class="legend-item"><strong>ASSISTANT-PROPOSED</strong><span>Assistant suggestion. Not owner canon.</span></div>
+      <div class="legend-item"><strong>INFERENCE / UNVERIFIED</strong><span>Interpretation or a claim needing evidence.</span></div>
+      <div class="legend-item"><strong>SUPERSEDED</strong><span>Preserved history, not current governing direction.</span></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><span>TO WORLD · Page Desk</span><span>Local-only drafts · No publishing connection</span><a href="index.html">Return to the World Book ↗</a></footer>
+</body>
+</html>
