@@ -1,0 +1,22 @@
+{
+  "id": "cosmology-foundation",
+  "title": "TO WORLD Cosmology Foundation",
+  "summary": "Owner-stated cosmological foundation and connected lore strands.",
+  "status": "Canon",
+  "provenance": "OWNER-STATED / PUBLIC-SOURCE",
+  "categories": [
+    "cosmology-lore"
+  ],
+  "tags": [
+    "cosmology",
+    "origins",
+    "Holobionet",
+    "Providence",
+    "primordial races",
+    "unified agency"
+  ],
+  "source_path": "canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/canon/TO_WORLD_COSMOLOGY_FOUNDATION.md",
+  "featured": true
+}
