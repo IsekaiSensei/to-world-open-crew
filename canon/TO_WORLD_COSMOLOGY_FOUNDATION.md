@@ -279,3 +279,25 @@ The narrative may explore silicon-based life, biomineralization, neural systems,
 - ASSISTANT-PROPOSED or UNVERIFIED: any detailed evolutionary intermediate, exact brain architecture, specific species-to-material assignment, chalk mechanism, robot-growing process, chronology, or causal chain not directly stated in the owner sources.
 - The seven names Crysthara, Silithera, Plasmarion, Vortexyn, Lumora, Geomythra, and Aetherion occur in an older Grok/assistant-generated development text. A later source audit explicitly classifies them as GROK PROPOSED names and warns not to promote them to canon automatically. Preserve them as historical proposals pending owner confirmation.
 - This entry does not claim that the missing chalk conversation has been recovered, that any biological or robotic system has been built, or that the fictional emergence of sentience has been scientifically demonstrated.
+
+### The primordial races are the constituents of the Holobionet
+**Owner-stated correction · 5 December 2026**
+
+The primordial races are not merely material families, and they are not one microbial category. Each race represents a distinct kind of life, process, or constituent contribution. Ryan's examples explicitly distinguish:
+- a bacterial race;
+- a viral race;
+- a chemical race or chemical form.
+
+These examples are deliberately different. Do not translate them all into bacteria, call them interchangeable microbes, or reduce them to biological / silicon / fungal / mineral material labels. A chemical race is not to be silently reclassified as a bacterium or virus. The particular identity, capabilities, ecology, and contribution of each race must come from its own source; do not invent those details.
+
+**The primordial races together make the Holobiont.** The integrated living whole emerges from their distinct contributions and relationships. The Holobiont is therefore not the product of one race acting alone, nor simply a silicon organism with a memory chip attached. The Titan memory-chip integration is one important emergence within this larger genesis: it changes the silicon life form into an hominid and begins another development toward sentient Holobiont life. It must be understood within, not substituted for, the broader primordial-race foundation.
+
+Keep these levels distinct:
+1. **Primordial races:** the distinct original life/process forms and their individual contributions.
+2. **Their integration:** the relationships and cooperation through which the larger living system is made.
+3. **Hominid emergence on Titan:** the specific transformation Ryan identified when primordial silicon life integrates with the memory chip/artificial silicon.
+4. **Sentient Holobiont / Holobionet:** the larger emergent living whole, not a synonym for any one constituent race.
+
+The recovered creation notes add a related ordering framework without supplying the complete race roster: creation begins with all hydrogen of existence; plasma is first; primordial emergence is associated with Fibonacci points and World Seed levels; Level 1 is only fairies; Level 2 is the next least-complex race; later race identities and the full mapping remain open in the recovered record. Do not use this partial ordering to invent the bacterial, viral, or chemical race's exact level or chronology.
+
+**Correction to the previous synthesis:** the four material families in the TO DOG World Bible are not the primordial-race roster. They are a separate classification. The primordial races are the distinct contributors that make the Holobiont; material families describe another layer of the world's organization. Do not collapse one table into the other.
