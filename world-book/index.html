@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#13202c">
+<meta name="description" content="TO WORLD World Book: a readable, searchable, source-linked field guide for the shared world.">
+<title>TO WORLD · World Book</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the World Book</a>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="TO WORLD World Book home"><span class="brand-mark" aria-hidden="true">✧</span><span>TO WORLD</span><small>WORLD BOOK</small></a>
+  <nav class="top-actions" aria-label="Main navigation">
+    <a href="#contents">Contents</a>
+    <a href="#source-rules">Source rules</a>
+    <a class="action-link" href="editor.html">Open the Page Desk</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="intro">
+    <div class="intro-copy">
+      <p class="eyebrow">A living field guide · Public reader</p>
+      <h1>The World Book</h1>
+      <p class="lead">One shared world, opened page by page. Browse the atlas, follow connected ideas, and trace each public entry back to its source.</p>
+      <div class="intro-actions">
+        <a class="button primary" href="#contents">Enter the World Book</a>
+        <a class="button secondary" href="editor.html">Make a draft Page</a>
+      </div>
+      <p class="micro-note">Draft work stays in this browser until it is deliberately reviewed and published.</p>
+    </div>
+    <aside class="book-note" aria-label="How this book is organized">
+      <div class="ornament" aria-hidden="true">✧　✦　✧</div>
+      <p class="note-label">The page system</p>
+      <div class="page-chain">
+        <div><strong>PAGE</strong><span>A knowledge fragment</span></div>
+        <span class="chain-arrow" aria-hidden="true">↓</span>
+        <div><strong>SCROLL</strong><span>An actionable assembly of pages</span></div>
+        <span class="chain-arrow" aria-hidden="true">↓</span>
+        <div><strong>BOOK</strong><span>A collection with context and history</span></div>
+      </div>
+    </aside>
+  </section>
+
+  <section class="search-area" aria-labelledby="search-title">
+    <div>
+      <p class="eyebrow">Find your way</p>
+      <h2 id="search-title">Search the World Book</h2>
+    </div>
+    <label class="search-box">
+      <span class="visually-hidden">Search entries</span>
+      <input id="search-input" type="search" placeholder="Try “Holobionet”, “TO DOG”, or “Pages”" autocomplete="off">
+      <span class="search-hint" id="result-count" aria-live="polite">Loading entries…</span>
+    </label>
+  </section>
+
+  <section id="contents" class="contents-layout" aria-label="World Book contents and article reader">
+    <aside class="toc">
+      <div class="toc-head"><p class="eyebrow">Table of contents</p><h2>Chapters</h2></div>
+      <div id="toc-list" class="toc-list" aria-label="Choose a chapter"></div>
+      <div class="toc-footer">
+        <p>Want to add a missing page?</p>
+        <a href="editor.html">Open the local Page Desk ↗</a>
+      </div>
+    </aside>
+    <article class="reader" id="reader" tabindex="-1" aria-live="polite">
+      <p class="eyebrow">Open a chapter</p>
+      <h2>Start with the World Tree</h2>
+      <p>Choose a chapter from the table of contents or search above. Every entry carries its own status and source trail.</p>
+    </article>
+  </section>
+
+  <section id="source-rules" class="source-rules">
+    <div>
+      <p class="eyebrow">Trust before gloss</p>
+      <h2>How to read a source</h2>
+      <p>Appearance is not authority. The World Book distinguishes owner statements, explicit approvals, public source records, proposals and unverified material.</p>
+    </div>
+    <div class="status-legend" id="status-legend"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <span>TO WORLD · World Book</span>
+  <span>Public reader · Draft desk is local-only</span>
+  <a href="https://github.com/IsekaiSensei/to-world-open-crew">Open Crew source ↗</a>
+</footer>
+</body>
+</html>
