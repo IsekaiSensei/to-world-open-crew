@@ -158,6 +158,15 @@
       "path": "index.html#control-group-assay",
       "summary": "A public-safe relay has not yet been provided. The public index does not reconstruct the source.",
       "source_ids": []
+    },
+    {
+      "id": "dryad-node",
+      "title": "Dryad Field Node",
+      "type": "field-guide-node",
+      "status": "PUBLIC-RELAY-PENDING",
+      "path": "index.html#dryad-node",
+      "summary": "Accessible field-guide node reserved for source-verified lore and approved artwork.",
+      "source_ids": []
     }
   ]
 }
