@@ -16,5 +16,10 @@
   "source_path": "PROJECT_OBJECTIVE.md",
   "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/PROJECT_OBJECTIVE.md",
   "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/PROJECT_OBJECTIVE.md",
-  "featured": true
+  "featured": true,
+  "related": [
+    "to-world",
+    "cosmology-foundation",
+    "to-dog-flow"
+  ]
 }
