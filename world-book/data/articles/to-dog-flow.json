@@ -1,0 +1,21 @@
+{
+  "id": "to-dog-flow",
+  "title": "TO DOG: Play Flow & Projects",
+  "summary": "The existing TO DOG player flow and separately scoped build projects.",
+  "status": "Owner Reconstruction",
+  "provenance": "PUBLIC-SOURCE / SOURCE-LINKED",
+  "categories": [
+    "games-systems"
+  ],
+  "tags": [
+    "TO DOG",
+    "Godot",
+    "player flow",
+    "projects",
+    "salvage",
+    "repair"
+  ],
+  "source_path": "game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md",
+  "source_url": "https://raw.githubusercontent.com/IsekaiSensei/to-world-open-crew/main/game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md",
+  "history_url": "https://github.com/IsekaiSensei/to-world-open-crew/commits/main/game/TO_DOG_2D_WORK_PROJECTS_AND_FLOW_2026-11-17.md"
+}
