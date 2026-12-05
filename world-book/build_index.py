@@ -27,9 +27,15 @@ cat_ids={x["id"] for x in categories}
 for article in articles:
     missing=set(article.get("categories",[]))-cat_ids
     if missing: raise ValueError(f"{article['id']}: unknown categories {sorted(missing)}")
+    source_text=""
+    source_path=article.get("source_path","")
+    if source_path:
+        source_file=ROOT/source_path
+        if source_file.exists() and source_file.is_file():
+            source_text=source_file.read_text(encoding="utf-8",errors="replace")
     article["search_text"]=" ".join([
         article.get("title",""),article.get("summary",""),article.get("body",""),
-        article.get("source_path","")," ".join(article.get("tags",[]))
+        source_path," ".join(article.get("tags",[])),source_text
     ])
 for category in categories:
     category["article_ids"]=[a["id"] for a in articles if category["id"] in a.get("categories",[])]
