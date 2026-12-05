@@ -275,8 +275,13 @@
   }
 
   search.addEventListener("input",runSearch);
-  window.addEventListener("hashchange",()=>openEntry(location.hash.slice(1),false));
-  window.addEventListener("popstate",()=>openEntry(location.hash.slice(1),false));
+  function restoreHistoryEntry() {
+    const requestedId=decodeURIComponent(location.hash.slice(1));
+    const valid=entries.some(entry=>entry.id===requestedId);
+    openEntry(valid ? requestedId : entries[0].id,false);
+  }
+  window.addEventListener("hashchange",restoreHistoryEntry);
+  window.addEventListener("popstate",restoreHistoryEntry);
 
   renderLegend();
   const requested=decodeURIComponent(location.hash.slice(1));
