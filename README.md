@@ -12,11 +12,11 @@ This is the active **public game design and code collaboration repository** for 
 
 | Need | Correct place |
 |---|---|
-| Public game design, code, schemas, technical records and verified project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
+| Public-safe game design, code, schemas, technical records and owner-cleared project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
 | Public-facing project doorway and approved agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
 | Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD.** Gemini / CO is the primary steward. |
 | Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
-| Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) for this repository. Do not treat static-site ZIPs or staging packages as published pages. Home/sidebar completion must be verified in the live Wiki. |
+| Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
 | Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
 
 **Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
