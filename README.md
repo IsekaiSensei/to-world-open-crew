@@ -1,46 +1,54 @@
 # TO WORLD — ONE SHARED WORLD
 
-**Current repository authority:** This README is the single current entry point for TO WORLD engineering in this repository. When older project notes overlap with this file, this README controls current repository orientation and implementation rules. Original owner source, approved canon, and item-specific instructions retain their own scope and are not silently rewritten.
+> **AN INTERCONNECTED GAMING SYSTEM THAT CONNECTS WITH MOVIES AND FILM.**
 
-**Core data references:** [GAME_STANDARDS.md](GAME_STANDARDS.md) defines the shared portable item, inventory, spawning, transition, and persistence rules. [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json) defines their machine-readable data shape; [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json) is an example, not runtime proof. These files are incorporated by reference, not competing entry points.
+**TO WORLD** is the shared world seed and creative foundation. **READY MAKER ONE** is the MMORPG / film project and recognizable entry point into that world. They are related, not interchangeable names or a folder hierarchy.
 
-**Historical context:** [PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md](PROJECT_COMPASS_AND_BUILD_PLAN_2026-11-26.md) is retained for historical project context and links. It is superseded by this README wherever the two overlap. It is not a second current authority.
+## Start here
 
-**Vision:** an interconnected gaming system that connects with movies and film.
+This is the active **public game design and code collaboration repository** for TO WORLD. This README is its current project map and engineering entry point. Start here, then open the exact project instruction or source named below.
 
-**TO WORLD is the shared world seed. READY MAKER ONE is the MMORPG / film project and recognizable entry point into that world.** They are related, not interchangeable names and not a folder hierarchy.
+## Where things live
 
-This repository is for building the connected game system. Existing working functionality is preserved. A feature is integrated only when it connects to the shared world contracts and passes the relevant tests; unverified status is not permission to discard or replace working code.
+| Need | Correct place |
+|---|---|
+| Public game design, code, schemas, technical records and verified project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
+| Public-facing project doorway and approved agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
+| Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD.** Gemini / CO is the primary steward. |
+| Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
+| Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) for this repository. Do not treat static-site ZIPs or staging packages as published pages. Home/sidebar completion must be verified in the live Wiki. |
+| Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
+
+**Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
+
+## Open the right project record
+
+- **Long-term game-to-cinema objective:** [PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md).
+- **Shared item, inventory, spawning, transition and persistence standards:** [GAME_STANDARDS.md](GAME_STANDARDS.md), [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json), and [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json). The example is data, not runtime proof.
+- **World cosmology and story relationships:** [TO_WORLD_COSMOLOGY_FOUNDATION.md](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md). This public record does not replace the controlling World Bible in Drive.
+- **TO FAIRY controlling design and save/migration policy:** [TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md). Its status says design and migration policy; runtime is not verified.
+- **GERTECH Aqua Workshop source and current verification record:** [Godot project source](godot/GERTECH_Aqua_Workshop/) and [GODOT_CURRENT_BUILD_HANDOFF.md](game/GODOT_CURRENT_BUILD_HANDOFF.md). Do not confuse this Aqua Workshop baseline with the separate TO FAIRY World Seed direction.
+- **Current game verification tasks:** [GERTECH_GAME_TASK_REGISTER_2026-11-26.md](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
+- **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
+
+## How work is organized
+
+**Pages → Scrolls → Books → Bowls** is the information and agent-handoff method. It is not the structure of the game world, a game mechanic, or a project/folder hierarchy.
+
+- A **Page** preserves one source-attributed piece of information, with its origin, date, version and status.
+- A **Scroll** groups related Pages into a traceable handoff or working bundle while preserving the source material.
+- A **Book** collects related work into an organized, versioned body of material.
+- A **Bowl / Fishbowl** is the working collection prepared for an agent: the relevant Pages, Scrolls, Books and task context that agent needs.
+
+The GERTECH art-direction use of **Scroll** is separate: curated JPEG visual-reference sheets, documented in [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md).
+
+## Status is not implied by a file's existence
+
+Keep these states distinct: **SOURCE FOUND**, **READ**, **DESIGN**, **SOURCE PRESENT**, **RUNTIME TESTED**, **OWNER ACCEPTED**, and **PUBLISHED**. A file in GitHub proves that the file exists; it does not by itself prove approval, implementation, testing, or publication.
+
+For each task, follow the controlling project-specific source, preserve the original prompt and working baseline, make only the requested change, and report exactly what was read, changed, read back, tested, or left unresolved.
 
 ---
-
-
-## Repository role within the TO WORLD collaboration
-
-**This is the active public game design and code repository for collaborators.** GitHub is an intentional shared collaboration surface, not merely a public snapshot destination. Its job here is to hold versioned, source-traceable project records and the technical/design work needed to build the connected game system: code, schemas, standards, implementation notes, design specifications, build handoffs, tests, and verified project decisions. Public visibility is intentional so collaborators can inspect the game work and contribute. The privacy boundary is to keep personal/private information and private working material out of public repositories, not to hide the game.
-
-### Keep the platform roles distinct
-
-- **`to-world-open-crew` (this repository):** active public game design and code collaboration for TO WORLD. This README is the single current engineering entry point for this repository. Keep relevant design, technical records, source, schemas, tests, and status here in their existing locations. Do not treat the repository as a dump for every conversation, raw transcript, temporary handoff, or unrelated production file.
-- **TO WORLD cosmology / story source:** [TO_WORLD_COSMOLOGY_FOUNDATION.md](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md) records the founding cosmology and source-checked story relationships, including clearly labeled proposals and unresolved questions. It is a lore source, not a replacement for this README's engineering authority or the Google Drive controlling World Bible.
-- **`chat.work.open.ai`:** the public-facing doorway and approved agent `.md` reference profiles, with cross-links to relevant live sources where appropriate. Its narrower website/profile role does not limit this separate game design/code repository.
-- **Google Drive — TO WORLD:** Gemini-managed private and working source library for original artwork, photographs, video, audio, native creative-production material, production masters, source assets, and the controlling World Bible. Drive is not an automatic mirror of GitHub. ChatGPT does not operate Drive.
-- **GitHub ↔ Drive handoff:** when Ryan explicitly requests a synchronization, ChatGPT reads the available source material and writes the relevant, source-checked project/canon update to the appropriate GitHub file; Gemini then reads that GitHub update and reconciles the corresponding existing Drive master. This is a deliberate, scoped handoff, not automatic bidirectional synchronization and not a rule that GitHub replaces Drive as the home for original media or production masters.
-- **ChatGPT conversations / Library:** source-recovery and working-history material. They can supply original statements, corrections, and context, but are not a second project database. Durable project decisions belong in the appropriate project record with provenance.
-- **Memory:** a lean operating instruction set, not a duplicate of GitHub project documentation.
-
-### Publication and preservation boundaries
-
-- Keep original artwork, photographs, video, audio, and other media binaries out of this public repository. Use source links and provenance records where they help collaborators locate approved originals. Do not put code in Google Drive.
-- Do not publish private personal information, private inventories, credentials, private conversation dumps, or unapproved source material.
-- Distinguish OWNER-STATED / OWNER-SUPPLIED / OWNER-APPROVED from ASSISTANT-PROPOSED, INFERENCE, UNVERIFIED, and SUPERSEDED material. A file's presence in GitHub proves that it exists, not that it is approved, implemented, tested, or current.
-- Preserve working code, established project structure, frozen baselines, and original prompts. Make only the change Ryan specifically authorizes; no unrelated redesign, cleanup, renaming, migration, deletion, or replacement.
-- Treat each repository's instructions as scoped to that repository. Do not carry an instruction from `chat.work.open.ai`, `to-dog-shared-room`, `to-dog-ops`, or another repository across to this one without checking its source and scope. Protected `ORDERS.md` / `AGENTS.md` files in their owning repositories retain their protection requirements; do not modify them as a side effect of work here.
-
-### Authority note for resolving older GitHub descriptions
-
-The 23 November rebuild plan was explicitly a working proposal, not an adopted order. Its “GitHub public snapshot only” description must not be generalized into the current role of this repository. A later owner-supplied 30 November execution instruction explicitly preserves the shared GitHub collaboration model and identifies `IsekaiSensei/to-world-open-crew` as the active public game design and code repository for collaborators. The 29 November website-and-agent-profile limitation applies to the separate public doorway/profile surface; it is not a blanket restriction on this repository. When dated records disagree, prefer the later, more specific owner instruction and retain the older record as history rather than silently rewriting it.
-
 
 ## 1. The owner-stated foundation
 
