@@ -63,17 +63,15 @@ For any later physical trial, investigate controlled hot-air, heated-platen, or 
 Additional source:
 - [Thermal decomposition products of polyacrylonitrile yarn](https://doi.org/10.1002/app.1977.070210411)
 
-## 5. Promising direction for a controlled weaving experiment
+## 5. Joining research remains open
 
-The more reliable concept to investigate is **woven structure plus separately controlled thermoplastic connection points**, rather than trying to solvent-fuse every yarn to every other yarn.
+This Page does not choose a weaving architecture or presume which materials are intended to join directly, which are intended to remain separate, or which pairings are worth pursuing. The list of PLA, PETG, glass yarn/fibre and acrylic yarn, together with acetone fusing and torch techniques, is the research scope Ryan supplied.
 
-Possible roles, all still proposals:
-- Traditional warp/weft and knotting techniques supply the recognizable weaving process.
-- Glass yarn may provide a reinforcement strand where its actual sizing, handling, bend radius and abrasion behaviour suit the design.
-- Acrylic yarn may supply a softer textile strand, but its heat sensitivity and exact fibre blend must be checked.
-- PLA or PETG may become printed or extruded locking nodes, edge rails, sleeves or crossing-point connectors. Their suitability must be tested with the chosen textile; neither is automatically a universal adhesive for the other fibres.
+Investigate the named materials and joining techniques on their actual merits. Establish what each material can bond or fuse to, what conditions are required, what fails, and what alternatives exist for combinations where a proposed method does not work. Do not assume one joining method transfers to every material, and do not rule out a material pairing or direct join without evidence.
 
-A first coupon study, if later authorized, should compare plain weaving with a small number of controlled connector geometries. Record the exact brands, grades, blends, sizing/finish, strand diameter, temperature history and dwell time. Evaluate pull-out strength, tensile failure, bending fatigue, fraying, heat ageing, solvent exposure and wash behaviour. Preserve unsuccessful samples and observations as test evidence, not as production claims.
+Keep the investigation tied to the intended weaving application as it becomes clearer: the textile structure, strand construction, required flexibility or rigidity, load, surface finish, and expected service conditions all affect whether a joining method is useful. Record the exact brands, grades, blends, sizing/finish, strand diameter, process conditions and test results. Preserve unsuccessful samples and observations as evidence rather than converting a failed trial into a universal rule.
+
+**Safety boundary:** acetone and an open flame must remain completely separate. Torch and heat trials must account for the actual polymer/fibre decomposition behaviour and the sizing or finish on glass yarn. This Page approves no temperature setting or physical procedure.
 
 ## 6. Organization note — keep the meanings separate
 
