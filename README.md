@@ -8,6 +8,8 @@
 
 This is the active **public game design and code collaboration repository** for TO WORLD. This README is its current project map and engineering entry point. Start here, then open the exact project instruction or source named below.
 
+**Repository name:** the legacy URL `IsekaiSensei/to-dog-open-crew` now redirects to this same repository. Use **`IsekaiSensei/to-world-open-crew`** as the canonical name in new links and handoffs.
+
 ## Where things live
 
 | Need | Correct place |
