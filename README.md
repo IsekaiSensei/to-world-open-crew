@@ -17,6 +17,7 @@ This is the active **public game design and code collaboration repository** for 
 | Public-safe game design, code, schemas, technical records and owner-cleared project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
 | Public-facing project doorway and approved agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
 | Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD.** Gemini / CO is the primary steward. |
+| Personal/family photo archive | **Google Photos**, separate from the TO WORLD production library in Drive. Do not treat it as a production asset mirror. |
 | Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
 | Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
 | Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
@@ -43,6 +44,8 @@ This is the active **public game design and code collaboration repository** for 
 - A **Bowl / Fishbowl** is the working collection prepared for an agent: the relevant Pages, Scrolls, Books and task context that agent needs.
 
 The GERTECH art-direction use of **Scroll** is separate: curated JPEG visual-reference sheets, documented in [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md).
+
+The 15 October fishbowl source also describes **Glass** for explicitly public-cleared material and a **dresser/library** for attributed Pages, Scrolls and Books. That section was recorded as a proposal; it is not proof those shelves or access controls exist in software. A folder name or label never makes private content secure.
 
 ## Status is not implied by a file's existence
 
