@@ -24,6 +24,43 @@ This is the active **public game design and code collaboration repository** for 
 
 **Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
 
+## Google Drive foundation — Core Canon & Registries (Clean)
+
+**Drive entry point:** [TO WORLD — Core Canon & Registries (Clean)](https://drive.google.com/drive/folders/1k1P1dO2j8eu2RmoKawoSAJkSCrgogs57)
+
+The reported **Option A** result is a curated set of **15 clean, human-readable `.xlsx` registry workbooks** copied into this folder after selecting the latest / most complete versions and deduplicating the export set. The original `.dat` export files were reported as left untouched. This folder is the working entry point for these cleaned registries; it does **not** replace the controlling World Bible, source conversations, original media, or project-specific source records elsewhere in Drive.
+
+Agents with access to both GitHub and this Drive folder should use this link to open the actual workbook relevant to their task. This README is a navigation and scope index, not a duplicate workbook archive. Drive's own sharing permissions still control access.
+
+### The 15 clean registry workbooks
+
+1. **TO DOG — Continuity Ledger (Master v2)** — selected 77-connection version; tracks canon/proposal seeds, Capture Inbox quotations, typed connections, change history, AI matrix and open questions.
+2. **TO WORLD — World Items, Manufacturing & Recovered Assembly BOM** — expanded 10-tab workbook covering Stage One items, recipes, facilities, Radio-to-Robot Shack progression, recovered assembly BOM and assembly references.
+3. **TO WORLD — Art Catalog v0.1** — numeric subject shelves, provisional Work IDs, Image ID schema and Original Hunt tracker.
+4. **TO WORLD — Collection Catalog & Art Marker Index** — collection/book catalog and 24-row Art Marker Index with SHA-256 hashes; duplicate copies were deduplicated in the clean set.
+5. **WALL DEPOT — Mech Parts Catalog (55-Part)** — starter mobility and mechanism parts catalog mapped to tech-dice tiers, gemstones and Zodiac/body roles.
+6. **TO DOG — SD-Card, Body & LLM Compatibility Matrix** — RAM/storage fit, movement-card readiness and LLM tier matrix.
+7. **WORLD 1 — Moon Bar Level 1 to 100 Overview** — 100-level construction overview with visual completion gates; selected over the older 10-second playthrough table.
+8. **WORLD 1 — Append 154-164 Ten-Second Cells** — later Moon Bar cell, lyric and timecode material; use the workbook itself for exact production values.
+9. **CAPTAIN — 30 Dailies Shot Log** — ten-second dailies, dialogue locks, audio cues and QC tracking.
+10. **TO WORLD — Parable Render Bus** — parable render queue with cell-based visual beats and camera framing; the larger reported version was selected.
+11. **TO WORLD — Concept Art Page to Animation Matrix** — 12-gate concept-to-animation production and approval pipeline.
+12. **TO WORLD — Spell Classes, Source Artifacts & Recovery Queue** — spell-class taxonomy, Meta HTML/asset artifact hashes and recovery targets.
+13. **TO WORLD — Character Trope Chart** — 15 archetype slots for character assignment.
+14. **TO DOG — Species Development Rules & Rubric** — species stewardship, origin gate, cognition/communication/anatomy rules and scene-fit rubric.
+15. **TO WORLD — Primordial Human-Artifact Inventory (Crag Encounter)** — searchable inventory covering Voyager 1, Voyager 2 / Golden Record materials and the Falcon Heavy Tesla Roadster.
+
+### Selection and source boundaries
+
+- The workbook names above identify the clean collection. For exact sheet contents, formulas, IDs, row histories and source references, open the workbook in Drive rather than relying on this summary.
+- The clean collection contains selected copies; it is not permission to delete or overwrite the original export files. The supplied completion report states that the original `.dat` files remain untouched.
+- Do not treat a registry row as proof that an asset, implementation, render, physical scan or approval exists. Check the source evidence and status recorded in the relevant workbook and controlling project record.
+- Production-specific shot timing, clip queues, render receipts, private identity references and detailed private asset mappings remain in Drive. Do not mirror those contents into this public README.
+
+### Next collection lane — not yet recorded as completed
+
+The subsequent illustrated-book and visual-asset organization is separate from Option A. The proposed destinations are **TO WORLD — Illustrated Source Books (Clean)** and **TO WORLD — Canon Plates & Physical Anchors**. Treat these as planned filing destinations until their actual creation, source inventory and contents are verified in Drive. Do not assume the previously reported PDF count is reconciled: the supplied list describes 7 Shape Books and 6 Companion / Agent / World Books, plus a separate reader index, while the report's heading says 11 unique PDFs. Preserve source PDFs, image originals and physical-anchor photos; do not place original artwork in this public repository.
+
 ## Open the right project record
 
 - **Long-term game-to-cinema objective:** [PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md).
