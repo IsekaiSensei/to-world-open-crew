@@ -20,9 +20,11 @@ Do not rename Matrix as a Constraint Graph. Do not imply a reference image alone
 
 ## 3. Shape and function must remain separate from decoration
 
+**Gold Lattice remains valid TO WORLD / GERTECH design and world vocabulary.** A renderer-specific prompt or speech-to-text workaround is not a ban on the aesthetic or the underlying structural term.
+
 A visible lattice, gold rail, edge filament or glow is not proof of a working port, load path, electrical channel, connection or mount. Gold lattice edges remain decorative until the relevant ports, channels, mounts and physical relationships are verified in the source/model.
 
-In design documentation, use the structural term **lattice** when it describes the actual geometry. In renderer prompts or spoken dialogue where the renderer blocks the term, use visually legible, renderer-compatible descriptions such as **armature**, **model mesh**, or **wire mesh**. Do not let a workaround alter the design meaning.
+In design documentation, use the structural term **lattice** when it describes the actual geometry. In renderer prompts or spoken dialogue where a tool confuses or blocks the word (including speech-to-text confusion with “lattes”), use visually legible, renderer-compatible descriptions such as **rigid gold armature**, **model mesh**, **wire mesh**, or **faceted crystal infill panels**. These are prompt-level substitutions only; they do not rename, prohibit or change the design meaning of Gold Lattice.
 
 ## 4. Preserve identity and source geometry
 
@@ -93,3 +95,37 @@ This clarification supersedes the earlier statement that the relationship betwee
 **Rendering rule:** identify the scene's universe, time frame, technological level, and immediate narrative function first; then render the appropriate manifestation of the same entity. Do not treat a change of manifestation as a new character. Do not invent a fixed transformation sequence or technical mechanism beyond the supplied context.
 
 **Status:** CONCEPT / SOURCE IMAGE PRESENT / PRIVATE MEDIA-CATALOG MATCH NOT VERIFIED / DESIGN ONLY / NO 3D ASSET OR GODOT IMPLEMENTATION CLAIMED.
+
+
+## 9. Living electronic infrastructure — component to environment
+
+**Visual direction:** depict electronics, biological growth, architecture and energy pathways as parts of one integrated environment. The intended visual progression is:
+
+**Component → Circuit → Network → Living Environment**
+
+The micro-scale and macro-scale views are two expressions of the same visual language. Do not treat them as unrelated art styles.
+
+### Micro scale: recognizable electronics integrated into organic material
+
+- Use recognizable real electronic-component forms, such as a 555 timer package or a quad operational-amplifier package. Keep the components legible as electronics; do not turn them into fantasy artifacts.
+- Copper traces emerge from the actual component connections and branch into the surrounding environment. Their paths should feel connected and purposeful, not like arbitrary decorative neon.
+- Warm amber / gold light can travel along the conductive paths as a visual signal cue. A glowing trace is still only a visual representation unless its electrical function is separately specified and verified.
+- Moss, roots, soil, moisture and other organic matter grow around and integrate with the components and traces. Avoid the appearance of a clean circuit board with vegetation pasted on top.
+
+### Macro scale: the same circuit becomes a living world network
+
+- Carry the same branching pathway language into roots, terrain, buildings, structures and larger environmental features.
+- A large tree-like structure may read as a network junction or distribution core when the scene calls for it. Do not make every tree a machine or impose this motif on unrelated scenes.
+- Architecture should feel integrated with the landscape and its network, rather than placed as disconnected props.
+- Forest growth, moss, water, waterfalls and crystal formations remain genuine environmental materials and features. The world is not a sterile computer simulation.
+- Cyan / blue and amber / gold pathways may coexist within the same environment, with vegetation greens and crystal colors providing the natural context. Do not use red as the sole indicator of state, importance or value.
+
+### Rendering and continuity
+
+Aim for cinematic photorealism, physically convincing materials, detailed surface textures, natural light, atmosphere and meaningful depth. The electronic components, conductive paths and organic environment should share one coherent material and lighting world.
+
+Avoid generic cyberpunk scenery, random neon lines without endpoints or relationships, fantasy glyphs replacing recognizable circuitry, a sterile mechanical environment with superficial foliage, or unrelated circuit decorations pasted onto a forest.
+
+A visible trace, luminous root or glowing tree does not establish a real electrical circuit, mechanical load path, powered connection, gameplay network or implemented system. Keep visual depiction, structural design and verified function distinct.
+
+The two conversation reference images establish this visual direction only. They are not embedded or committed as Git assets; original artwork and reference media remain in their authorized source storage under the repository's existing storage rules.
