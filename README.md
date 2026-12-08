@@ -22,16 +22,17 @@ This is the active **public game design and code collaboration repository** for 
 | Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
 | Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
 
-**Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
+**Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
 
 ## Open the right project record
 
 - **Long-term game-to-cinema objective:** [PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md).
 - **Shared item, inventory, spawning, transition and persistence standards:** [GAME_STANDARDS.md](GAME_STANDARDS.md), [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json), and [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json). The example is data, not runtime proof.
 - **World cosmology and story relationships:** [TO_WORLD_COSMOLOGY_FOUNDATION.md](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md). This public record does not replace the controlling World Bible in Drive.
-- **TO FAIRY controlling design and save/migration policy:** [TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md). Its status says design and migration policy; runtime is not verified.
+- **TO FAIRY project scope and World Seed/save/migration direction:** [TO FAIRY World Seed instructions](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md). TO FAIRY is an expanded, distinct project within TO WORLD; this file documents its World Seed and save/migration lane, not the full boundary of the project. Its existing Godot implementation includes construction, growth, replication, power and save systems, but Godot is an implementation expression, not the definition or limit of TO FAIRY. Runtime is not verified by this repository record.
 - **GERTECH Aqua Workshop source and current verification record:** [Godot project source](godot/GERTECH_Aqua_Workshop/) and [GODOT_CURRENT_BUILD_HANDOFF.md](game/GODOT_CURRENT_BUILD_HANDOFF.md). Do not confuse this Aqua Workshop baseline with the separate TO FAIRY World Seed direction.
 - **Current game verification tasks:** [GERTECH_GAME_TASK_REGISTER_2026-11-26.md](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
+- **GERTECH visual language and renderer guidance:** [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), including the living electronic infrastructure direction from component scale through network and environment. This is visual/design guidance, not proof of a model, circuit, or runtime implementation.
 - **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
 
 ## How work is organized
@@ -59,7 +60,7 @@ For each task, follow the controlling project-specific source, preserve the orig
 
 ### One world, many ways to interact
 
-Ryan's October 22 direction: TO DOG, TO OX, TO FAIRY and the other interfaces are different interactive ways to affect **the same seed**. Players can occupy different rooms, roles, devices, times, and representations while contributing to one shared game.
+Ryan's October 22 direction: TO DOG, TO OX, TO FAIRY and the other projects/perspectives can affect **the same seed** while retaining their own identities, scope and roles. They are not interchangeable labels, a forced hierarchy, or merely UI features of one another. Players can occupy different rooms, roles, devices, times, and representations while contributing to one shared game.
 
 - One persistent world identity and state.
 - Different interfaces and game representations act on that same world.
@@ -228,7 +229,7 @@ These are different ways of working with the same world:
 
 - **TO DOG:** performs building, assembly, repair, and related physical work.
 - **TO OX:** provides the carrying / mobile-workshop interaction.
-- **TO FAIRY:** connects player intention and selection to world interaction; the Fairy can also be a character and companion.
+- **TO FAIRY:** an expanded project and distinct world perspective within TO WORLD, with its own identity, systems and applications. Its existing Godot implementation includes construction, growth, replication, power and save systems; that implementation does not define the project's full scope. The Fairy can also be a character and companion, but TO FAIRY is not reduced to a sidekick, character category, selection UI or Meta rendering label. Expand the project as TO DRAGON has been expanded, without making either project subordinate to the other.
 - **Minigames:** provide alternate task and idea interfaces.
 - **Other devices and game representations:** provide different controls, viewpoints, and capabilities against the same world state.
 - **Film / READY MAKER ONE:** presents the lived world and its history cinematically. Film production does not replace or rewrite the game events that supplied its source material.
