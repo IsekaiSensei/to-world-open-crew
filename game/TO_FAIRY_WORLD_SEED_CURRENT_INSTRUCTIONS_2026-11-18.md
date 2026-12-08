@@ -1,6 +1,16 @@
 # TO FAIRY / GERTECH — modular World Seed and save-memory instructions
 **18 November 2026. Status: controlling design and migration policy; source implementation not runtime-verified.**
 
+## TO FAIRY project identity and scope
+
+TO FAIRY is an expanded project within TO WORLD, with its own identity, developing world, systems and applications. The name **Fairy** is intentional. Do not narrow the project because the word is widely used in generic fiction, and do not treat the name as a prompt to reduce the project to conventional fairy imagery.
+
+TO FAIRY retains its own project identity while connecting to the shared TO WORLD seed. It is not a subordinate feature of TO DRAGON, Meta, a rendering pipeline, or another project. TO DRAGON is a comparison for the scale of project expansion, not a parent or authority over TO FAIRY.
+
+The existing Godot implementation includes construction, growth, replication, power and save systems. Those systems demonstrate meaningful implementation work; they do not contain, define or exhaust the broader TO FAIRY project. This document records the World Seed and save/memory lane, not an exhaustive definition of every TO FAIRY system, application or expression.
+
+Do not reduce TO FAIRY to a fairy character, sidekick, companion-only role, generic fantasy category, selection interface, or Meta UI label. The project may include characters and interfaces, but its scope is larger than any one of them.
+
 ## What was being explained, not newly invented
 The TO FAIRY low-poly fantasy realm and a modular spacecraft are two presentations of the SAME mechanics. The World Seed generates an actually traversable 3D mass of constructible Platonic solids and rooms, not just vertices, Delaunay edges, or wireframe/lattice art. The generated mass is initially too large to move. A player must tumble/navigate out through its 3D rooms. A solver checks initial passability; human play attempts and times rate difficulty and reject excessive frustration. Then players mine and detach components, install mechanisms and power, rearrange real geometry, and make portions into spacecraft. Any removal/movement changes collision and may block the path back to dense central resources. The humans teach the fairies gears, electronics, digital circuitry and how to move their previously stationary spawners.
 
