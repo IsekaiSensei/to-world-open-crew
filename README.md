@@ -16,6 +16,7 @@ This is the active **public game design and code collaboration repository** for 
 |---|---|
 | Public-safe game design, code, schemas, technical records and owner-cleared project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
 | Public-facing project doorway and approved agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
+| Agent execution, usage-cap fallback and weekly production cadence | [WORK — Start Here](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORK.md) |
 | Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD.** Gemini / CO is the primary steward. |
 | Personal/family photo archive | **Google Photos**, separate from the TO WORLD production library in Drive. Do not treat it as a production asset mirror. |
 | Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
@@ -31,6 +32,8 @@ This is the active **public game design and code collaboration repository** for 
 The reported **Option A** result is a curated set of **15 clean, human-readable `.xlsx` registry workbooks** copied into this folder after selecting the latest / most complete versions and deduplicating the export set. The original `.dat` export files were reported as left untouched. This folder is the working entry point for these cleaned registries; it does **not** replace the controlling World Bible, source conversations, original media, or project-specific source records elsewhere in Drive.
 
 Agents with access to both GitHub and this Drive folder should use this link to open the actual workbook relevant to their task. This README is a navigation and scope index, not a duplicate workbook archive. Drive's own sharing permissions still control access.
+
+The same Drive collection also contains the reported nested folder **TO WORLD — Chat Fallback, Code & GitHub/Webpage Production Schedule**. Its direct child-folder URL has not been supplied; locate it by exact title inside the linked parent folder. Its purpose and working cadence are documented in [WORK.md](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORK.md).
 
 ### The 15 clean registry workbooks
 
