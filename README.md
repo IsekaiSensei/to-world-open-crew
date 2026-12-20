@@ -67,6 +67,7 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 ## Open the right project record
 
 - **Long-term game-to-cinema objective:** [PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md).
+- **Reusable gameplay engine / map-package boundary:** [SHARED_WORLD_INTERACTION_LOOP.md](design/SHARED_WORLD_INTERACTION_LOOP.md) — the common Perceive → Choose → Act → Resolve → Record → Encounter cycle. This is a design contract, not a runtime implementation claim.
 - **Shared item, inventory, spawning, transition and persistence standards:** [GAME_STANDARDS.md](GAME_STANDARDS.md), [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json), and [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json). The example is data, not runtime proof.
 - **World cosmology and story relationships:** [TO_WORLD_COSMOLOGY_FOUNDATION.md](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md). This public record does not replace the controlling World Bible in Drive.
 - **TO FAIRY project scope and World Seed/save/migration direction:** [TO FAIRY World Seed instructions](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md). TO FAIRY is an expanded, distinct project within TO WORLD; this file documents its World Seed and save/migration lane, not the full boundary of the project. Its existing Godot implementation includes construction, growth, replication, power and save systems, but Godot is an implementation expression, not the definition or limit of TO FAIRY. Runtime is not verified by this repository record.
