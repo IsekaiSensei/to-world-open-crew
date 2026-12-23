@@ -2,6 +2,8 @@
 **Additive design record · 22 December 2026**
 **Status:** Design record assembled from owner-provided conversation material and the reported World Bible update. This file does not replace the controlling World Bible in Google Drive, alter existing canon, or claim runtime implementation.
 
+**Document relationship:** This is the earlier conversation-derived working design note. For the structured separation of established definition, proposed mechanics, and implementation status, use the newer [TO DREAM & QIMOTE — Canon and Design Reference](../canon/TO_DREAM_QIMOTE_FRAMEWORK.md). Neither GitHub file replaces the controlling World Bible in Drive.
+
 ## 1. Placement in TO WORLD
 
 TO WORLD is the shared seed and world foundation. READY MAKER ONE remains the MMORPG / film project and recognizable entry point. TO DREAM, QIMOTE, and the Living-Party Raid Engine are connected capabilities and expressions within that shared world, not replacement names, parent folders, or independent world authorities.
