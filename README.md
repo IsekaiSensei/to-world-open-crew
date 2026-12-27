@@ -44,6 +44,18 @@ The Drive lane structure is:
 
 The prototype subfolders are [TO_DOG](https://drive.google.com/drive/folders/1FvxPeK_3OspaiWKY5twk0bVQrlfCwqqP) and [TO_FAIRY](https://drive.google.com/drive/folders/1khVMLkpdtYO6-IYYvG1-nJevlcK7tKbf). Film production's render-prompt subfolder is [Render_Prompts](https://drive.google.com/drive/folders/17uX_1beV5DJYxpjYI6dlUQXiNyvMr2zr).
 
+### 2026-12-27 root migration status
+
+The owner reports that migration batches A–G are complete and that the six Drive lanes above are the current navigation map. The authoritative per-item movement ledger, original and destination parent IDs, reported timestamps, provenance tags, and verification states belong in **Section 5 of the Drive Cross-System Master Index**. This README intentionally does not duplicate that ledger, and its links are navigation rather than independent verification of live Drive state.
+
+**Preservation rule:** `05_Archive_Quarantine` is a preservation vault, not a disposal queue. Historical dialogue logs, old agent profiles, handoff records, issue and pull-request histories, and process artifacts are retained as source material for worldbuilding, stories, documentation, and retrospectives. Preservation does not automatically make an archived item a current instruction, approved canon, or active agent route.
+
+**Placement is not publication:** `00_TO_WORLD_HANDOFF` is located under `04_GERTECH_PUBLISHED`, but folder placement alone does not mean every item inside is approved for public release. Its inbox and historical engine handoff records remain intact; Drive permissions continue to govern access.
+
+**Name is not contents:** The folder still named `Meta MP4s` was audited during the migration. The owner-supplied audit recorded a production manifest and a PNG keyframe, and no MP4 binaries in that folder at audit time. The existing folder name is retained; do not infer its current contents from its name alone.
+
+**Protected holds:** The WORLD BIBLE remains in its original parent folder, and the master `TO WORLD` folder remains at the Drive root.
+
 **Authority boundaries:** GitHub remains the source of truth for executable code, engine builds, technical project records and commit history. Google Drive holds the controlling World Bible, world knowledge and production masters. Google Photos remains the personal archive, isolated from production pipelines and indexers. This README and the public webpage provide navigation only; neither replaces those authorities.
 
 ## Google Drive foundation — Core Canon & Registries (Clean)
