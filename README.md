@@ -42,7 +42,7 @@ The Drive lane structure is:
 | 04 · GERTECH Published | Published GERTECH material | [Open folder](https://drive.google.com/drive/folders/16Q9vylaD0un7BXFKvRi3vzdVhawIE6m8) |
 | 05 · Archive / Quarantine | Historical, unclassified or held material | [Open folder](https://drive.google.com/drive/folders/1o_fg-vj7t1A8e2xxslN9ukE_QKB1oFls) |
 
-The prototype subfolders are [TO_DOG](https://drive.google.com/drive/folders/1FvxPeK_3OspaiWKY5twk0bVQrlfCwqqP) and [TO_FAIRY](https://drive.google.com/drive/folders/1khVMLkpdtYO6-IYYvG1-nJevlcK7tKbf). Film production's render-prompt subfolder is [Render_Prompts](https://drive.google.com/drive/folders/17uX_1beV5DJYxpjYI6dlUQXiNyvMr2zr).
+The prototype subfolders are [TO_DOG](https://drive.google.com/drive/folders/1FvxPeK_3OspaiWKY5twk0bVQrlfCwqqP) and [TO_FAIRY](https://drive.google.com/drive/folders/1khVMLkpdtYO6-IYYvG1-nJevlcK7tKbf). Film production contains [Meta MP4s](https://drive.google.com/drive/folders/1Ywjbj4hh5tVlE3m1ZM66Bj68SKi1NElk) and [Render_Prompts](https://drive.google.com/drive/folders/17uX_1beV5DJYxpjYI6dlUQXiNyvMr2zr). The owner-supplied preflight audit for Meta MP4s recorded a production manifest and a PNG keyframe plate, with no MP4 binaries in that folder at audit time.
 
 ### 2026-12-27 root migration status
 
@@ -54,7 +54,7 @@ The owner reports that migration batches A–G are complete and that the six Dri
 
 **Name is not contents:** The folder still named `Meta MP4s` was audited during the migration. The owner-supplied audit recorded a production manifest and a PNG keyframe, and no MP4 binaries in that folder at audit time. The existing folder name is retained; do not infer its current contents from its name alone.
 
-**Protected holds:** The WORLD BIBLE remains in its original parent folder, and the master `TO WORLD` folder remains at the Drive root.
+**Protected holds:** The WORLD BIBLE remains in its original parent folder, and the master `TO WORLD` folder remains at the Drive root. The owner-reported QC audit also confirms that `99_DUMP_TO_TRASH` (`1qo5uPRhWjzBcAdA20eh2AJyi1CYekXXP`) remains untouched, with no files trashed or deleted. This is a protected hold, not a migration destination.
 
 **Authority boundaries:** GitHub remains the source of truth for executable code, engine builds, technical project records and commit history. Google Drive holds the controlling World Bible, world knowledge and production masters. Google Photos remains the personal archive, isolated from production pipelines and indexers. This README and the public webpage provide navigation only; neither replaces those authorities.
 
