@@ -25,7 +25,7 @@ This is the active **public game design and code collaboration repository** for 
 
 **Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
 
-**Source and publication boundary:** Google Drive remains the private master for original media, production documents, working drafts and the controlling World Bible. This public repository is a curated project reference, website and code surface, not an AI-agent dispatch or handoff system. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) distinguishes established definitions, proposed mechanics and implementation status.
+**Source and publication boundary:** Google Drive remains the private master for original media, production documents, working drafts and the controlling World Bible. This public repository is a curated project reference, website and code surface. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) distinguishes established definitions, proposed mechanics and implementation status.
 
 ## Google Drive foundation — Core Canon & Registries (Clean)
 
@@ -329,7 +329,7 @@ Target layout:
 No folder per minigame, no separate world seed per interface, no duplicate engine game, and no new design/recovery/status folder for every correction.
 
 - No engine is locked. Godot, Unity, Roblox, and Blender may serve as tools or interfaces, but none may create a competing world, inventory, or save authority.
-- The Godot Aqua Workshop baseline is the existing Tetris / Forge Foundry implementation named TETRAFORGE in its project handoff; its Godot runtime is **UNVERIFIED**.
+- The Godot Aqua Workshop baseline is the existing Tetris / Forge Foundry implementation named TETRAFORGE in the project notes; its Godot runtime is **UNVERIFIED**.
 - The Roblox/Luau TETRAFORGE port is a separate engine implementation, not the Godot Aqua Workshop project. Its runtime is also **UNVERIFIED**. No Roblox/Luau project path is present in this repository's current `main` tree, so this README does not claim the port is stored here.
 - The Aqua Workshop local WorldSeed inventory and the universal backpack integration remain **OPEN / UNRESOLVED**. Do not create a second inventory ledger, infer an adapter, or silently migrate existing saves.
 - Existing working functionality stays intact. Extend it through modular nodes and shared interfaces; do not replace it merely because integration work remains.
