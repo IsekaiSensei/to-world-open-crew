@@ -19,7 +19,7 @@ This is the active **public game design and code collaboration repository** for 
 
 | Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD**, under owner-controlled access. |
 | Personal/family photo archive | **Google Photos**, separate from the TO WORLD production library in Drive. Do not treat it as a production asset mirror. |
-| Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
+| Historical TO DOG / TO WORLD source archives | **Private [`to-dog-shared-room`](https://github.com/IsekaiSensei/to-dog-shared-room/blob/main/historical/README.md)** holds recovered agent profiles and handoff source copies; **private [`to-dog-ops`](https://github.com/IsekaiSensei/to-dog-ops/blob/main/dialogue/README.md)** holds dialogue records, issue/PR snapshots and historical profile/voice sources. Preserve as historical source material, not current project authority or active routing. |
 | Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
 | Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
 
