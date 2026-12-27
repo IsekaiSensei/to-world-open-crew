@@ -1,6 +1,9 @@
 # TO FAIRY / GERTECH — modular World Seed and save-memory instructions
 **18 November 2026. Status: controlling design and migration policy; source implementation not runtime-verified.**
 
+**Cross-system home (migration alignment, 2026-12-27):** The owner-reported Drive prototype lane for TO FAIRY is [02_Game_Prototypes / TO_FAIRY](https://drive.google.com/drive/folders/1khVMLkpdtYO6-IYYvG1-nJevlcK7tKbf). The [TO WORLD Cross-System Master Index](https://docs.google.com/document/d/1b5XVN35pfrMA8CfxtdQs3BubsJvyxOf3-2JOaoe4Vhk/edit) is the navigation bridge for Drive record locations and verification. This is a location pointer only: it does not merge TO FAIRY with TO DOG, replace this project's design authority, or claim a fresh runtime verification.
+
+
 ## TO FAIRY project identity and scope
 
 TO FAIRY is an expanded project within TO WORLD, with its own identity, developing world, systems and applications. The name **Fairy** is intentional. Do not narrow the project because the word is widely used in generic fiction, and do not treat the name as a prompt to reduce the project to conventional fairy imagery.
