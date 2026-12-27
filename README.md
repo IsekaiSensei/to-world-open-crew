@@ -27,6 +27,25 @@ This is the active **public game design and code collaboration repository** for 
 
 **Source and publication boundary:** Google Drive remains the private master for original media, production documents, working drafts and the controlling World Bible. This public repository is a curated project reference, website and code surface. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) distinguishes established definitions, proposed mechanics and implementation status.
 
+## Cross-System Navigation
+
+The [TO WORLD Cross-System Master Index](https://docs.google.com/document/d/1b5XVN35pfrMA8CfxtdQs3BubsJvyxOf3-2JOaoe4Vhk/edit) is the navigation bridge between GitHub, Google Drive and Google Photos. It points to each record's owning system and carries the movement ledger, provenance, canon status and verification state. It is not a competing canon or a copy of project files.
+
+The Drive lane structure is:
+
+| Lane | Purpose | Drive location |
+|---|---|---|
+| 00 · Cross-System Navigation | Master index and navigation records | [Open folder](https://drive.google.com/drive/folders/1Tq6cS5Y9BOpcd9hSynnrDZ25QusqUuDr) |
+| 01 · Universe Core Lore | World knowledge, character specifications and architecture | [Open folder](https://drive.google.com/drive/folders/1E600VAvdVxfnUblOreLERRHLnaHSUnTS) |
+| 02 · Game Prototypes | Project-specific prototype records | [Open folder](https://drive.google.com/drive/folders/1v2H-iZF0-Tphhuk1SOdKHwSGlm746G1M) |
+| 03 · Film / Video Production | Film assets and render prompts | [Open folder](https://drive.google.com/drive/folders/1YeQxiRRkW4rmTZoHOpmdwhzctUBQV4YH) |
+| 04 · GERTECH Published | Published GERTECH material | [Open folder](https://drive.google.com/drive/folders/16Q9vylaD0un7BXFKvRi3vzdVhawIE6m8) |
+| 05 · Archive / Quarantine | Historical, unclassified or held material | [Open folder](https://drive.google.com/drive/folders/1o_fg-vj7t1A8e2xxslN9ukE_QKB1oFls) |
+
+The prototype subfolders are [TO_DOG](https://drive.google.com/drive/folders/1FvxPeK_3OspaiWKY5twk0bVQrlfCwqqP) and [TO_FAIRY](https://drive.google.com/drive/folders/1khVMLkpdtYO6-IYYvG1-nJevlcK7tKbf). Film production's render-prompt subfolder is [Render_Prompts](https://drive.google.com/drive/folders/17uX_1beV5DJYxpjYI6dlUQXiNyvMr2zr).
+
+**Authority boundaries:** GitHub remains the source of truth for executable code, engine builds, technical project records and commit history. Google Drive holds the controlling World Bible, world knowledge and production masters. Google Photos remains the personal archive, isolated from production pipelines and indexers. This README and the public webpage provide navigation only; neither replaces those authorities.
+
 ## Google Drive foundation — Core Canon & Registries (Clean)
 
 **Drive entry point:** [TO WORLD — Core Canon & Registries (Clean)](https://drive.google.com/drive/folders/1k1P1dO2j8eu2RmoKawoSAJkSCrgogs57)
@@ -35,7 +54,7 @@ The reported **Option A** result is a curated set of **15 clean, human-readable 
 
 Readers with authorized access to this Drive folder can use this link to open the relevant workbook. This README is a navigation and scope index, not a duplicate workbook archive. Drive's own sharing permissions still control access.
 
-The same Drive collection also contains the reported nested folder **TO WORLD — Chat Fallback, Code & GitHub/Webpage Production Schedule**. Its direct child-folder URL has not been supplied; locate it by exact title inside the linked parent folder. Its purpose and working cadence are documented in [WORK.md](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORK.md).
+
 
 ### The 15 clean registry workbooks
 
