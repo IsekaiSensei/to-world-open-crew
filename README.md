@@ -100,6 +100,7 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 ## Open the right project record
 
 - **Long-term game-to-cinema objective:** [PROJECT_OBJECTIVE.md](PROJECT_OBJECTIVE.md).
+- **Reusable gameplay engine / map-package boundary:** [SHARED_WORLD_INTERACTION_LOOP.md](design/SHARED_WORLD_INTERACTION_LOOP.md) — the common Perceive → Choose → Act → Resolve → Record → Encounter cycle. This is a design contract, not a runtime implementation claim.
 - **Shared item, inventory, spawning, transition and persistence standards:** [GAME_STANDARDS.md](GAME_STANDARDS.md), [UNIVERSAL_GAME_SCHEMA.json](UNIVERSAL_GAME_SCHEMA.json), and [UNIVERSAL_GAME_EXAMPLE.json](UNIVERSAL_GAME_EXAMPLE.json). The example is data, not runtime proof.
 - **World cosmology and story relationships:** [TO_WORLD_COSMOLOGY_FOUNDATION.md](canon/TO_WORLD_COSMOLOGY_FOUNDATION.md). This public record does not replace the controlling World Bible in Drive.
 - **Tier IV / Tier V civilization, biological implants, offline agents, robot swarms, resource allocation, lived-reality overlays, emergent cultures and world-state glitches:** [TO WORLD — Tier IV / Tier V Embodied Agents & Lived Reality Appendix](canon/TO_WORLD_TIER_IV_V_EMBODIED_AGENTS_AND_LIVED_REALITY_APPENDIX_2026-12-22.md). Additive concept appendix dated 22 December 2026; it does not replace the controlling World Bible or modify individual project records.
