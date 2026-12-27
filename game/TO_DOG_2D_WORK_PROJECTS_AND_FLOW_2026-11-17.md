@@ -1,6 +1,9 @@
 # TO DOG / GERTECH — Godot 2D playable game: flow + Work coding projects
 **Status:** Implementation map (2026-11-17).
 
+**Cross-system home (migration alignment, 2026-12-27):** The owner-reported Drive lane for TO DOG reference workbooks is [02_Game_Prototypes / TO_DOG](https://drive.google.com/drive/folders/1FvxPeK_3OspaiWKY5twk0bVQrlfCwqqP). The owner identifies two retained spreadsheet references there: the TO DOG manufacturing / items workbook and the Dyson Relay hardware BOM. Their original `.dat` filenames, file IDs, parent change and reported verification remain in [Section 5 of the Cross-System Master Index](https://docs.google.com/document/d/1b5XVN35pfrMA8CfxtdQs3BubsJvyxOf3-2JOaoe4Vhk/edit). This GitHub document points to those Drive sources; it does not duplicate their contents. Their presence is not proof of hardware assembly, electrical validation, code integration, or runtime testing.
+
+
 **Priority Zero alignment:** This complete 2D campaign slice advances modular gameplay, persistent characters and objects, recoverable event history, reusable visual assets, and real transitions between worlds. Future Ready Maker One MMORPG and film-production objectives remain separate expansions, not an excuse to delay a playable 2D game.
 
 ## Product target and current evidence
