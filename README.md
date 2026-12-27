@@ -8,16 +8,16 @@
 
 This is the active **public game design and code collaboration repository** for TO WORLD. This README is its current project map and engineering entry point. Start here, then open the exact project instruction or source named below.
 
-**Repository name:** the legacy URL `IsekaiSensei/to-dog-open-crew` now redirects to this same repository. Use **`IsekaiSensei/to-world-open-crew`** as the canonical name in new links and handoffs.
+**Repository name:** the legacy URL `IsekaiSensei/to-dog-open-crew` now redirects to this same repository. Use **`IsekaiSensei/to-world-open-crew`** as the canonical repository name.
 
 ## Where things live
 
 | Need | Correct place |
 |---|---|
 | Public-safe game design, code, schemas, technical records and owner-cleared project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
-| Public-facing project doorway and approved agent reference profiles | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
-| Agent execution, usage-cap fallback and weekly production cadence | [WORK — Start Here](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORK.md) |
-| Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD.** Gemini / CO is the primary steward. |
+| Public social link hub | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
+
+| Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD**, under owner-controlled access. |
 | Personal/family photo archive | **Google Photos**, separate from the TO WORLD production library in Drive. Do not treat it as a production asset mirror. |
 | Historical TO DOG / TO WORLD reference archive | **Private `to-dog-shared-room`.** Archive only, not current project authority or active production routing. |
 | Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
@@ -25,7 +25,7 @@ This is the active **public game design and code collaboration repository** for 
 
 **Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
 
-**Cross-platform coordination:** Follow [CROSS_PLATFORM_AGENT_SYNC_PROTOCOL.md](CROSS_PLATFORM_AGENT_SYNC_PROTOCOL.md) for the GitHub / Google Drive split, agent responsibilities, handoff receipts, access diagnosis, and reciprocal QC. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December conversation-derived design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) separates established owner-directed definition, proposed mechanics, and implementation status.
+**Source and publication boundary:** Google Drive remains the private master for original media, production documents, working drafts and the controlling World Bible. This public repository is a curated project reference, website and code surface, not an AI-agent dispatch or handoff system. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) distinguishes established definitions, proposed mechanics and implementation status.
 
 ## Google Drive foundation — Core Canon & Registries (Clean)
 
@@ -33,7 +33,7 @@ This is the active **public game design and code collaboration repository** for 
 
 The reported **Option A** result is a curated set of **15 clean, human-readable `.xlsx` registry workbooks** copied into this folder after selecting the latest / most complete versions and deduplicating the export set. The original `.dat` export files were reported as left untouched. This folder is the working entry point for these cleaned registries; it does **not** replace the controlling World Bible, source conversations, original media, or project-specific source records elsewhere in Drive.
 
-Agents with access to both GitHub and this Drive folder should use this link to open the actual workbook relevant to their task. This README is a navigation and scope index, not a duplicate workbook archive. Drive's own sharing permissions still control access.
+Readers with authorized access to this Drive folder can use this link to open the relevant workbook. This README is a navigation and scope index, not a duplicate workbook archive. Drive's own sharing permissions still control access.
 
 The same Drive collection also contains the reported nested folder **TO WORLD — Chat Fallback, Code & GitHub/Webpage Production Schedule**. Its direct child-folder URL has not been supplied; locate it by exact title inside the linked parent folder. Its purpose and working cadence are documented in [WORK.md](https://github.com/IsekaiSensei/chat.work.open.ai/blob/main/WORK.md).
 
@@ -74,19 +74,19 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 - **Tier IV / Tier V civilization, biological implants, offline agents, robot swarms, resource allocation, lived-reality overlays, emergent cultures and world-state glitches:** [TO WORLD — Tier IV / Tier V Embodied Agents & Lived Reality Appendix](canon/TO_WORLD_TIER_IV_V_EMBODIED_AGENTS_AND_LIVED_REALITY_APPENDIX_2026-12-22.md). Additive concept appendix dated 22 December 2026; it does not replace the controlling World Bible or modify individual project records.
 - **TO DREAM, QIMOTE, Living-Party Raid Engine, Six-Axis Access, and Framework Breaker:** [Additive design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md). Conversation-derived design reference; not a replacement World Bible or implementation claim.
 - **TO FAIRY project scope and World Seed/save/migration direction:** [TO FAIRY World Seed instructions](game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md). TO FAIRY is an expanded, distinct project within TO WORLD; this file documents its World Seed and save/migration lane, not the full boundary of the project. Its existing Godot implementation includes construction, growth, replication, power and save systems, but Godot is an implementation expression, not the definition or limit of TO FAIRY. Runtime is not verified by this repository record.
-- **GERTECH Aqua Workshop source and current verification record:** [Godot project source](godot/GERTECH_Aqua_Workshop/) and [GODOT_CURRENT_BUILD_HANDOFF.md](game/GODOT_CURRENT_BUILD_HANDOFF.md). Do not confuse this Aqua Workshop baseline with the separate TO FAIRY World Seed direction.
+- **GERTECH Aqua Workshop source:** [Godot project source](godot/GERTECH_Aqua_Workshop/). Its runtime status remains unverified in this repository. Do not confuse this Aqua Workshop baseline with the separate TO FAIRY World Seed direction.
 - **Current game verification tasks:** [GERTECH_GAME_TASK_REGISTER_2026-11-26.md](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
 - **GERTECH visual language and renderer guidance:** [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), including the living electronic infrastructure direction from component scale through network and environment. This is visual/design guidance, not proof of a model, circuit, or runtime implementation.
 - **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
 
 ## How work is organized
 
-**Pages → Scrolls → Books → Bowls** is the information and agent-handoff method. It is not the structure of the game world, a game mechanic, or a project/folder hierarchy.
+**Pages → Scrolls → Books** is an information organization pattern for the reference material. It is not the structure of the game world, a game mechanic, or a software project hierarchy.
 
 - A **Page** preserves one source-attributed piece of information, with its origin, date, version and status.
-- A **Scroll** groups related Pages into a traceable handoff or working bundle while preserving the source material.
+- A **Scroll** groups related Pages into a readable reference collection while preserving source attribution.
 - A **Book** collects related work into an organized, versioned body of material.
-- A **Bowl / Fishbowl** is the working collection prepared for an agent: the relevant Pages, Scrolls, Books and task context that agent needs.
+
 
 The GERTECH art-direction use of **Scroll** is separate: curated JPEG visual-reference sheets, documented in [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md).
 
@@ -181,7 +181,7 @@ This rule exists because the repeated failures came from assistant liberties tak
 
 ### Existing implementation baselines
 
-- **Godot Aqua Workshop:** the existing Godot 4.7 Aqua Workshop / Forge Loft source contains the Tetris / Forge Foundry minigame. Its project handoff calls the minigame **TETRAFORGE**. The Godot runtime remains **UNVERIFIED**. See [Godot current build handoff](game/GODOT_CURRENT_BUILD_HANDOFF.md).
+- **Godot Aqua Workshop:** the existing Godot 4.7 Aqua Workshop / Forge Loft source contains the Tetris / Forge Foundry minigame, identified in the project notes as **TETRAFORGE**. The Godot runtime remains **UNVERIFIED**.
 - **Roblox/Luau TETRAFORGE port:** a separate Roblox/Luau implementation, not the Godot Aqua Workshop baseline. Its runtime remains **UNVERIFIED**. The current `main` tree of this repository contains no Roblox/Luau project path, so no in-repository source location is claimed.
 - **Inventory integration:** the Aqua Workshop's local WorldSeed inventory and the universal portable backpack remain **OPEN / UNRESOLVED**. Do not duplicate inventory, assume an adapter, or migrate saves without an explicit versioned bridge and preservation tests.
 
@@ -336,7 +336,7 @@ No folder per minigame, no separate world seed per interface, no duplicate engin
 - Do not copy an isolated prototype into the active runtime and call it integrated.
 - Keep original art, video, audio, and private production masters in their authorized storage. Do not put art binaries in Git.
 - Keep source code and the technical data needed to build the game here.
-- Do not recreate missing authority files or change protected orders without the required owner procedure.
+
 - Do not add another explanation document when this README or an existing source file can be corrected.
 
 ---
@@ -360,7 +360,7 @@ A passing unit test for an isolated prototype is not a passing integration test.
 
 ## 8. Current repository status
 
-The existing tree contains separate Godot, Unity, and World Seed implementations and many design, recovery, handoff, and status directories. Their presence does not establish that they share one world, one component identity model, or one persistence path.
+The existing tree contains separate Godot, Unity, and World Seed implementations and many design, recovery, and status directories. Their presence does not establish that they share one world, one component identity model, or one persistence path.
 
 **Current status: the complete integrated game described here is not yet verified in code.** Existing engine projects and working functionality remain distinct implementation baselines. Their integration status must be tested against the shared contracts; unverified integration does not make existing functionality disposable.
 
