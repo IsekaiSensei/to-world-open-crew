@@ -15,7 +15,7 @@ This is the active **public game design and code collaboration repository** for 
 | Need | Correct place |
 |---|---|
 | Public-safe game design, code, schemas, technical records and owner-cleared project changes | **This repository:** [to-world-open-crew](https://github.com/IsekaiSensei/to-world-open-crew) |
-| Public social link hub | [chat.work.open.ai](https://github.com/IsekaiSensei/chat.work.open.ai) |
+| Public human- and machine-readable project wiki | [chat.work.open.ai](https://chat.work.open.ai) — curated HTML reading surface for owner-cleared public references; derivative view, not an independent canon or data authority. |
 
 | Complete private/working source library, original media, native production documents, production masters and controlling World Bible | **Google Drive — TO WORLD**, under owner-controlled access. |
 | Personal/family photo archive | **Google Photos**, separate from the TO WORLD production library in Drive. Do not treat it as a production asset mirror. |
@@ -23,13 +23,22 @@ This is the active **public game design and code collaboration repository** for 
 | Reader-facing World Book | The [native GitHub Wiki](https://github.com/IsekaiSensei/to-world-open-crew/wiki) is the selected destination. The feature is enabled, but Home/sidebar publication is not yet readback-verified; use this README until the live Wiki pages are confirmed. Static-site ZIPs are not published pages. |
 | Conversation recovery and working history | ChatGPT conversations and Library. Use them to recover owner statements and sources; do not make them a second project database. |
 
-**Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission.
+**Storage boundary:** Keep code and technical build records in GitHub, not Google Drive. Keep original artwork, photographs, video, audio and native production masters in their authorized source storage, not in this public repository. Film-specific shot timing, clip/batch queues, render receipts, private identity references and private asset-index associations remain with the controlling production records in Google Drive; do not create a shadow copy here. Drive is not an automatic mirror of GitHub. A connector read does not itself grant edit or publication permission. The public [chat.work.open.ai project wiki](https://chat.work.open.ai) is a curated reader-facing HTML view of owner-cleared public material. It links back to owning source records and is not a new authority tier.
 
 **Source and publication boundary:** Google Drive remains the private master for original media, production documents, working drafts and the controlling World Bible. This public repository is a curated project reference, website and code surface. The additive [TO DREAM / QIMOTE / Six-Axis design record](design/TO_DREAM_QIMOTE_AND_SIX_AXIS_FRAMEWORK_2026-12-22.md) records the 22 December design without replacing the controlling World Bible. The structured [TO DREAM & QIMOTE canon reference](canon/TO_DREAM_QIMOTE_FRAMEWORK.md) distinguishes established definitions, proposed mechanics and implementation status.
 
 ## Cross-System Navigation
 
 The [TO WORLD Cross-System Master Index](https://docs.google.com/document/d/1b5XVN35pfrMA8CfxtdQs3BubsJvyxOf3-2JOaoe4Vhk/edit) is the navigation bridge between GitHub, Google Drive and Google Photos. It points to each record's owning system and carries the movement ledger, provenance, canon status and verification state. It is not a competing canon or a copy of project files.
+
+### Four-tier ownership and provenance model
+
+1. **Tier 1 — GitHub:** executable code, schemas, technical project records, owner-cleared public-safe design records and commit history. Project-specific code and accepted builds remain in their owning repositories.
+2. **Tier 2 — Google Drive:** controlling World Bible, original source records, working drafts, native production documents, media and production masters.
+3. **Tier 3 — Google Photos:** personal/family photo archive, isolated from production pipelines and project indexing.
+4. **Tier 4 — TO WORLD Cross-System Master Index:** navigation, movement ledger, provenance, canon status and verification state. It points to authorities; it is not another authority.
+
+The public chat.work.open.ai HTML wiki is a reader-facing view of owner-cleared public information. It is not a fifth tier, a replacement World Bible or a parallel project database. Preserve the seven provenance labels exactly: OWNER-STATED, OWNER-SUPPLIED, OWNER-APPROVED, ASSISTANT-PROPOSED, INFERENCE, UNVERIFIED and SUPERSEDED.
 
 The Drive lane structure is:
 
@@ -109,6 +118,18 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 - **Current game verification tasks:** [GERTECH_GAME_TASK_REGISTER_2026-11-26.md](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
 - **GERTECH visual language and renderer guidance:** [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), including the living electronic infrastructure direction from component scale through network and environment. This is visual/design guidance, not proof of a model, circuit, or runtime implementation.
 - **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
+
+## READY MAKER ONE — additive architecture designs
+
+The following dated pages connect the current READY MAKER ONE discussions without replacing existing canon, project code, source archives or historical film matrices. Each remains a **design draft** until the owner explicitly approves promotion.
+
+- **[Inherit, Abstract, Transform](design/READY_MAKER_ONE_PHILOSOPHY_INHERIT_ABSTRACT_TRANSFORM_2026-12-27.md):** gameplay inheritance, Pong as a primitive abstraction laboratory, Pair Bond, Cursor Manifestation, Holodeck Code and game-to-cinema continuity.
+- **[The World Seed Reads the Character](design/READY_MAKER_ONE_WORLD_SEED_READS_CHARACTER_2026-12-27.md):** World Seed × Character Sheet × Gameplay Library × Player Intent; OPEN-field handling; character identity and Character Lattice boundaries; proposed character-to-game compiler.
+- **[The Cyber World Inversion](design/READY_MAKER_ONE_CYBER_WORLD_INVERSION_2026-12-27.md):** failed-colony archaeology, ORCON scout-seeded frontier worlds, Broken Spawner → Player Spawner, human-machine inversion, Variable Voxel and the restoration gameplay proposal.
+- **[The Meatball Sub Vertical Slice](design/READY_MAKER_ONE_MEATBALL_SUB_VERTICAL_SLICE_2026-12-27.md):** Page Two one-product-line economy, original human request, Mars grocery story boundaries, MORGUE, Abacus/Aaron and the first inspectable economic transaction.
+- **[Holodeck Protocol v0.1](design/HOLODECK_PROTOCOL_v0_1.json)** and its [JSON Schema](design/HOLODECK_PROTOCOL_v0_1.schema.json): additive lifecycle and authority contract. This is a descriptive design protocol, not a runtime save schema or implemented compiler.
+
+These pages preserve the distinction between owner-stated premises, owner-supplied source material, assistant synthesis, inference and unverified implementation. They do not modify the World Bible, UNIVERSAL_GAME_SCHEMA.json, the construction World Seed schema, source game saves, protected instructions, or the historical VIDEO GAME PLAY → MOVIE MATRIX.
 
 ## How work is organized
 
