@@ -31,7 +31,15 @@
     "cinematic_history",
     "known_unimplemented_or_unverified",
     "acceptance_tests",
-    "promotion_policy"
+    "promotion_policy",
+    "scale_recursion",
+    "atlas_world_realization",
+    "pair_bond",
+    "cursor_manifestation",
+    "asymmetric_cross_play",
+    "outward_bridges",
+    "outward_bridges_note",
+    "guardrails"
   ],
   "properties": {
     "protocol_id": {
@@ -635,6 +643,169 @@
         "no_overwrite": {
           "type": "string"
         }
+      }
+    },
+    "scale_recursion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "principle": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "atlas_world_realization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "software_boundary",
+        "identity_rule"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "software_boundary": {
+          "type": "string"
+        },
+        "identity_rule": {
+          "type": "string"
+        }
+      }
+    },
+    "pair_bond": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "learning_cycle",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "learning_cycle": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "cursor_manifestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "boundary",
+        "source_phrase",
+        "status"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "boundary": {
+          "type": "string"
+        },
+        "source_phrase": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "asymmetric_cross_play": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "shared_state_required",
+        "examples",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "principle": {
+          "type": "string"
+        },
+        "shared_state_required": {
+          "const": true
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "outward_bridges": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description",
+          "requirements",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "outward_bridges_note": {
+      "type": "string"
+    },
+    "guardrails": {
+      "type": "array",
+      "items": {
+        "type": "string"
       }
     }
   }
