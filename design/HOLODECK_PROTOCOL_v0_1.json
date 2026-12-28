@@ -1,0 +1,270 @@
+{
+  "protocol_id": "to-world:holodeck-protocol",
+  "protocol_version": "0.1.0",
+  "title": "HOLODECK_PROTOCOL_v0.1",
+  "project": "READY MAKER ONE",
+  "shared_world": "TO WORLD",
+  "record_date": "2026-12-27",
+  "status": "DESIGN_DRAFT",
+  "purpose": "Define the contract for interpreting player intent, generating validated seeds and playable experiences, rendering shared world state through different interfaces, and preserving consequential changes.",
+  "authority_boundary": {
+    "owner": "Ryan / authorized world owner",
+    "source_of_truth": "World Seed, controlling project records, and accepted persistent world state",
+    "llm_role": "Interpret language, inspect available context, and propose actions or seed changes",
+    "player_role": "Authorize consequential persistent changes and choose among valid proposals",
+    "world_engine_role": "Validate constraints and resolve actual state changes",
+    "renderer_role": "Present state through a selected interface; never own or mutate canonical state by rendering alone",
+    "memory_role": "Persist accepted identities, state, history, provenance, and versioned transitions"
+  },
+  "governance": {
+    "four_tier_architecture": {
+      "tier_1": "GitHub: executable code, schemas, technical project records, public-safe additive design records and commit history",
+      "tier_2": "Google Drive: controlling World Bible, original source records, working drafts, media and production masters",
+      "tier_3": "Google Photos: personal/family archive, isolated from production pipelines",
+      "tier_4": "TO WORLD Cross-System Master Index: navigation bridge, provenance, movement and verification ledger; not a competing source of truth"
+    },
+    "public_wiki": "chat.work.open.ai is a reader-facing human- and machine-readable view of owner-cleared public references. It is derivative navigation/presentation, not a fifth authority tier or replacement source.",
+    "provenance_tags": [
+      "OWNER-STATED",
+      "OWNER-SUPPLIED",
+      "OWNER-APPROVED",
+      "ASSISTANT-PROPOSED",
+      "INFERENCE",
+      "UNVERIFIED",
+      "SUPERSEDED"
+    ],
+    "status_is_explicit": true
+  },
+  "inputs": {
+    "required": [
+      "world_seed_reference",
+      "character_record_reference",
+      "gameplay_library_references",
+      "player_intent"
+    ],
+    "world_seed_reference": {
+      "description": "The shared world identity, revision, origin evidence, geometry, rules, locations, connected systems and current state.",
+      "schema_authority": "Reference the existing World Seed domain; do not duplicate the construction schema."
+    },
+    "character_record_reference": {
+      "description": "Original character record plus explicit D&D sheet where applicable. Preserve identity, known capabilities, equipment, relationships, history and OPEN fields.",
+      "open_field_policy": "OPEN means unknown. Never fill an OPEN field with an invented default."
+    },
+    "gameplay_library_references": {
+      "description": "Reusable gameplay abstractions, player verbs, inputs, targets, preconditions, state changes, feedback and code/source status."
+    },
+    "player_intent": {
+      "description": "Natural-language request, target, current context and desired outcome.",
+      "examples": [
+        "I'd like my Breast Plate please.",
+        "Can I have a meatball sub?"
+      ],
+      "interpretation_is_not_execution": true
+    },
+    "optional_inputs": [
+      "current_session_reference",
+      "rendering_profile",
+      "authorized_capability_profile",
+      "paired_agent_references",
+      "source_asset_references"
+    ]
+  },
+  "world_origin": {
+    "field": "origin_class",
+    "proposed_values": [
+      "ORCON_SCOUT_SEEDED",
+      "FAILED_COLONY",
+      "OTHER",
+      "OPEN"
+    ],
+    "status": "ASSISTANT-PROPOSED classification to preserve distinct world histories; not yet owner-approved as a schema enum",
+    "rule": "Scout-seeded frontier infrastructure and decayed failed-colony infrastructure must not be collapsed into one origin explanation."
+  },
+  "lifecycle": [
+    "INTENT",
+    "INTERPRET",
+    "SEED",
+    "VALIDATE",
+    "COMPILE",
+    "RESOLVE",
+    "RENDER",
+    "SAVE",
+    "ENCOUNTER"
+  ],
+  "lifecycle_contracts": {
+    "INTENT": "Receive the player's natural-language request and identify its actor, target, world and session context.",
+    "INTERPRET": "Resolve the request against sourced character capabilities, current world state, gameplay verbs, permissions and known unknowns.",
+    "SEED": "Create a uniquely identified candidate object, action, encounter, construction or experience. Preserve parent world and source references.",
+    "VALIDATE": "Check data structure, world rules, character capability, material/connection compatibility, resources, permissions, safety and runtime support.",
+    "COMPILE": "Map validated data and interactions to a supported engine or display adapter. Report unsupported requirements instead of silently substituting behavior.",
+    "RESOLVE": "The world engine applies the actual rules and returns success/failure plus actual state changes. The LLM cannot declare success.",
+    "RENDER": "Present the resolved world state through a selected display profile. Presentation changes do not alter canonical state.",
+    "SAVE": "Persist accepted changes atomically with stable IDs, version information, event provenance and a recoverable prior state.",
+    "ENCOUNTER": "Expose the changed world to the player and compatible participants. A new encounter may generate another intent."
+  },
+  "validation": {
+    "required_checks": [
+      "schema_and_version",
+      "source_and_provenance",
+      "stable_identity_and_references",
+      "character_capabilities_and_OPEN_fields",
+      "world_origin_and_current_state",
+      "geometry_and_connection_validity",
+      "material_and_function_compatibility",
+      "resource_and_dependency_availability",
+      "permissions_and_owner_authority",
+      "runtime_and_renderer_capability",
+      "physical_safety_if_applicable"
+    ],
+    "fail_policy": "DO_NOT_COMMIT_INVALID_OR_UNVERIFIED_STATE",
+    "unknown_policy": "PRESERVE_AS_OPEN_AND_REPORT",
+    "player_approval_required_for": [
+      "persistent world mutations",
+      "creation or deletion of persistent entities",
+      "ownership or authority changes",
+      "cross-world transfers with persistent consequences",
+      "physical-world actuation"
+    ]
+  },
+  "transfer": {
+    "presentation_model": "VARIABLE_VOXEL",
+    "visual_rule": "The transfer presentation may change according to the world, game, camera and display. Do not hard-code a physical zipper, DNA helix or portal as the universal connector.",
+    "transaction_identity_persists": true,
+    "logical_transaction_sequence": [
+      "REQUEST",
+      "SOURCE",
+      "RECEIVE",
+      "CAPSULE",
+      "TABLE",
+      "QC",
+      "RETURN",
+      "CLOSE"
+    ],
+    "sequence_status": "OWNER-SUPPLIED historical GERTECH transaction reference; use only where the connected process applies",
+    "rule": "Variable presentation does not change source/destination identity, transaction state, quality result, object identity or persistent record."
+  },
+  "rendering": {
+    "principle": "RENDER_FROM_SHARED_WORLD_STATE",
+    "candidate_profiles": [
+      "2D",
+      "3D",
+      "GODOT",
+      "UNITY",
+      "UNREAL",
+      "WEB",
+      "VR",
+      "AR_PASSTHROUGH",
+      "MIXED_REALITY"
+    ],
+    "profile_status": "Target adapters are not all implemented or verified",
+    "rules": [
+      "A renderer is a view, not the owner of world state.",
+      "Different visual styles must preserve stable entity identity and functional relationships.",
+      "Appearance and detail settings are not saved construction truth.",
+      "A generated frame is not proof of a working scene, collision model or physical object.",
+      "The same world may support asymmetric views when all participants use a validated shared-state bridge."
+    ]
+  },
+  "persistence": {
+    "authority": "SHARED_WORLD_MEMORY",
+    "rules": [
+      "Preserve stable world, character, entity, component, assembly, spawn-point and event IDs.",
+      "Preserve geometry, transforms, ports, topology, materials, state, inventory references and relevant events in their owning schemas.",
+      "Use the existing universal game schema for portable items, backpack entries, spawn points, spawners, transitions and game-local runtime state.",
+      "Use the separate construction World Seed domain for its module/connection data.",
+      "Do not create duplicate inventory, duplicate world seeds or competing save authorities.",
+      "Use versioned, atomic writes and reversible migrations.",
+      "Do not silently reset progress, delete unsupported items or fabricate historical events.",
+      "A failed transition leaves the last accepted save available.",
+      "A new renderer must not regenerate the world or overwrite its history."
+    ],
+    "schema_references": [
+      "UNIVERSAL_GAME_SCHEMA.json",
+      "GAME_STANDARDS.md",
+      "world_seed_v0_1/world_seed.schema.json",
+      "game/TO_FAIRY_WORLD_SEED_CURRENT_INSTRUCTIONS_2026-11-18.md"
+    ],
+    "schema_scope_warning": "These existing schemas cover separate domains and are not a complete Holodeck event/character/compiler schema. Do not silently extend or merge them in this draft."
+  },
+  "memory_ownership": {
+    "enabled_as_world_rule": true,
+    "source": "WORLD BIBLE — GERTECH, 2026-12-26 entry",
+    "principle": "Hardware without memory turns the previous build into the next boss.",
+    "material_responsibility": true,
+    "six_way_resource_triage": [
+      "Humans",
+      "The User",
+      "The Machine",
+      "The Data Center",
+      "Exploration",
+      "Sustenance"
+    ],
+    "separation_rule": "This resource triage is not the Six-Axis Classification."
+  },
+  "six_axis_framework": {
+    "domains": [
+      "Organic",
+      "Mystical",
+      "Quantum",
+      "Technical",
+      "Alien",
+      "Interdimensional"
+    ],
+    "rule": "These are simultaneous framework domains, not a sequential level ladder. Framework access introduces permanent world-history changes and framework debt."
+  },
+  "truth_gate": {
+    "source_rule": "TRUTH = EVIDENCE AND VERIFIED",
+    "conceptual_logic": "TRUTH = E AND C",
+    "E": "Evidence supports the claim.",
+    "C": "The claim has been checked against its source or an independent observation.",
+    "rule": "Approval, reward, confidence or repeated AI wording does not substitute for evidence. A failed gate means not verified, not automatically false."
+  },
+  "physical_world": {
+    "default_mode": "VIRTUAL_ONLY",
+    "separate_authorization_required": true,
+    "requirements": [
+      "Explicit owner/operator permission",
+      "Validated device and interface",
+      "Separate physical safety review",
+      "Human supervision where required",
+      "Clear separation between simulation and physical actuation",
+      "Physical execution evidence recorded separately from virtual events"
+    ],
+    "rule": "A virtual capability, avatar action or successful simulation does not automatically authorize or prove real-world robotic or mechanical operation."
+  },
+  "cinematic_history": {
+    "principle": "The game determines who wins. The history reveals how. The studio discovers and makes the movie inside it.",
+    "rules": [
+      "Preserve source gameplay events before adapting them.",
+      "Link opt-in clips and reactions to authoritative event IDs where available.",
+      "Keep actual event records distinct from screenplay, animation, generated visuals and dramatic recreation.",
+      "Do not overwrite the original event history with its cinematic adaptation."
+    ]
+  },
+  "known_unimplemented_or_unverified": [
+    "Automated Character-Sheet-to-Game compiler",
+    "General-purpose Holodeck runtime",
+    "Live cross-engine persistence across Godot, Unity, Unreal and Web",
+    "Universal Backpack integration with existing Godot workshop saves",
+    "Variable Voxel runtime adapter",
+    "Playable Cyber World ruin and Broken Spawner-to-Player-Spawner restoration loop",
+    "Pair Bond skill-learning loop",
+    "General altered-reality execution and physical robotics bridge"
+  ],
+  "acceptance_tests": [
+    "Load one World Seed and one Character Sheet while preserving OPEN fields.",
+    "Interpret one natural-language request into explicit candidate verbs and requirements.",
+    "Reject or preserve unsupported requirements instead of inventing success.",
+    "Validate one geometry/connection or game action through its owning schema.",
+    "Resolve one action in an actual supported runtime.",
+    "Render the same accepted state through a second view without creating a second world identity.",
+    "Save, close, reload and verify stable IDs and consequences.",
+    "Record source, authorization, resolution and verification state for the action."
+  ],
+  "promotion_policy": {
+    "current_state": "DESIGN_DRAFT",
+    "runtime_claims": "PROHIBITED_UNTIL_TESTED",
+    "canon_promotion": "Requires explicit owner approval and source alignment",
+    "no_overwrite": "Existing schemas, project saves, source masters and historical records remain unchanged by this protocol draft."
+  }
+}
