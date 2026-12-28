@@ -266,5 +266,100 @@
     "runtime_claims": "PROHIBITED_UNTIL_TESTED",
     "canon_promotion": "Requires explicit owner approval and source alignment",
     "no_overwrite": "Existing schemas, project saves, source masters and historical records remain unchanged by this protocol draft."
-  }
+  },
+  "scale_recursion": {
+    "principle": "If it happens on a small scale, the large scale is mimicking it.",
+    "rule": "A large-scale echo must be causally related to the local action, evidence or state change; do not use it as arbitrary spectacle.",
+    "status": "OWNER-STATED conceptual rule; exact implementation remains project-specific."
+  },
+  "atlas_world_realization": {
+    "role": "Fictional cosmology in which games, stories, templates and simulations can become realities within the narrative.",
+    "software_boundary": "This is not a claim that a real Atlas service or software engine exists.",
+    "identity_rule": "A world or character may cross presentations while preserving source identity, provenance and recorded history."
+  },
+  "pair_bond": {
+    "role": "Proposed relationship for complementary capabilities to cooperate and develop reusable skills.",
+    "learning_cycle": [
+      "LIMITATION_EXPOSED",
+      "PARTNER_COMPLEMENT",
+      "JOINT_ACTION",
+      "WORLD_ENGINE_VALIDATION",
+      "METHOD_RECORDED",
+      "INDEPENDENT_RETEST"
+    ],
+    "rule": "A successful joint action becomes a candidate skill only after an observable test; do not assume dialogue alone trains an agent.",
+    "status": "DESIGN_PROPOSAL_NOT_IMPLEMENTED"
+  },
+  "cursor_manifestation": {
+    "role": "Active interaction interface for sensing, selecting, connecting, constructing and manipulating the world.",
+    "boundary": "Do not prematurely define Cursor as a separate character species, a skin, one AI agent or one hardware device.",
+    "source_phrase": "I sense, I materialize, I see, I matter, I form.",
+    "status": "OWNER-STATED design direction; specific runtime embodiment remains OPEN."
+  },
+  "asymmetric_cross_play": {
+    "principle": "Different participants may manage, build, inhabit or explore the same world through different interfaces and viewpoints.",
+    "shared_state_required": true,
+    "examples": [
+      "builder/management view",
+      "first-person inhabitation view",
+      "VR/AR view",
+      "cursor/workshop view"
+    ],
+    "rule": "Different interfaces must not create duplicate world identity, duplicate inventory authority or competing saves.",
+    "status": "DESIGN_TARGET; live cross-engine persistence not verified."
+  },
+  "outward_bridges": [
+    {
+      "name": "GAMEPLAY_TO_MOVEMENT_DATA",
+      "description": "Gameplay actions may produce motion data usable as a source for later movement or robotics work.",
+      "requirements": [
+        "stable source identity",
+        "timestamps and event context",
+        "permission",
+        "separate physical validation"
+      ],
+      "status": "DESIGN_TARGET_NOT_IMPLEMENTED"
+    },
+    {
+      "name": "BUILDINGS_TO_BUILDABLE_CONSTRUCTIONS",
+      "description": "World structures may be exported as buildable construction outputs.",
+      "requirements": [
+        "verified geometry",
+        "materials and component identity",
+        "connection data",
+        "structural review",
+        "separate physical certification"
+      ],
+      "status": "DESIGN_TARGET_NOT_IMPLEMENTED"
+    },
+    {
+      "name": "PARTS_TO_PRINTABLE_FILES",
+      "description": "Modular components may be exported as printable 3D files.",
+      "requirements": [
+        "source part identity",
+        "geometry and transforms",
+        "manufacturing constraints",
+        "revision and provenance"
+      ],
+      "status": "DESIGN_TARGET_NOT_IMPLEMENTED"
+    },
+    {
+      "name": "CHARACTERS_TO_DOWNLOADABLE_CHARACTERS",
+      "description": "Characters may be exported as reusable downloadable assets.",
+      "requirements": [
+        "character identity",
+        "asset rights and permissions",
+        "rig and animation compatibility",
+        "source provenance"
+      ],
+      "status": "DESIGN_TARGET_NOT_IMPLEMENTED"
+    }
+  ],
+  "outward_bridges_note": "These are four design bridges, not completed export capabilities. ATLAS is a separate post-read of camera/movement data the game already generates and collects; do not claim or create a new capture pipeline without locating the actual source and approved work order.",
+  "guardrails": [
+    "A character, body, skin, chassis, loadout, role and renderer are separate identities or presentation fields.",
+    "A local event may have a large-scale echo only where the causal relationship is recorded.",
+    "World generation, Atlas fiction and actual software integration must remain separately labelled.",
+    "Outward exports preserve source identity and provenance and require their own validation and permissions."
+  ]
 }
