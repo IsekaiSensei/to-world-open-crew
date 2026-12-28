@@ -164,6 +164,34 @@ These are source-originated story components. Do not invent their exact chronolo
 
 The Cyber World can use crystalline computing as a bridge between technology, material change and the inhabitants' mythology. Its exact mechanics remain source-dependent.
 
+## 8A. MORGUE and Abacus / Aaron: connected themes, separate records
+
+The Cyber World inversion has two additional source connections that should remain distinct.
+
+### GERTECH MORGUE: the industrial recovery system
+
+GERTECH MORGUE is an established industrial system documented in the READY MAKER ONE master baseline. Its recorded functions include mineral identification and sorting, calcium-carbonate components, carbon / graphene-like meshes, and directed material growth. It separates material processing from final assembly.
+
+The Day 01 manufacturing sequence is:
+
+**AGUA ARRIVAL → GERTECH MORGUE → FRIENDS FABRICATION.**
+
+A decayed colony facility can be investigated and reclaimed as part of a larger industrial recovery story. But the MORGUE's specific processes must follow their own source records. Do not reinterpret the word as a generic biological resurrection machine, and do not invent its acronym expansion.
+
+### Abacus and Aaron: the human-machine identity conflict
+
+The separate Abacus / Aaron story records a machine formed from scattered pieces of Aaron and described as:
+
+**A MACHINE THAT HAS FAITH BUT NO SOUL.**
+
+The story explores calculation, faith, conscience, providence and agency. Its established Lich King production treatment presents Abacus and Aaron as one physical figure with the human/machine relationship made visible through reflection and circuitry, not as two automatically separate men.
+
+The Refuge of the Lich King adds a rescue dilemma: Abacus evaluates a stranded human signal, finds the safe routes failing, and chooses a dangerous rescue path. The resulting refuge provides safety but raises an unresolved question about control and freedom. That ambiguity should remain.
+
+These records can connect thematically to failed-colony systems, Memory Ownership and the human-machine inversion. They are not automatically the same character, facility, chronology or event as the Cyber World colony. Preserve their separate source histories and link them rather than merging them.
+
+The [Meatball Sub vertical-slice design](READY_MAKER_ONE_MEATBALL_SUB_VERTICAL_SLICE_2026-12-27.md) provides the adjacent human-scale question: what is all this recovered machinery and memory ultimately meant to sustain? The sandwich, MORGUE and Abacus answer different parts of that question.
+
 ## 9. The broken spawn point becomes a player spawner
 
 This is an especially important existing GERTECH rule, not a new invention:
