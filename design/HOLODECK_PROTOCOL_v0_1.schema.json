@@ -1,0 +1,812 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/IsekaiSensei/to-world-open-crew/blob/main/design/HOLODECK_PROTOCOL_v0_1.schema.json",
+  "title": "TO WORLD Holodeck Protocol v0.1",
+  "description": "Structural validation for the additive Holodeck protocol draft. It does not define a runtime save schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol_id",
+    "protocol_version",
+    "title",
+    "project",
+    "shared_world",
+    "record_date",
+    "status",
+    "purpose",
+    "authority_boundary",
+    "governance",
+    "inputs",
+    "world_origin",
+    "lifecycle",
+    "lifecycle_contracts",
+    "validation",
+    "transfer",
+    "rendering",
+    "persistence",
+    "memory_ownership",
+    "six_axis_framework",
+    "truth_gate",
+    "physical_world",
+    "cinematic_history",
+    "known_unimplemented_or_unverified",
+    "acceptance_tests",
+    "promotion_policy",
+    "scale_recursion",
+    "atlas_world_realization",
+    "pair_bond",
+    "cursor_manifestation",
+    "asymmetric_cross_play",
+    "outward_bridges",
+    "outward_bridges_note",
+    "guardrails"
+  ],
+  "properties": {
+    "protocol_id": {
+      "const": "to-world:holodeck-protocol"
+    },
+    "protocol_version": {
+      "const": "0.1.0"
+    },
+    "title": {
+      "const": "HOLODECK_PROTOCOL_v0.1"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shared_world": {
+      "const": "TO WORLD"
+    },
+    "record_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "const": "DESIGN_DRAFT"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authority_boundary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "owner",
+        "source_of_truth",
+        "llm_role",
+        "player_role",
+        "world_engine_role",
+        "renderer_role",
+        "memory_role"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string"
+        },
+        "source_of_truth": {
+          "type": "string"
+        },
+        "llm_role": {
+          "type": "string"
+        },
+        "player_role": {
+          "type": "string"
+        },
+        "world_engine_role": {
+          "type": "string"
+        },
+        "renderer_role": {
+          "type": "string"
+        },
+        "memory_role": {
+          "type": "string"
+        }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "four_tier_architecture",
+        "public_wiki",
+        "provenance_tags",
+        "status_is_explicit"
+      ],
+      "properties": {
+        "four_tier_architecture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tier_1",
+            "tier_2",
+            "tier_3",
+            "tier_4"
+          ],
+          "properties": {
+            "tier_1": {
+              "type": "string"
+            },
+            "tier_2": {
+              "type": "string"
+            },
+            "tier_3": {
+              "type": "string"
+            },
+            "tier_4": {
+              "type": "string"
+            }
+          }
+        },
+        "public_wiki": {
+          "type": "string"
+        },
+        "provenance_tags": {
+          "type": "array",
+          "const": [
+            "OWNER-STATED",
+            "OWNER-SUPPLIED",
+            "OWNER-APPROVED",
+            "ASSISTANT-PROPOSED",
+            "INFERENCE",
+            "UNVERIFIED",
+            "SUPERSEDED"
+          ]
+        },
+        "status_is_explicit": {
+          "const": true
+        }
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "world_seed_reference",
+        "character_record_reference",
+        "gameplay_library_references",
+        "player_intent",
+        "optional_inputs"
+      ],
+      "properties": {
+        "required": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "string"
+          }
+        },
+        "world_seed_reference": {
+          "type": "object",
+          "required": [
+            "description",
+            "schema_authority"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "schema_authority": {
+              "type": "string"
+            }
+          }
+        },
+        "character_record_reference": {
+          "type": "object",
+          "required": [
+            "description",
+            "open_field_policy"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "open_field_policy": {
+              "type": "string"
+            }
+          }
+        },
+        "gameplay_library_references": {
+          "type": "object",
+          "required": [
+            "description"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            }
+          }
+        },
+        "player_intent": {
+          "type": "object",
+          "required": [
+            "description",
+            "examples",
+            "interpretation_is_not_execution"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "examples": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "interpretation_is_not_execution": {
+              "const": true
+            }
+          }
+        },
+        "optional_inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "world_origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "proposed_values",
+        "status",
+        "rule"
+      ],
+      "properties": {
+        "field": {
+          "const": "origin_class"
+        },
+        "proposed_values": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ORCON_SCOUT_SEEDED",
+              "FAILED_COLONY",
+              "OTHER",
+              "OPEN"
+            ]
+          }
+        },
+        "status": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "lifecycle": {
+      "type": "array",
+      "const": [
+        "INTENT",
+        "INTERPRET",
+        "SEED",
+        "VALIDATE",
+        "COMPILE",
+        "RESOLVE",
+        "RENDER",
+        "SAVE",
+        "ENCOUNTER"
+      ]
+    },
+    "lifecycle_contracts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "INTENT",
+        "INTERPRET",
+        "SEED",
+        "VALIDATE",
+        "COMPILE",
+        "RESOLVE",
+        "RENDER",
+        "SAVE",
+        "ENCOUNTER"
+      ],
+      "properties": {
+        "INTENT": {
+          "type": "string"
+        },
+        "INTERPRET": {
+          "type": "string"
+        },
+        "SEED": {
+          "type": "string"
+        },
+        "VALIDATE": {
+          "type": "string"
+        },
+        "COMPILE": {
+          "type": "string"
+        },
+        "RESOLVE": {
+          "type": "string"
+        },
+        "RENDER": {
+          "type": "string"
+        },
+        "SAVE": {
+          "type": "string"
+        },
+        "ENCOUNTER": {
+          "type": "string"
+        }
+      }
+    },
+    "validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_checks",
+        "fail_policy",
+        "unknown_policy",
+        "player_approval_required_for"
+      ],
+      "properties": {
+        "required_checks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fail_policy": {
+          "type": "string"
+        },
+        "unknown_policy": {
+          "type": "string"
+        },
+        "player_approval_required_for": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "transfer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "presentation_model",
+        "visual_rule",
+        "transaction_identity_persists",
+        "logical_transaction_sequence",
+        "sequence_status",
+        "rule"
+      ],
+      "properties": {
+        "presentation_model": {
+          "const": "VARIABLE_VOXEL"
+        },
+        "visual_rule": {
+          "type": "string"
+        },
+        "transaction_identity_persists": {
+          "const": true
+        },
+        "logical_transaction_sequence": {
+          "type": "array",
+          "const": [
+            "REQUEST",
+            "SOURCE",
+            "RECEIVE",
+            "CAPSULE",
+            "TABLE",
+            "QC",
+            "RETURN",
+            "CLOSE"
+          ]
+        },
+        "sequence_status": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "rendering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "candidate_profiles",
+        "profile_status",
+        "rules"
+      ],
+      "properties": {
+        "principle": {
+          "const": "RENDER_FROM_SHARED_WORLD_STATE"
+        },
+        "candidate_profiles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "profile_status": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "persistence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "rules",
+        "schema_references",
+        "schema_scope_warning"
+      ],
+      "properties": {
+        "authority": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "schema_references": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "schema_scope_warning": {
+          "type": "string"
+        }
+      }
+    },
+    "memory_ownership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "enabled_as_world_rule",
+        "source",
+        "principle",
+        "material_responsibility",
+        "six_way_resource_triage",
+        "separation_rule"
+      ],
+      "properties": {
+        "enabled_as_world_rule": {
+          "const": true
+        },
+        "source": {
+          "type": "string"
+        },
+        "principle": {
+          "type": "string"
+        },
+        "material_responsibility": {
+          "const": true
+        },
+        "six_way_resource_triage": {
+          "type": "array",
+          "const": [
+            "Humans",
+            "The User",
+            "The Machine",
+            "The Data Center",
+            "Exploration",
+            "Sustenance"
+          ]
+        },
+        "separation_rule": {
+          "type": "string"
+        }
+      }
+    },
+    "six_axis_framework": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domains",
+        "rule"
+      ],
+      "properties": {
+        "domains": {
+          "type": "array",
+          "const": [
+            "Organic",
+            "Mystical",
+            "Quantum",
+            "Technical",
+            "Alien",
+            "Interdimensional"
+          ]
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "truth_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_rule",
+        "conceptual_logic",
+        "E",
+        "C",
+        "rule"
+      ],
+      "properties": {
+        "source_rule": {
+          "type": "string"
+        },
+        "conceptual_logic": {
+          "const": "TRUTH = E AND C"
+        },
+        "E": {
+          "type": "string"
+        },
+        "C": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "physical_world": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "default_mode",
+        "separate_authorization_required",
+        "requirements",
+        "rule"
+      ],
+      "properties": {
+        "default_mode": {
+          "const": "VIRTUAL_ONLY"
+        },
+        "separate_authorization_required": {
+          "const": true
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "cinematic_history": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "rules"
+      ],
+      "properties": {
+        "principle": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "known_unimplemented_or_unverified": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "acceptance_tests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "promotion_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "current_state",
+        "runtime_claims",
+        "canon_promotion",
+        "no_overwrite"
+      ],
+      "properties": {
+        "current_state": {
+          "const": "DESIGN_DRAFT"
+        },
+        "runtime_claims": {
+          "type": "string"
+        },
+        "canon_promotion": {
+          "type": "string"
+        },
+        "no_overwrite": {
+          "type": "string"
+        }
+      }
+    },
+    "scale_recursion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "principle": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "atlas_world_realization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "software_boundary",
+        "identity_rule"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "software_boundary": {
+          "type": "string"
+        },
+        "identity_rule": {
+          "type": "string"
+        }
+      }
+    },
+    "pair_bond": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "learning_cycle",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "learning_cycle": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "cursor_manifestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "boundary",
+        "source_phrase",
+        "status"
+      ],
+      "properties": {
+        "role": {
+          "type": "string"
+        },
+        "boundary": {
+          "type": "string"
+        },
+        "source_phrase": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "asymmetric_cross_play": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "principle",
+        "shared_state_required",
+        "examples",
+        "rule",
+        "status"
+      ],
+      "properties": {
+        "principle": {
+          "type": "string"
+        },
+        "shared_state_required": {
+          "const": true
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "outward_bridges": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description",
+          "requirements",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "outward_bridges_note": {
+      "type": "string"
+    },
+    "guardrails": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
