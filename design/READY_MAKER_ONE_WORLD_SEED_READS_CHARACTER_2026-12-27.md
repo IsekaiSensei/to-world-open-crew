@@ -401,6 +401,8 @@ Treat this as a compact creative description, not an instruction to reproduce pr
 - **Final Fantasy XIV:** cooperative party play, jobs/roles, raids, social coordination and long-form progression.
 - **Minecraft:** a seed-generated world, exploration, gathering, modular construction and player-created places.
 
+**Historical lineage clarification:** DC Universe Online is officially presented as an action MMO set in the licensed DC Comics universe. The title explicitly announced by Cryptic Studios as based on the pen-and-paper *Champions* RPG is **Champions Online**. Keep these as separate references: DCUO is part of the owner's desired gameplay synthesis, while Champions Online is the direct tabletop-Champions lineage example. Do not describe DCUO itself as a transcription of the *Champions* tabletop game without additional evidence. Sources: [DCUO official game overview](https://www.dcuniverseonline.com/game) and [Cryptic Studios' Champions Online announcement](https://www.globenewswire.com/news-release/2008/02/20/1379282/0/en/Cryptic-Studios-Announces-Champions-Online.html).
+
 Additional design references:
 
 - **Final Fantasy XIII:** preconfigured Paradigm Decks and tactical switching among prepared configurations.
