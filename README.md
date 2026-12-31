@@ -110,6 +110,7 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 - **GERTECH visual language and renderer guidance:** [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), including the living electronic infrastructure direction from component scale through network and environment. This is visual/design guidance, not proof of a model, circuit, or runtime implementation.
 - **GERTECH short documentary — *The Water Bearer: The Material Cost of Information*:** [Public project brief](design/GERTECH_THE_WATER_BEARER_PUBLIC_BRIEF_2026-12-31.md). This is a public synopsis and status record only; the controlling screenplay, clip-level production directions, private art references, and render receipts remain in Drive.
 - **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
+- **World Book research appendix — The Age of Aquarius and the Cost of Creative Access:** [Read the essay](essays/2026-12-31/THE_AGE_OF_AQUARIUS_AND_THE_COST_OF_CREATIVE_ACCESS.md). Research and interpretation on creative access, AI production economics, platform visibility, Rebecca Black's `Friday`, and the Water Bearer as a stewardship metaphor. This is an appendix, not a replacement for the controlling World Bible or an implementation claim.
 
 ## How work is organized
 
