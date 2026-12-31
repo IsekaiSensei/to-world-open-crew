@@ -108,6 +108,7 @@ The subsequent illustrated-book and visual-asset organization is separate from O
 - **GERTECH Aqua Workshop source:** [Godot project source](godot/GERTECH_Aqua_Workshop/). Its runtime status remains unverified in this repository. Do not confuse this Aqua Workshop baseline with the separate TO FAIRY World Seed direction.
 - **Current game verification tasks:** [GERTECH_GAME_TASK_REGISTER_2026-11-26.md](game/GERTECH_GAME_TASK_REGISTER_2026-11-26.md).
 - **GERTECH visual language and renderer guidance:** [GERTECH Scrolls and Art Direction](design/GERTECH_SCROLLS_AND_ART_DIRECTION_2026-11-26.md), including the living electronic infrastructure direction from component scale through network and environment. This is visual/design guidance, not proof of a model, circuit, or runtime implementation.
+- **GERTECH short documentary — *The Water Bearer: The Material Cost of Information*:** [Public project brief](design/GERTECH_THE_WATER_BEARER_PUBLIC_BRIEF_2026-12-31.md). This is a public synopsis and status record only; the controlling screenplay, clip-level production directions, private art references, and render receipts remain in Drive.
 - **Exploratory research Pages:** [garden/drops](garden/drops/). A research Page or brainstorm is not automatically canon, an approved build, or a production instruction.
 
 ## How work is organized
